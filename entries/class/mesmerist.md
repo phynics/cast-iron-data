@@ -422,8 +422,8 @@ Lirgeni survivors continued with this "reliable" method.
 
 **Class:** mesmerist
 
-**Modifies or Replaces:** Consummate Liar; Painful Stare; Mesmerist Tricks; 3rd, 6th, and 14th-level
-Touch Treatments; 7th-level Bold Stare; Masterful Tricks; Rule Minds
+**Modifies or Replaces:** Consummate Liar; Painful Stare; Mesmerist Tricks; 3rd, 6th, 10th, and
+14th-level Touch Treatments; 7th-level Bold Stare; Masterful Tricks; Rule Minds
 
 **Description:** The leaders of some cults are simply charlatans, bathing in the adulation of their
 followers. Others believe themselves to be truly in touch with an unknown power, bringing their
@@ -480,8 +480,8 @@ powers in an unusual way: from a brush with the fey.
 
 **Class:** mesmerist
 
-**Modifies or Replaces:** Alignment; Consummate Liar; Touch Treatment; Mental Potency; Manifold
-Tricks; 7th-level Bold Stare; Glib Lie
+**Modifies or Replaces:** Alignment; Consummate Liar; Mesmerist Tricks; Touch Treatment; Mental
+Potency; Manifold Tricks; 7th-level Bold Stare; Glib Lie
 
 **Description:** Hate-mongers are xenophobic and judgmental rabblerousers who whip up mobs against
 enemies real or imagined.
@@ -510,7 +510,7 @@ bully and browbeat others into obedience.
 
 **Class:** mesmerist
 
-**Modifies or Replaces:** Spellcasting; 4th-level Mesmerist Trick; Mental Potency
+**Modifies or Replaces:** Spellcasting; 4th and 8th-level Mesmerist Tricks; Mental Potency
 
 **Description:** Not content to simply command others from afar, a projectionist is able to use his
 mesmerizing powers to utterly dominate other creatures and objects by projecting his spirit from his
@@ -571,7 +571,7 @@ momentarily blinding and confusing their foes with sudden feints and tricks.
 
 **Class:** mesmerist
 
-**Modifies or Replaces:** Consummate Liar, Touch Treatment
+**Modifies or Replaces:** Consummate Liar; Towering Ego; Touch Treatment
 
 **Description:** Vexing tricksters indulge in the various hijinks their power enables.
 
@@ -601,22 +601,22 @@ but others have learned to practice their skill through the lilt and intonation 
 |[Aromaphile](ref/arc-mesmerist/aromaphile)||X||||||X|X||||||||||||X|||X|||||X|
 |[Autohypnotist](ref/arc-mesmerist/autohypnotist)||||||||X|X|||||||||||||||||||||
 |[Chart Caster](ref/arc-mesmerist/chart-caster)|||||X|||||X|||||||||X|||||X||||||
-|[Cult Master](ref/arc-mesmerist/cult-master)||||X||X||||X||||||||||X|X|X|||X|X||X||
+|[Cult Master](ref/arc-mesmerist/cult-master)||||X||X||||X||||||||||X|X|X|||X|X|X|X||
 |[Dreamstalker](ref/arc-mesmerist/dreamstalker)|||||||X||||X||||||||X||X|||X|||||X|
 |[Enigma](ref/arc-mesmerist/enigma)||||||X|X|X|||||||||||X||X|X||X||||||
 |[Eyebiter](ref/arc-mesmerist/eyebiter)||||||X|X||X||X|||||||||||||X||||||
 |[Fey Trickster](ref/arc-mesmerist/fey-trickster)|||||X|||||||||||||||||X|X|X|||||X|
 |[Gaslighter](ref/arc-mesmerist/gaslighter)|X|||||X|||||||||||||||X|||X||||||
-|[Hate-Monger](ref/arc-mesmerist/hate-monger)|X|||X||X|X||X||||||||||X|||||X||||||
+|[Hate-Monger](ref/arc-mesmerist/hate-monger)|X|||X||X|X||X|X|||||||||X|||||X||||||
 |[Material Manipulator](ref/arc-mesmerist/material-manipulator)||||||X||||||X|||||||X|||X|X|X||||||
 |[Mindwyrm Mesmer](ref/arc-mesmerist/mindwyrm-mesmer)||||||X|||||||||||||||X|||||||||
-|[Projectionist](ref/arc-mesmerist/projectionist)|||||||||X||||X||||||||||X|||||||
+|[Projectionist](ref/arc-mesmerist/projectionist)|||||||||X||||X|X|||||||||X|||||||
 |[Spirit Walker](ref/arc-mesmerist/spirit-walker)||||||X|||X|||||||||||||X|X||X|X|X|X||
 |[Thought Eater](ref/arc-mesmerist/thought-eater)||||||X||||||||||||||||X||X|||||X|
 |[Toxitician](ref/arc-mesmerist/toxitician)||X||||X|X|X|||||||||||||X|||X||||||
 |[Umbral Mesmerist](ref/arc-mesmerist/umbral-mesmerist)|||||||||X||X||X|X||X|X|X|||||X||||||X|
 |[Vexing Daredevil](ref/arc-mesmerist/vexing-daredevil)||X|||X||X||||X|||||||||||||X||||||
-|[Vexing Trickster](ref/arc-mesmerist/vexing-trickster)||||||X||||||||||||||||||X||||||
+|[Vexing Trickster](ref/arc-mesmerist/vexing-trickster)||||||X||||||||||||||||||X|||||X|
 |[Vizier](ref/arc-mesmerist/vizier)|||X|||X|||X||||||||||||||||||||X|
 |[Vox](ref/arc-mesmerist/vox)||||||||X|||||||X||||||||X|X|||||X|
 

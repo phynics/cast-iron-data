@@ -246,8 +246,8 @@ territories, making deadly use of their flight.
 
 **Class:** fighter
 
-**Modifies or Replaces:** Armor Proficiency; Bravery; Armor Training 1-4; Armor Mastery; Weapon
-Training 1-4
+**Modifies or Replaces:** Armor Proficiency; Bonus Feats; Bravery; Armor Training 1-4; Armor
+Mastery; Weapon Training 1-4; Weapon Mastery
 
 **Description:** Aquanaut fighters master the movement of water, using its flow to their advantage
 in combat.
@@ -256,7 +256,8 @@ in combat.
 
 **Class:** fighter
 
-**Modifies or Replaces:** Bravery; Armor Training 1-4; Weapon Training 1-4; Armor Mastery
+**Modifies or Replaces:** Bravery; Armor Training 1-4; Weapon Training 1-4; Armor Mastery; Weapon
+Mastery
 
 **Description:** The archer is dedicated to the careful mastery of the bow, perfecting his skills
 with years of practice.
@@ -292,8 +293,8 @@ get.
 
 **Class:** fighter
 
-**Modifies or Replaces:** Weapon/Armor Proficiency; Bravery; Armor Training 1-4; Weapon Training
-1-4; Weapon Mastery
+**Modifies or Replaces:** Class Skills; Weapon/Armor Proficiency; Bravery; Armor Training 1-4;
+Weapon Training 1-4; Weapon Mastery
 
 **Description:** In combat, most fighters have some sort of code of honor. Some believe that one
 should not kick enemies when they are down, or should limit use of other such dirty tricks to the
@@ -325,8 +326,8 @@ harass his opponents.
 
 **Class:** fighter
 
-**Modifies or Replaces:** Weapon/Armor Proficiency; Skills; 1st, 2nd, 8th, 12th, 16th, and
-20th-level Combat Feats; Armor Training; Weapon Training
+**Modifies or Replaces:** Skill Ranks; Weapon/Armor Proficiency; Skills; 1st, 2nd, 8th, 12th, 16th,
+and 20th-level Bonus Feats; Armor Training; Weapon Training
 
 **Description:** The child of Acavna and Amaznen has trained in the nearly forgotten arts of Azlant
 passed down by Aroden, which combine martial prowess with elementary wizardry. Inspired by the
@@ -346,7 +347,7 @@ arms over his agility.
 
 **Class:** fighter
 
-**Modifies or Replaces:** Armor Training 1-4; Weapon Training 1-4; Armor Mastery
+**Modifies or Replaces:** Armor Training 1-4; Weapon Training 1-4; Armor Mastery; Weapon Mastery
 
 **Description:** The crossbowman has perfected the deadly use of the crossbow, a simple but cruelly
 efficient weapon, as a craftsman mastering a lethal tool.
@@ -373,7 +374,7 @@ maneuvers as he does drilling with weapons or learning how to wear armor.
 
 **Class:** fighter
 
-**Modifies or Replaces:** Class Skills; 1st, 4th, 6th-level Bonus Feats; Bravery; Armor Training;
+**Modifies or Replaces:** Class Skills; 1st, 3rd, 5th-level Bonus Feats; Bravery; Armor Training;
 Armor Mastery; Weapon Mastery
 
 **Description:** Dragonheir scions are the martially inclined humanoid descendants of those
@@ -436,7 +437,7 @@ in one hand while using his free hand to balance, block, tip, and distract his o
 
 **Class:** fighter
 
-**Modifies or Replaces:** Weapon/Armor Proficiency; Bravery
+**Modifies or Replaces:** Class Skills; Weapon/Armor Proficiency; Bravery
 
 **Description:** The gladiator is both a cunning warrior and a consummate performer, knowing life
 and death are balanced not only on a sword's edge, but also on the cheers or jeers of the crowd.
@@ -464,8 +465,8 @@ lord from the myriad dangers around every corner.
 
 **Class:** fighter
 
-**Modifies or Replaces:** Armor Proficiencies; Bravery; 2nd-level Bonus Feat; Armor Training; Armor
-Mastery
+**Modifies or Replaces:** Class Skills; Skill Ranks; Armor Proficiencies; Bravery; 2nd-level Bonus
+Feat; Armor Training; Armor Mastery
 
 **Description:** Lore wardens are fighters who benefit from learning to outsmart and outmaneuver
 their foes rather than just overpower them.
@@ -474,8 +475,8 @@ their foes rather than just overpower them.
 
 **Class:** fighter
 
-**Modifies or Replaces:** Medium Armor, Heavy Armor, and Shield Proficiency; Bravery 1; Armor
-Training 1-4; Armor Mastery
+**Modifies or Replaces:** Medium Armor, Heavy Armor, and Shield Proficiency; Class Skills; Skill
+Ranks; Bravery 1; Armor Training 1-4; Armor Mastery
 
 **Description:** Lore wardens are fighters who benefit from learning to outsmart and outmaneuver
 their foes rather than just overpower them.
@@ -522,8 +523,8 @@ fearsome creatures.
 
 **Class:** fighter
 
-**Modifies or Replaces:** Class Skills; Bravery; 1st, 4th, 8th, 12th, 16th, 20th-level Bonus Feat;
-Weapon Training 1
+**Modifies or Replaces:** Class Skills; Skill Ranks; Bravery; 1st, 4th, 8th, 12th, 16th, 20th-level
+Bonus Feat; Weapon Training 1
 
 **Description:** (Ratfolk archetype) Opportunists believe every battle is one of wits rather than
 arms.
@@ -532,8 +533,8 @@ arms.
 
 **Class:** fighter
 
-**Modifies or Replaces:** Skill Ranks; 1st-level Bonus Feat; Bravery; Armor Training 1-4; Armor
-Mastery
+**Modifies or Replaces:** Class Skills; Skill Ranks; 1st-level Bonus Feat; Bravery; Armor Training
+1-4; Armor Mastery
 
 **Description:** Pack mules carry heavy loads with ease and small packages with discretion.
 
@@ -551,7 +552,8 @@ break.
 
 **Class:** fighter
 
-**Modifies or Replaces:** Bravery; Armor Training 1-4; Weapon Training 1-4; Armor Mastery
+**Modifies or Replaces:** Bravery; Armor Training 1-4; Weapon Training 1-4; Armor Mastery; Weapon
+Mastery
 
 **Description:** The polearm master is schooled in the ancient wisdom that enemies are best faced at
 the end of long striking pole.
@@ -676,8 +678,8 @@ as the result of a powerful relationship a similar weapon had with one of his an
 
 **Class:** fighter
 
-**Modifies or Replaces:** Weapon/Armor Proficiency; 1st, 2nd, 6th, 10th, 14th, 18th-level Bonus
-Feats; Bravery; Weapon Training 1-4; Weapon Mastery
+**Modifies or Replaces:** Class Skills; Weapon/Armor Proficiency; 1st, 2nd, 6th, 10th, 14th,
+18th-level Bonus Feats; Bravery; Weapon Training 1-4; Weapon Mastery
 
 **Description:** (Kobold Only) Scuttling between the legs of friend and foe alike, the swarm fighter
 is an unshakable combatant.
@@ -686,8 +688,8 @@ is an unshakable combatant.
 
 **Class:** fighter
 
-**Modifies or Replaces:** Weapon/Armor Proficiency; 1st-level Bonus Feat; Bravery; Weapon Training
-1; Armor Training 3, 4
+**Modifies or Replaces:** Class Skills; Skill Ranks; Weapon/Armor Proficiency; 1st-level Bonus Feat;
+Bravery; Weapon Training 1; Armor Training 3, 4
 
 **Description:** While many fighters focus on the fundamentals of melee and ranged combat, there are
 those who are trained to view the bigger picture on the battlefield.
@@ -740,7 +742,7 @@ and modern soldiers concentrate training on firearms and swift feet.
 
 **Class:** fighter
 
-**Modifies or Replaces:** 1st-level Bonus Feat; Weapon Training
+**Modifies or Replaces:** Weapon and Armor Proficiency; 1st-level Bonus Feat; Weapon Training
 
 **Description:** A tribal fighter knows that it is not the weapon that matters but the hand that
 wields it. Instead of encasing himself in metal armor like the soldiers fighting and dying for the
@@ -856,75 +858,75 @@ his favored weapon border on the obsessive, but none can deny his consummate ski
 
 ### Archetypes by Feature
 
-|Archetype|Armor Proficiency|Armor Training|Armor Training 1|Armor Training 2|Armor Training 3|Armor Training 4|Armor Mastery|Bonus Feats|1st-level Bonus Feat|2nd-level Bonus Feat|4th-level Bonus Feat|6th-level Bonus Feat|8th-level Bonus Feat|10th-level Bonus Feat|12th-level Bonus Feat|14th-level Bonus Feat|16th-level Bonus Feat|18th-level Bonus Feat|20th-level Bonus Feat|Bravery|Class Skills|Skill Ranks|Weapon Training|Weapon Training 1|Weapon Training 2|Weapon Training 3|Weapon Training 4|Weapon Mastery|Weapon Proficiency|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Aerial Assaulter](ref/arc-fighter/aerial-assaulter)|||||||X|||X|||||X|||||X|X|||||||X||
-|[Airborne Ambusher](ref/arc-fighter/airborne-ambusher)|X|||||||||||||||||||X|X||X||||||X|
-|[Aldori Defender](ref/arc-fighter/aldori-defender)||X||||||||||X|X|X||||||||||||||||
-|[Aquanaut](ref/arc-fighter/aquanaut)|X|X|||||X|||||||||||||X|||X|||||||
-|[Archer](ref/arc-fighter/archer)||X|||||X|||||||||||||X|||X|||||||
-|[Armiger](ref/arc-fighter/armiger)|||||||||X|||||X||||||X|X|X||||||||
-|[Armor Master](ref/arc-fighter/armor-master)|||||||X|||||||||||||X|||X|||||X||
-|[Brawler](ref/arc-fighter/brawler)||X|||||X||||||||||||||||X|||||X||
-|[Cad](ref/arc-fighter/cad)|X|X||||||||||||||||||X|||X|||||X|X|
-|[Calistrian Hunter](ref/arc-fighter/calistrian-hunter)|X|||||||||||||||||||X|X||X|||||X|X|
-|[Cavern Sniper](ref/arc-fighter/cavern-sniper)|||||||||X||X|||||||||X|X||X|||||X||
-|[Child of Acavna and Amaznen](ref/arc-fighter/child-of-acavna-and-amaznen)|X|X|||||||X|X|||X||X||X||X||X||X||||||X|
-|[Corsair](ref/arc-fighter/corsair)||X||||||||X||X||||||||||||||||||
-|[Crossbowman](ref/arc-fighter/crossbowman)||X|||||X||||||||||||||||X|||||||
-|[Cyber-Soldier](ref/arc-fighter/cyber-soldier)||||X||X|X|||||||||||||||||X||||||
-|[Dirty Fighter](ref/arc-fighter/dirty-fighter)||||||||||||||||||||X|||X|||||||
-|[Dragonheir Scion](ref/arc-fighter/dragonheir-scion)||X|||||X||X||X|X||||||||X|X|||||||X||
-|[Dragoon](ref/arc-fighter/dragoon)|X|||X|X|X|||X||||||||||||||X|||||X|X|
-|[Drill Sergeant](ref/arc-fighter/drill-sergeant)||||||||||||||||||||X|||X|||||||
-|[Druman Blackjacket](ref/arc-fighter/druman-blackjacket)|||||||||||X||X||X||X|||X||||||||||
-|[Eldritch Guardian](ref/arc-fighter/eldritch-guardian)|||||||||X|X||||||||||X|X|||||||||
-|[Foehammer](ref/arc-fighter/foehammer)||X|||||X||||||||||||||||||X|X|X|X||
-|[Free Hand Fighter](ref/arc-fighter/free-hand-fighter)||X|||||X|||||||||||||X|||X|||||||
-|[Gladiator](ref/arc-fighter/gladiator)|X|||||||||||||||||||X|||||||||X|
-|[Gloomblade](ref/arc-fighter/gloomblade)|X|X|||||||||||||||||||X||X|||||||
-|[High Guardian](ref/arc-fighter/high-guardian)|||||||||X|X|X|||||||||X|X|||||||||
-|[Lore Warden](ref/arc-fighter/lore-warden)|X|X|||||X|||X||||||||||X||||||||||
-|[Lore Warden (PFS Field Guide)](ref/arc-fighter/lore-warden-pfs-field-guide)|X|X|||||X|||||||||||||X||||||||||
-|[Martial Master](ref/arc-fighter/martial-master)|||||||||||||||||||||||X|||||X||
-|[Mobile Fighter](ref/arc-fighter/mobile-fighter)|||||X|X||||||||||||||X|||X|||||X||
-|[Molthuni Defender](ref/arc-fighter/molthuni-defender)||X||||||||||||||||||||||||||||
-|[Mutation Warrior](ref/arc-fighter/mutation-warrior)||X|||||X|||||||||||||||||||||||
-|[Opportunist](ref/arc-fighter/opportunist)|||||||||X||X||X||X||X||X|X|X|||X||||||
-|[Pack Mule](ref/arc-fighter/pack-mule)||X|||||X||X|||||||||||X||X||||||||
-|[Phalanx Soldier](ref/arc-fighter/phalanx-soldier)||X||||||||||||||||||X|||X|||||X||
-|[Polearm Master](ref/arc-fighter/polearm-master)||X|||||X|||||||||||||X|||X|||||||
-|[Qadira: Dawnflower Dervish](ref/arc-fighter/qadira-dawnflower-dervish)||X||||||||||||||||||||||||||||
-|[Relic Master](ref/arc-fighter/relic-master)||X|||||X||||||||||||||X||X|||||||
-|[Roughrider](ref/arc-fighter/roughrider)||X|||||X|||||||||||||X|||X|||||||
-|[Savage Warrior](ref/arc-fighter/savage-warrior)||||||||||||||||||||X|||X|||||X||
-|[Scrapper](ref/arc-fighter/scrapper)||X||||||||||||||||||||||X||||||
-|[Seasoned Commander](ref/arc-fighter/seasoned-commander)|X||X||X|X|||X||||||||||||X|X|X|||||||
-|[Sensate](ref/arc-fighter/sensate)|X|X|||||X|||||||||||||X|X||||X|X|X|X|X|
-|[Shielded Fighter](ref/arc-fighter/shielded-fighter)||X|||||X||||||||||||||||X|||||X||
-|[Siegebreaker](ref/arc-fighter/siegebreaker)|||||||||X|X|X||X|||||||X||||||||X||
-|[Skirmisher](ref/arc-fighter/skirmisher)|X|X|||||X|||X||||||||||X|X|X||||||||
-|[Spear Fighter](ref/arc-fighter/spear-fighter)|X|X|||||X|||||||||||||X|X||X|||||X||
-|[Steelbound Fighter](ref/arc-fighter/steelbound-fighter)|||||||||X||||||||||||||X|||||||
-|[Swarm Fighter](ref/arc-fighter/swarm-fighter)|X||||||||X|X||X||X||X||X||X|||X|||||X|X|
-|[Tactician](ref/arc-fighter/tactician)|X||||X|X|||X|||||||||||X||||X|||||X|
-|[Taldor: Rondelero Duelist](ref/arc-fighter/taldor-rondelero-duelist)|||X|X|X|||||||||||||||X||||X||||||
-|[Thunderstriker](ref/arc-fighter/thunderstriker)||X|||||X|||||||||||||||||||X|X|||
-|[Titan Fighter](ref/arc-fighter/titan-fighter)||X|||||||X||||||||||||||X|||||||
-|[Tower Shield Specialist](ref/arc-fighter/tower-shield-specialist)||||||||||||||||||||X|||X|||||X||
-|[Trench Fighter](ref/arc-fighter/trench-fighter)||X||||||||||||||||||||||||||||
-|[Tribal Fighter](ref/arc-fighter/tribal-fighter)|||||||||X||||||||||||||X|||||||
-|[Two-Handed Fighter](ref/arc-fighter/two-handed-fighter)||X|||||X|||||||||||||X||||||||||
-|[Two-Weapon Warrior](ref/arc-fighter/two-weapon-warrior)||X|||||X||||||||||||||||X|||||||
-|[Unarmed Fighter](ref/arc-fighter/unarmed-fighter)|X|X|||||X||X||||X||X|||||X|||X|||||X|X|
-|[Unbreakable](ref/arc-fighter/unbreakable)|X||||X|X|||X|||||||||||X|||X|||||X|X|
-|[Ustalavic Duelist](ref/arc-fighter/ustalavic-duelist)|X||||||||X||||||||||||||X||||||X|
-|[Varisian Free-Style Fighter](ref/arc-fighter/varisian-free-style-fighter)||X|||||||X|||X||X|X||||||X||X|||||X||
-|[Venomblade](ref/arc-fighter/venomblade)|||||||||X|||X|||X|||||X||||||||||
-|[Viking](ref/arc-fighter/viking)|X|X||||||X||||||||||||X|||X||||||X|
-|Warlord|X|X|||||X||||||||||||||X||||||||X|
-|[Weapon Bearer Squire](ref/arc-fighter/weapon-bearer-squire)|||X||||||X|X||||||||||||||||||||
-|[Weapon Master](ref/arc-fighter/weapon-master)||X|||||X|||||||||||||X|||X|||||||
+|Archetype|Armor Proficiency|Armor Training|Armor Training 1|Armor Training 2|Armor Training 3|Armor Training 4|Armor Mastery|Bonus Feats|1st-level Bonus Feat|2nd-level Bonus Feat|3rd-level Bonus Feat|4th-level Bonus Feat|5th-level Bonus Feat|6th-level Bonus Feat|8th-level Bonus Feat|10th-level Bonus Feat|12th-level Bonus Feat|14th-level Bonus Feat|16th-level Bonus Feat|18th-level Bonus Feat|20th-level Bonus Feat|Bravery|Class Skills|Skill Ranks|Weapon Training|Weapon Training 1|Weapon Training 2|Weapon Training 3|Weapon Training 4|Weapon Mastery|Weapon Proficiency|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Aerial Assaulter](ref/arc-fighter/aerial-assaulter)|||||||X|||X|||||||X|||||X|X|||||||X||
+|[Airborne Ambusher](ref/arc-fighter/airborne-ambusher)|X|||||||||||||||||||||X|X||X||||||X|
+|[Aldori Defender](ref/arc-fighter/aldori-defender)||X||||||||||||X|X|X||||||||||||||||
+|[Aquanaut](ref/arc-fighter/aquanaut)|X|X|||||X|X||||||||||||||X|||X|||||X||
+|[Archer](ref/arc-fighter/archer)||X|||||X|||||||||||||||X|||X|||||X||
+|[Armiger](ref/arc-fighter/armiger)|||||||||X|||||||X||||||X|X|X||||||||
+|[Armor Master](ref/arc-fighter/armor-master)|||||||X|||||||||||||||X|||X|||||X||
+|[Brawler](ref/arc-fighter/brawler)||X|||||X||||||||||||||||||X|||||X||
+|[Cad](ref/arc-fighter/cad)|X|X||||||||||||||||||||X|X||X|||||X|X|
+|[Calistrian Hunter](ref/arc-fighter/calistrian-hunter)|X|||||||||||||||||||||X|X||X|||||X|X|
+|[Cavern Sniper](ref/arc-fighter/cavern-sniper)|||||||||X|||X||||||||||X|X||X|||||X||
+|[Child of Acavna and Amaznen](ref/arc-fighter/child-of-acavna-and-amaznen)|X|X|||||||X|X|||||X||X||X||X||X|X|X||||||X|
+|[Corsair](ref/arc-fighter/corsair)||X||||||||X||||X||||||||||||||||||
+|[Crossbowman](ref/arc-fighter/crossbowman)||X|||||X||||||||||||||||||X|||||X||
+|[Cyber-Soldier](ref/arc-fighter/cyber-soldier)||||X||X|X|||||||||||||||||||X||||||
+|[Dirty Fighter](ref/arc-fighter/dirty-fighter)||||||||||||||||||||||X|||X|||||||
+|[Dragonheir Scion](ref/arc-fighter/dragonheir-scion)||X|||||X||X||X||X|||||||||X|X|||||||X||
+|[Dragoon](ref/arc-fighter/dragoon)|X|||X|X|X|||X||||||||||||||||X|||||X|X|
+|[Drill Sergeant](ref/arc-fighter/drill-sergeant)||||||||||||||||||||||X|||X|||||||
+|[Druman Blackjacket](ref/arc-fighter/druman-blackjacket)||||||||||||X|||X||X||X|||X||||||||||
+|[Eldritch Guardian](ref/arc-fighter/eldritch-guardian)|||||||||X|X||||||||||||X|X|||||||||
+|[Foehammer](ref/arc-fighter/foehammer)||X|||||X||||||||||||||||||||X|X|X|X||
+|[Free Hand Fighter](ref/arc-fighter/free-hand-fighter)||X|||||X|||||||||||||||X|||X|||||||
+|[Gladiator](ref/arc-fighter/gladiator)|X|||||||||||||||||||||X|X||||||||X|
+|[Gloomblade](ref/arc-fighter/gloomblade)|X|X|||||||||||||||||||||X||X|||||||
+|[High Guardian](ref/arc-fighter/high-guardian)|||||||||X|X||X||||||||||X|X|||||||||
+|[Lore Warden](ref/arc-fighter/lore-warden)|X|X|||||X|||X||||||||||||X|X|X||||||||
+|[Lore Warden (PFS Field Guide)](ref/arc-fighter/lore-warden-pfs-field-guide)|X|X|||||X|||||||||||||||X|X|X||||||||
+|[Martial Master](ref/arc-fighter/martial-master)|||||||||||||||||||||||||X|||||X||
+|[Mobile Fighter](ref/arc-fighter/mobile-fighter)|||||X|X||||||||||||||||X|||X|||||X||
+|[Molthuni Defender](ref/arc-fighter/molthuni-defender)||X||||||||||||||||||||||||||||||
+|[Mutation Warrior](ref/arc-fighter/mutation-warrior)||X|||||X|||||||||||||||||||||||||
+|[Opportunist](ref/arc-fighter/opportunist)|||||||||X|||X|||X||X||X||X|X|X|X||X||||||
+|[Pack Mule](ref/arc-fighter/pack-mule)||X|||||X||X|||||||||||||X|X|X||||||||
+|[Phalanx Soldier](ref/arc-fighter/phalanx-soldier)||X||||||||||||||||||||X|||X|||||X||
+|[Polearm Master](ref/arc-fighter/polearm-master)||X|||||X|||||||||||||||X|||X|||||X||
+|[Qadira: Dawnflower Dervish](ref/arc-fighter/qadira-dawnflower-dervish)||X||||||||||||||||||||||||||||||
+|[Relic Master](ref/arc-fighter/relic-master)||X|||||X||||||||||||||||X||X|||||||
+|[Roughrider](ref/arc-fighter/roughrider)||X|||||X|||||||||||||||X|||X|||||||
+|[Savage Warrior](ref/arc-fighter/savage-warrior)||||||||||||||||||||||X|||X|||||X||
+|[Scrapper](ref/arc-fighter/scrapper)||X||||||||||||||||||||||||X||||||
+|[Seasoned Commander](ref/arc-fighter/seasoned-commander)|X||X||X|X|||X||||||||||||||X|X|X|||||||
+|[Sensate](ref/arc-fighter/sensate)|X|X|||||X|||||||||||||||X|X||||X|X|X|X|X|
+|[Shielded Fighter](ref/arc-fighter/shielded-fighter)||X|||||X||||||||||||||||||X|||||X||
+|[Siegebreaker](ref/arc-fighter/siegebreaker)|||||||||X|X||X|||X|||||||X||||||||X||
+|[Skirmisher](ref/arc-fighter/skirmisher)|X|X|||||X|||X||||||||||||X|X|X||||||||
+|[Spear Fighter](ref/arc-fighter/spear-fighter)|X|X|||||X|||||||||||||||X|X||X|||||X||
+|[Steelbound Fighter](ref/arc-fighter/steelbound-fighter)|||||||||X||||||||||||||||X|||||||
+|[Swarm Fighter](ref/arc-fighter/swarm-fighter)|X||||||||X|X||||X||X||X||X||X|X||X|||||X|X|
+|[Tactician](ref/arc-fighter/tactician)|X||||X|X|||X|||||||||||||X|X|X||X|||||X|
+|[Taldor: Rondelero Duelist](ref/arc-fighter/taldor-rondelero-duelist)|||X|X|X|||||||||||||||||X||||X||||||
+|[Thunderstriker](ref/arc-fighter/thunderstriker)||X|||||X|||||||||||||||||||||X|X|||
+|[Titan Fighter](ref/arc-fighter/titan-fighter)||X|||||||X||||||||||||||||X|||||||
+|[Tower Shield Specialist](ref/arc-fighter/tower-shield-specialist)||||||||||||||||||||||X|||X|||||X||
+|[Trench Fighter](ref/arc-fighter/trench-fighter)||X||||||||||||||||||||||||||||||
+|[Tribal Fighter](ref/arc-fighter/tribal-fighter)|X||||||||X||||||||||||||||X||||||X|
+|[Two-Handed Fighter](ref/arc-fighter/two-handed-fighter)||X|||||X|||||||||||||||X||||||||||
+|[Two-Weapon Warrior](ref/arc-fighter/two-weapon-warrior)||X|||||X||||||||||||||||||X|||||||
+|[Unarmed Fighter](ref/arc-fighter/unarmed-fighter)|X|X|||||X||X||||||X||X|||||X|||X|||||X|X|
+|[Unbreakable](ref/arc-fighter/unbreakable)|X||||X|X|||X|||||||||||||X|||X|||||X|X|
+|[Ustalavic Duelist](ref/arc-fighter/ustalavic-duelist)|X||||||||X||||||||||||||||X||||||X|
+|[Varisian Free-Style Fighter](ref/arc-fighter/varisian-free-style-fighter)||X|||||||X|||||X||X|X||||||X||X|||||X||
+|[Venomblade](ref/arc-fighter/venomblade)|||||||||X|||||X|||X|||||X||||||||||
+|[Viking](ref/arc-fighter/viking)|X|X||||||X||||||||||||||X|||X||||||X|
+|Warlord|X|X|||||X||||||||||||||||X||||||||X|
+|[Weapon Bearer Squire](ref/arc-fighter/weapon-bearer-squire)|||X||||||X|X||||||||||||||||||||||
+|[Weapon Master](ref/arc-fighter/weapon-master)||X|||||X|||||||||||||||X|||X|||||||
 
 ### Favored Class Bonuses
 

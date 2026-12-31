@@ -372,7 +372,7 @@ its power in everything they do.
 
 **Class:** arcanist
 
-**Modifies or Replaces:** 1st and 9th-level Arcanist Exploits; Consume Spells
+**Modifies or Replaces:** Class Skills; 1st and 9th-level Arcanist Exploits; Consume Spells
 
 **Description:** Based out of Varisia's Twilight Academy, the secretive Harrowed Society focuses its
 efforts on the intellectual study of the region's supernatural quirks and hidden history, and
@@ -444,6 +444,24 @@ on paper.
 to heal others.
 
 ### Archetypes by Feature
+
+|Archetype|Alignment|1st-level Arcanist Exploit|3rd-level Arcanist Exploit|5th-level Arcanist Exploit|7th-level Arcanist Exploit|9th-level Arcanist Exploit|11th-level Arcanist Exploit|13th-level Arcanist Exploit|15th-level Arcanist Exploit|17th-level Arcanist Exploit|19th-level Arcanist Exploit|Class Skills|Consume Spells|Magical Supremacy|Spellbooks|Spellcasting|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Aeromancer](ref/arc-arcanist/aeromancer)||X||X|||X||||||||||
+|[Arcane Tinkerer](ref/arc-arcanist/arcane-tinkerer)||X||X|||X||||||||||
+|[Blade Adept](ref/arc-arcanist/blade-adept)||X|X|||X|||||||||||
+|[Blood Arcanist](ref/arc-arcanist/blood-arcanist)||X|X|||X|||X|||||X|||
+|[Brown-Fur Transmuter](ref/arc-arcanist/brown-fur-transmuter)|||X|||X||||||||X|||
+|[Eldritch Font](ref/arc-arcanist/eldritch-font)|||X||X|||X||||||X|||
+|[Elemental Master](ref/arc-arcanist/elemental-master)||X|X|||X|X||X||||||||
+|[Harrowed Society Student](ref/arc-arcanist/harrowed-society-student)||X||||X||||||X|X||||
+|[Magaambyan Initiate](ref/arc-arcanist/magaambyan-initiate)|X|X||X||X||||X|||||||
+|[Occultist](ref/arc-arcanist/occultist)||X|||X|||||||||X|||
+|[School Savant](ref/arc-arcanist/school-savant)||X|X||X||||||||||||
+|[Spell Specialist](ref/arc-arcanist/spell-specialist)||X|||X|||X|||X||||||
+|[Twilight Sage](ref/arc-arcanist/twilight-sage)||X|||||X||||||X|X||X|
+|[Unlettered Arcanist](ref/arc-arcanist/unlettered-arcanist)|||||||||||||||X|X|
+|[White Mage](ref/arc-arcanist/white-mage)||X||||X|||||||||||
 
 ### Favored Class Bonuses
 

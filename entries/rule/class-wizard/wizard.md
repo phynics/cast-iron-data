@@ -277,7 +277,7 @@ of safety and refuge.
 
 **Class:** wizard
 
-**Modifies or Replaces:** Scribe Scroll; 5th, 10th, and 15th-level Bonus Feats
+**Modifies or Replaces:** Arcane Bond; Scribe Scroll; 5th, 10th, and 15th-level Bonus Feats
 
 **Description:** Many wizards form an arcane bond with an item, but for some this bond becomes a
 powerful mystic union.
@@ -416,7 +416,7 @@ chaos that is primal magic.
 **Class:** wizard
 
 **Modifies or Replaces:** Diviner's Fortune (diviner) or Hand of the Apprentice (universalist),
-5th-level Bonus Feat, 4th-level spell slot
+5th-level Bonus Feat, 4th-level spell slot; Class Skills
 
 **Description:** Those who trade some of their potential to better understand ancient texts and
 scrolls can become learned scroll scholars.
@@ -537,7 +537,7 @@ Bonus Feat
 |[Arcane Bomber](ref/arc-wizard/arcane-bomber)||X|X||||||||||X||||||
 |[Arcane Physician](ref/arc-wizard/arcane-physician)|||X|||||||||||||X|||
 |[Arcane Warden](ref/arc-wizard/arcane-warden)|||X||||X|||||||X|X|X|||
-|[Bonded Wizard](ref/arc-wizard/bonded-wizard)||||||||X|X|X||||||X|||
+|[Bonded Wizard](ref/arc-wizard/bonded-wizard)||X||||||X|X|X||||||X|||
 |[Chronomancer](ref/arc-wizard/chronomancer)||X|||||||X|X|X||||||||
 |[Clocksmith](ref/arc-wizard/clocksmith)||X|X||||X|||||||||X|||
 |[Cruoromancer](ref/arc-wizard/cruoromancer)||X||||||X|X|X|X||||||||
@@ -552,7 +552,7 @@ Bonus Feat
 |[Poleiheira Adherent](ref/arc-wizard/poleiheira-adherent)||X|X||||||||||||||||
 |[Primalist](ref/arc-wizard/primalist)||X||||||X|X||||||||||
 |[Runesage](ref/arc-wizard/runesage)||X|X||||||||||||||||
-|[Scroll Scholar](ref/arc-wizard/scroll-scholar)|||X|||||X||||||||||X|
+|[Scroll Scholar](ref/arc-wizard/scroll-scholar)|||X|||||X||||||X||||X|
 |[Scrollmaster](ref/arc-wizard/scrollmaster)||X|||||||X||||||||||
 |[Shadowcaster](ref/arc-wizard/shadowcaster)||X||||||X|X||||||||||
 |[Siege Mage](ref/arc-wizard/siege-mage)||X|X||||||||||X|||X|||

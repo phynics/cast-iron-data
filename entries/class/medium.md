@@ -419,8 +419,8 @@ channel.
 
 **Class:** medium
 
-**Modifies or Replaces:** Spirit; Taboo; Haunt Channeler; Connection Channel; Location Channel; Ask
-the Spirits; Astral Journey
+**Modifies or Replaces:** Spirit; Shared Seance; Taboo; Haunt Channeler; Connection Channel;
+Location Channel; Ask the Spirits; Astral Journey
 
 **Description:** Outer channelers invite extraplanar entities to inhabit them, allowing the likes of
 angels and demons to use them as vessels in exchange for power.
@@ -508,7 +508,7 @@ wendo, powerful and mysterious entities that walk Golarion while shaping fate an
 
 **Class:** medium
 
-**Modifies or Replaces:** Spirit; Spirit Mastery; Spirit Surge; Taboo
+**Modifies or Replaces:** Spirit; Trance of Three; Spirit Mastery; Spirit Surge; Taboo
 
 **Description:** A vessel of the failed channels the spirits of those who attempted the Test of the
 Starstone but failed; these spirits grant the medium abilities wrought from the spirits' ultimate
@@ -531,7 +531,7 @@ exist outside the boundaries of the sane multiverse.
 |[Kami Medium](ref/arc-medium/kami-medium)|||X||X||X||X|X||||X|X|||||||X||
 |[Medium of the Master](ref/arc-medium/medium-of-the-master)||X||||X||||||X|||X||X|X|X|X|||X|
 |[Nexian Channeler](ref/arc-medium/nexian-channeler)|||X|X|X||X|X|X|X|X||X||X||||||X|X|X|
-|[Outer Channeler](ref/arc-medium/outer-channeler)|||X||X||X||X|X|||||X|||||||X||
+|[Outer Channeler](ref/arc-medium/outer-channeler)|||X||X||X||X|X||X|||X|||||||X||
 |[Reanimated Medium](ref/arc-medium/reanimated-medium)||||X|||X||X|X|||X||X|||||||X||
 |[Relic Channeler](ref/arc-medium/relic-channeler)|||||||X||X|X|||||X|||||||||
 |[Rivethun Spirit Channeler](ref/arc-medium/rivethun-spirit-channeler)||||||||||X||||X|X|X||||X||X||
@@ -540,7 +540,7 @@ exist outside the boundaries of the sane multiverse.
 |[Storm Dreamer](ref/arc-medium/storm-dreamer)|||||||X||X|X||||||||||X||||
 |[Storyteller](ref/arc-medium/storyteller)||||X|||X|||X|X|X|||X|X||||X|X|X|X|
 |[Uda Wendo](ref/arc-medium/uda-wendo)||||||X|X||X|X||X|||X|||||||||
-|[Vessel of the Failed](ref/arc-medium/vessel-of-the-failed)|||||||||||||||X|||||X|X|X||
+|[Vessel of the Failed](ref/arc-medium/vessel-of-the-failed)|||||||||||||||X|||||X|X|X|X|
 |[Voice of the Void](ref/arc-medium/voice-of-the-void)|||||||X||||||||X|||||||X||
 
 ### Favored Class Bonuses

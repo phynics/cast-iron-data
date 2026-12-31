@@ -427,7 +427,7 @@ throughout the world so that he might better protect those entrusted to his care
 **Class:** samurai
 
 **Modifies or Replaces:** Weapon and Armor Proficiency; Mount; Weapon Expertise; Banner; Greater
-Banner; Challenge; Mounted Archer; Demanding Challange; Bonus Combat Feats
+Banner; Challenge; Mounted Archer; Demanding Challenge; Bonus Combat Feats
 
 **Description:** Warrior poets often study calligraphy, flower arrangement, poetry, and other
 courtly arts, but when called to battle, they treat combat as its own art form, fighting with beauty
@@ -444,7 +444,7 @@ Minkai.
 
 ### Archetypes by Feature
 
-|Archetype|Alignment|Banner|Greater Banner|Bonus Combat Feats|Challenge|Demanding Challange|Honorable Stand|Mount|Mounted Archer|Mounted Charge|Resolve|Greater Resolve|True Resolve|Weapon Expertise|Weapon/Armor Proficiency|
+|Archetype|Alignment|Banner|Greater Banner|Bonus Combat Feats|Challenge|Demanding Challenge|Honorable Stand|Mount|Mounted Archer|Mounted Charge|Resolve|Greater Resolve|True Resolve|Weapon Expertise|Weapon/Armor Proficiency|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |[Brawling Blademaster](ref/arc-samurai/brawling-blademaster)||X|X|||||X|X|||||X|X|
 |[Ironbound Sword](ref/arc-samurai/ironbound-sword)||X|X|||||||||||X||

@@ -387,7 +387,8 @@ animals.
 
 **Class:** bloodrager
 
-**Modifies or Replaces:** Bonus Feats; Bonus Spells; Bloodline Powers; Saving Throws
+**Modifies or Replaces:** Bonus Feats; Bonus Spells; Bloodline Powers; Saving Throws; Bloodrage;
+Greater Bloodrage; Mighty Bloodrage
 
 **Description:** While most bloodragers manifest only one bloodline, there are some that, through
 some quirk of heredity or the conjunction of other powers, manifest two.
@@ -417,8 +418,8 @@ bloodragers called greenragers.
 
 **Class:** bloodrager
 
-**Modifies or Replaces:** Weapon/Armor Proficiencies; Fast Movement; Uncanny Dodge; Improved Uncanny
-Dodge; [Damage Reduction](ref/rule/damage-reduction)
+**Modifies or Replaces:** Weapon/Armor Proficiencies; Bloodline; Fast Movement; Uncanny Dodge;
+Improved Uncanny Dodge; [Damage Reduction](ref/rule/damage-reduction)
 
 **Description:** All changelings have the potential to transform into hags, but the process is a
 slow one, requiring several nights to complete. When left incomplete - by virtue of a wily
@@ -535,20 +536,20 @@ so-called polite society.
 |[Bloodline Familiars](ref/arc-bloodrager/bloodline-familiars)||||X||||||||X||X||||||||||||||||||
 |[Bloodrider](ref/arc-bloodrager/bloodrider)|||||||X||||||||||||||||||X||||X|X||
 |[Bloody-Knuckled Rowdy](ref/arc-bloodrager/bloody-knuckled-rowdy)||||||||||||||||||||X|||||X|||X|X|X||
-|[Crossblooded Rager](ref/arc-bloodrager/crossblooded-rager)|||||||||||X||||||X|X|||||||||X|||||
-|[Enlightened Bloodrager](ref/arc-bloodrager/enlightened-bloodrager)||||||||||||X|X|X||||X|||X|X|X|||||X||||
+|[Crossblooded Rager](ref/arc-bloodrager/crossblooded-rager)|||||||||||X|||X|X|X|X|X|||||||||X|||||
+|[Enlightened Bloodrager](ref/arc-bloodrager/enlightened-bloodrager)||||||||||||X|X|X|X||||||X|X|X|||||X||||
 |[Greenrager](ref/arc-bloodrager/greenrager)|||X|||X|X|||||||||||||||||||||||||
-|[Hag-Riven](ref/arc-bloodrager/hag-riven)|X|||||||||||||||||||X|||||X||||X|X|X|
+|[Hag-Riven](ref/arc-bloodrager/hag-riven)|X|||X||||||||||||||||X|||||X||||X|X|X|
 |[Id Rager](ref/arc-bloodrager/id-rager)||||X|X||||||X|||X||||||||||X||||X||||
 |[Metamagic Rager](ref/arc-bloodrager/metamagic-rager)||||||||||||||||||||||||||||||X||
 |[Primalist](ref/arc-bloodrager/primalist)||||X||||||||||||||||||||||||||||
-|[Prowler at World's End](ref/arc-bloodrager/prowler-at-worlds-end)|||||||X|X|X||X||||X|X||||||||||||||||
+|[Prowler at World's End](ref/arc-bloodrager/prowler-at-worlds-end)|||||||X|X|X||X|||||X|X|||||||||||||||
 |[Rageshaper](ref/arc-bloodrager/rageshaper)|||X|||||||||||||||||||||||||||X||
 |[Spelleater](ref/arc-bloodrager/spelleater)||||||||||||||||||||X|||||||||X|X||
 |[Steelblood](ref/arc-bloodrager/steelblood)|X|||||||||||||||||||X|||||X||||X|X||
 |[Symbol Striker](ref/arc-bloodrager/symbol-striker)||||||X|X|X||X|||||||||X||||||X|||||||
 |[Untouchable Rager](ref/arc-bloodrager/untouchable-rager)||X||||||||||||X||||||||||X||||X||||
-|[Urban Bloodrager](ref/arc-bloodrager/urban-bloodrager)|X||X|||||||||||X|||||X|X|||||||||||X|
+|[Urban Bloodrager](ref/arc-bloodrager/urban-bloodrager)|X||X||||||||||||X||||X|X|||||||||||X|
 
 ### Favored Class Bonuses
 

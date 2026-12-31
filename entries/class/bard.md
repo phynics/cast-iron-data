@@ -300,8 +300,8 @@ of the wild and those in the underbellies of cities.
 
 **Class:** bard
 
-**Modifies or Replaces:** Countersong; Suggestion; Mass Suggestion; Versatile Performance;
-Well-Versed; Lore Master; Jack-of-All-Trades
+**Modifies or Replaces:** Countersong; Suggestion; Mass Suggestion; Bardic Knowledge; Versatile
+Performance; Well-Versed; Lore Master; Jack-of-All-Trades
 
 **Description:** A master of the martial applications of steel and spell, the arcane duelist blends
 both into a lethal combination.
@@ -339,7 +339,8 @@ of their artistic brethren.
 
 **Class:** bard
 
-**Modifies or Replaces:** Fascinate; Dirge of Doom; Frightening Tune; Versatile Performance
+**Modifies or Replaces:** Fascinate; Dirge of Doom; Frightening Tune; Versatile Performance;
+Suggestion; Mass Suggestion
 
 **Description:** Argent voices are agents of the Silver Ravens that dedicate themselves to the study
 of the magical performance are known as the "Song of Silver".
@@ -349,7 +350,8 @@ of the magical performance are known as the "Song of Silver".
 **Class:** bard
 
 **Modifies or Replaces:** Weapon Proficiency; Spellcasting; Bardic Knowledge; Dirge of Doom;
-Distraction; Fascinate; Inspire Competence; Lore Master; Soothing Performance
+Distraction; Fascinate; Inspire Competence; 2nd-level Versatile Performance; Well-Versed; Lore
+Master; Soothing Performance; Suggestion; Mass Suggestion
 
 **Description:** Arrowsong minstrels combine the elven traditions of archery, song, and spellcasting
 into a seamless harmony of dazzling magical effects.
@@ -464,7 +466,8 @@ their allies to match their clever repartee and acrobatic feats.
 
 **Class:** bard
 
-**Modifies or Replaces:** Bardic Performance, Bardic Knowledge, Lore Master, Dirge of Doom
+**Modifies or Replaces:** Weapon and Armor Proficiency; Bardic Performance; Bardic Knowledge; Lore
+Master; Dirge of Doom; Deity
 
 **Description:** Many bards of Sarenrae's faith hone their skills with dance and scimitar to become
 dervish dancers.
@@ -482,8 +485,9 @@ demagogue seeks to inflame and ignite his audience.
 
 **Class:** bard
 
-**Modifies or Replaces:** Suggestion; Mass Suggestion; Dirge of Doom; Frightening Tune; Bardic
-Knowledge; Lore Master; Versatile Performance; Soothing Performance; Deadly Performance
+**Modifies or Replaces:** Suggestion; Mass Suggestion; Dirge of Doom; Frightening Tune; Weapon and
+Armor Proficiency; Bardic Knowledge; Bardic Performance; Lore Master; Versatile Performance;
+Soothing Performance; Deadly Performance
 
 **Description:** Not all bards inspire others with their performances. Dervish dancers enter a
 near-mystical trance that allows them to push their bodies beyond normal limits.
@@ -562,7 +566,7 @@ and learns their ancient tactics.
 
 **Class:** bard
 
-**Modifies or Replaces:** Deity; Versatile Performance
+**Modifies or Replaces:** Deity; Alignment; Versatile Performance
 
 **Description:** Faith singers show their faith in their deity with songs or other appropriate
 performances.
@@ -656,7 +660,7 @@ of agent are among its most infamous and widespread.
 **Class:** bard
 
 **Modifies or Replaces:** Bardic Knowledge; Inspire Courage; Inspire Competence; Inspire Greatness;
-Countersong; Distraction; Inspire Greatness; Versatile Performance; Well-Versed; Lore Master
+Countersong; Distraction; Versatile Performance; Well-Versed; Lore Master
 
 **Description:** Hoaxers specialize in creating valuable-looking counterfeits and infusing these
 false treasures with dangerous magic to make their marks more vulnerable to future swindles.
@@ -694,7 +698,7 @@ objects in the air simultaneously.
 **Class:** bard
 
 **Modifies or Replaces:** Class Skills; Bardic Knowledge; Dirge of Doom; Soothing Performance;
-Well-Versed
+Bardic Performance; Well-Versed; Fascinate
 
 **Description:** Some bards have an exceptional ability to use their musical performances to
 entrance the world's wilder creatures.
@@ -879,7 +883,8 @@ providing a balm for the wounded body.
 
 **Class:** bard
 
-**Modifies or Replaces:** Soothing Performance; Versatile Performance; Well-Versed; Lore Master
+**Modifies or Replaces:** Soothing Performance; Bardic Performance; Versatile Performance;
+Well-Versed; Lore Master
 
 **Description:** While most bards, on occasion, sing mournful tunes or craft elegies that depict the
 deepest sadness or the most profound suffering, the sorrowsoul has known tragedy and loss on a level
@@ -986,88 +991,88 @@ elemental waters from which life first sprang.
 **Class:** bard
 
 **Modifies or Replaces:** Bardic Knowledge; Inspire Competence; Dirge of Doom; Frightening Tune;
-Versatile Performance; Lore Master; Jack-of-All-Trades
+Versatile Performance; Lore Master; Jack-of-All-Trades; Countersong
 
 **Description:** The wit is a master of clever repartee and verbal dueling, moving through noble
 courts like a fish through water.
 
 ### Archetypes by Feature
 
-|Archetype|Alignment|Bardic Knowledge|Bardic Performance|Class Skills|Countersong|Deadly Performance|Dirge of Doom|Distraction|Fascinate|Frightening Tune|Inspire Competence|Inspire Courage|Inspire Courage +1|Inspire Greatness|Inspire Heroics|Jack-of-All-Trades|Key Ability Score|Lore Master|5th-level Lore Master|Soothing Performance|Spellcasting|Suggestion|Mass Suggestion|Versatile Performance|2nd-level Versatile Performance|Weapon/Armor Proficiency|Well-Versed|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Animal Speaker](ref/arc-bard/animal-speaker)|||||||||X||X|||||||||||X|X||||X|
-|[Arcane Duelist](ref/arc-bard/arcane-duelist)|||||X|||||||||||X||X||||X|X|X|||X|
-|[Arcane Healer](ref/arc-bard/arcane-healer)||||||||||||||||||X||||||X||||
-|[Archaeologist](ref/arc-bard/archaeologist)|||X|||||||||||||||||||||X|||X|
-|[Archivist](ref/arc-bard/archivist)||||||||||||X||||X||X||||X|X|X|||X|
-|[Argent Voice](ref/arc-bard/argent-voice)|||||||X||X|X||||||||||||||X||||
-|[Arrowsong Minstrel](ref/arc-bard/arrowsong-minstrel)||X|||||X|X|X||X|||||||X||X|X|||||X||
-|[Averaka Arbiter](ref/arc-bard/averaka-arbiter)|||||||X||||X|||||||||||||X|||X|
-|[Brazen Deceiver](ref/arc-bard/brazen-deceiver)||X|||X|||X||||||||||X||||||X|||X|
-|[Buccaneer](ref/arc-bard/buccaneer)||X||||||||||||||||X||||X|X|||||
-|[Busker](ref/arc-bard/busker)|||X|||||||||||||||||||||||||
-|[Celebrity](ref/arc-bard/celebrity)|||||||X|||||X||||||X||||||||||
-|[Chelish Diva](ref/arc-bard/chelish-diva)||X|||||X||||X|||||||X|||||||||X|
-|[Chronicler of Worlds](ref/arc-bard/chronicler-of-worlds)|X|X||||||||||||X|X||X|||||||X|||X|
-|[Court Bard](ref/arc-bard/court-bard)||X|||||X|||X|X|X||||X||X||||||||||
-|[Court Fool](ref/arc-bard/court-fool)||X|||X||||||X|||||||X||||||||||
-|[Cultivator](ref/arc-bard/cultivator)||X||X|X|||||||||||||X|||X||||||X|
-|[Daredevil](ref/arc-bard/daredevil)||X||||||||||X||||||X||||||X|||X|
-|[Dawnflower Dervish](ref/arc-bard/dawnflower-dervish)||X|X||||X|||||||||||X||||||||||
-|[Demagogue](ref/arc-bard/demagogue)|||||||||||||X|||||X||||X|X|||||
-|[Dervish Dancer](ref/arc-bard/dervish-dancer)||X||||X|X|||X||||||||X||X||X|X|X||||
-|[Detective](ref/arc-bard/detective)||X||||||||||X||X|X|||||||||X|||X|
-|[Dirge Bard](ref/arc-bard/dirge-bard)||||||||||||||||X||X||||||X|||X|
-|[Disciple of the Forked Tongue](ref/arc-bard/disciple-of-the-forked-tongue)||||||||||||X||X||||||||||X||||
-|[Dragon Herald](ref/arc-bard/dragon-herald)||X|||X||||X||X||||X|X||X||X||||||X||
-|[Dragon Yapper](ref/arc-bard/dragon-yapper)|||||||X||X|||||||||||||||X||||
-|[Duettist](ref/arc-bard/duettist)||X|||||X|||X||||||X||X||||||X|||X|
-|[Dwarven Scholar](ref/arc-bard/dwarven-scholar)||||||||||||X|||||X|||||X||X||X||
-|[Faith Singer](ref/arc-bard/faith-singer)||||||||||||||||||||||||X||||
-|[Fey Courtier](ref/arc-bard/fey-courtier)|||||||X|||X|X||||X|||||||||X||||
-|[Fey Prankster](ref/arc-bard/fey-prankster)||X|||X||X|||||X||||||X|||||||||X|
-|[Filidh](ref/arc-bard/filidh)||||||X|X|||||X|||X||||||X|X||||X||
-|[First World Minstrel](ref/arc-bard/first-world-minstrel)||X|||||X|||||X|||||||||X||||||X|
-|[Flame Dancer](ref/arc-bard/flame-dancer)|||||X||X||||X|||||||||||X||||||
-|[Flamesinger](ref/arc-bard/flamesinger)||X||||||||||X||||||X||||||X||||
-|[Fortune-Teller](ref/arc-bard/fortune-teller)|||X||X||X|X|||||||||||||X||||||X|
-|[Geisha](ref/arc-bard/geisha)||X||||||||||||||||||||||||X||
-|[Hatharat Agent](ref/arc-bard/hatharat-agent)||X|||||X||||||||||||||||||||X|
-|[Hoaxer](ref/arc-bard/hoaxer)||X|||X|||X|||X|X||X||||X||||||X|||X|
-|[Impervious Messenger](ref/arc-bard/impervious-messenger)||X|||||X||X|X||||||||||||X|X||||X|
-|[Juggler](ref/arc-bard/juggler)||X||||||||||||||||X||X||||X||X|X|
-|[Lotus Geisha](ref/arc-bard/lotus-geisha)||X||||||||||||||||X||||||||X|X|
-|[Luring Piper](ref/arc-bard/luring-piper)||X||X|||X|||||||||||||X|||||||X|
-|[Magician](ref/arc-bard/magician)||X|||X||X|||X||X||||X||X||||||X|||X|
-|[Masked Performer](ref/arc-bard/masked-performer)||X|||X||||||X|||||||X||||X|X|X||||
-|[Mute Musician](ref/arc-bard/mute-musician)||X||||||||X|X||||X|X|||||||X|X|||X|
-|[Negotiator](ref/arc-bard/negotiator)||X|X|||||||||||||||X||||||X||||
-|[Phrenologist](ref/arc-bard/phrenologist)||X|||||||X||X|X||||X|||||||||||X|
-|[Pitax: Academy of Grand Arts](ref/arc-bard/pitax-academy-of-grand-arts)||||||||||||||||||||||||X||||
-|[Plant Speaker](ref/arc-bard/plant-speaker)||X||||||||||||X||||X|||||||||X|
-|[Prankster](ref/arc-bard/prankster)|||||||||X|||||||||X||||X|X|||||
-|[Provocateur](ref/arc-bard/provocateur)||X||||||||||||||||||||X|X||X|||
-|[Ringleader (AG)](ref/arc-bard/ringleader-ag)|||X|||||||||||||||||X||X|X|X|||X|
-|[Ringleader (UI)](ref/arc-bard/ringleader-ui)|||||||X|||X|X|||||||X||||||X|||X|
-|[Sandman](ref/arc-bard/sandman)||X||||X|||||X|X||X|X|||X||||X|X|X||||
-|[Savage Skald](ref/arc-bard/savage-skald)|||||||||X|||||||X||||X||X|X|||||
-|[Sea Singer](ref/arc-bard/sea-singer)||X|||X||||||X|||||||||||X|X|X|||X|
-|[Shadow Puppeteer](ref/arc-bard/shadow-puppeteer)|||||||||||X|X||||||||||||||||
-|[Silver Balladeer](ref/arc-bard/silver-balladeer)|X|||||||||||||X||||||||X|X||X||X|
-|[Solacer](ref/arc-bard/solacer)||X||X|X|||||||||||X||X||||||X||||
-|[Songhealer](ref/arc-bard/songhealer)||||||X||||X||||||||||||||X||||
-|[Sorrowsoul](ref/arc-bard/sorrowsoul)||||||||||||||||||X||X||||X|||X|
-|[Sound Striker](ref/arc-bard/sound-striker)|||||||||||X|||||||||||X||||||
-|[Speaker of the Palatine Eye](ref/arc-bard/speaker-of-the-palatine-eye)||||X|X|||||||||||X|||||X|||||||
-|[Stonesinger](ref/arc-bard/stonesinger)|||X||X||X||||||||||||||X|||||||
-|[Street Performer](ref/arc-bard/street-performer)||X|||X||||||X|X||X|X|||X||||||||||
-|[Studious Librarian](ref/arc-bard/studious-librarian)||||||X|X|X||||||||X||||||X|X|||||
-|[Thundercaller](ref/arc-bard/thundercaller)||X|||||X|||X|X|||||||||||X|X|||||
-|[Voice of Brigh](ref/arc-bard/voice-of-brigh)|||||||X||X|X||||||||||X||||||||
-|[Voice of the Wild](ref/arc-bard/voice-of-the-wild)||X|||X||X||||X||||X|X||||||||X||||
-|[Wasteland Chronicler](ref/arc-bard/wasteland-chronicler)||X|||||||||X|||||||||||||||||
-|[Watersinger](ref/arc-bard/watersinger)|||||||||X||X||||||||X|||X|X|||||
-|[Wit](ref/arc-bard/wit)||X|||||X|||X|X|||||X||X||||||X||||
+|Archetype|Alignment|Bardic Knowledge|Bardic Performance|Class Skills|Countersong|Deadly Performance|Deity|Dirge of Doom|Distraction|Fascinate|Frightening Tune|Inspire Competence|Inspire Courage|Inspire Courage +1|Inspire Greatness|Inspire Heroics|Jack-of-All-Trades|Key Ability Score|Lore Master|5th-level Lore Master|Soothing Performance|Spellcasting|Suggestion|Mass Suggestion|Versatile Performance|2nd-level Versatile Performance|Weapon/Armor Proficiency|Well-Versed|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Animal Speaker](ref/arc-bard/animal-speaker)||||||||||X||X|||||||||||X|X||||X|
+|[Arcane Duelist](ref/arc-bard/arcane-duelist)||X|||X||||||||||||X||X||||X|X|X|||X|
+|[Arcane Healer](ref/arc-bard/arcane-healer)|||||||||||||||||||X||||||X||||
+|[Archaeologist](ref/arc-bard/archaeologist)|||X||||||||||||||||||||||X|||X|
+|[Archivist](ref/arc-bard/archivist)|||||||||||||X||||X||X||||X|X|X|||X|
+|[Argent Voice](ref/arc-bard/argent-voice)||||||||X||X|X||||||||||||X|X|X||||
+|[Arrowsong Minstrel](ref/arc-bard/arrowsong-minstrel)||X||||||X|X|X||X|||||||X||X|X|X|X||X|X|X|
+|[Averaka Arbiter](ref/arc-bard/averaka-arbiter)||||||||X||||X|||||||||||||X|||X|
+|[Brazen Deceiver](ref/arc-bard/brazen-deceiver)||X|||X||||X||||||||||X||||||X|||X|
+|[Buccaneer](ref/arc-bard/buccaneer)||X|||||||||||||||||X||||X|X|||||
+|[Busker](ref/arc-bard/busker)|||X||||||||||||||||||||||||||
+|[Celebrity](ref/arc-bard/celebrity)||||||||X|||||X||||||X||||||||||
+|[Chelish Diva](ref/arc-bard/chelish-diva)||X||||||X||||X|||||||X|||||||||X|
+|[Chronicler of Worlds](ref/arc-bard/chronicler-of-worlds)|X|X|||||||||||||X|X||X|||||||X|||X|
+|[Court Bard](ref/arc-bard/court-bard)||X||||||X|||X|X|X||||X||X||||||||||
+|[Court Fool](ref/arc-bard/court-fool)||X|||X|||||||X|||||||X||||||||||
+|[Cultivator](ref/arc-bard/cultivator)||X||X|X||||||||||||||X|||X||||||X|
+|[Daredevil](ref/arc-bard/daredevil)||X|||||||||||X||||||X||||||X|||X|
+|[Dawnflower Dervish](ref/arc-bard/dawnflower-dervish)||X|X||||X|X|||||||||||X||||||||X||
+|[Demagogue](ref/arc-bard/demagogue)||||||||||||||X|||||X||||X|X|||||
+|[Dervish Dancer](ref/arc-bard/dervish-dancer)||X|X|||X||X|||X||||||||X||X||X|X|X||X||
+|[Detective](ref/arc-bard/detective)||X|||||||||||X||X|X|||||||||X|||X|
+|[Dirge Bard](ref/arc-bard/dirge-bard)|||||||||||||||||X||X||||||X|||X|
+|[Disciple of the Forked Tongue](ref/arc-bard/disciple-of-the-forked-tongue)|||||||||||||X||X||||||||||X||||
+|[Dragon Herald](ref/arc-bard/dragon-herald)||X|||X|||||X||X||||X|X||X||X||||||X||
+|[Dragon Yapper](ref/arc-bard/dragon-yapper)||||||||X||X|||||||||||||||X||||
+|[Duettist](ref/arc-bard/duettist)||X||||||X|||X||||||X||X||||||X|||X|
+|[Dwarven Scholar](ref/arc-bard/dwarven-scholar)|||||||||||||X|||||X|||||X||X||X||
+|[Faith Singer](ref/arc-bard/faith-singer)|X||||||X||||||||||||||||||X||||
+|[Fey Courtier](ref/arc-bard/fey-courtier)||||||||X|||X|X||||X|||||||||X||||
+|[Fey Prankster](ref/arc-bard/fey-prankster)||X|||X|||X|||||X||||||X|||||||||X|
+|[Filidh](ref/arc-bard/filidh)||||||X||X|||||X|||X||||||X|X||||X||
+|[First World Minstrel](ref/arc-bard/first-world-minstrel)||X||||||X|||||X|||||||||X||||||X|
+|[Flame Dancer](ref/arc-bard/flame-dancer)|||||X|||X||||X|||||||||||X||||||
+|[Flamesinger](ref/arc-bard/flamesinger)||X|||||||||||X||||||X||||||X||||
+|[Fortune-Teller](ref/arc-bard/fortune-teller)|||X||X|||X|X|||||||||||||X||||||X|
+|[Geisha](ref/arc-bard/geisha)||X|||||||||||||||||||||||||X||
+|[Hatharat Agent](ref/arc-bard/hatharat-agent)||X||||||X||||||||||||||||||||X|
+|[Hoaxer](ref/arc-bard/hoaxer)||X|||X||||X|||X|X||X||||X||||||X|||X|
+|[Impervious Messenger](ref/arc-bard/impervious-messenger)||X||||||X||X|X||||||||||||X|X||||X|
+|[Juggler](ref/arc-bard/juggler)||X|||||||||||||||||X||X||||X||X|X|
+|[Lotus Geisha](ref/arc-bard/lotus-geisha)||X|||||||||||||||||X||||||||X|X|
+|[Luring Piper](ref/arc-bard/luring-piper)||X|X|X||||X||X|||||||||||X|||||||X|
+|[Magician](ref/arc-bard/magician)||X|||X|||X|||X||X||||X||X||||||X|||X|
+|[Masked Performer](ref/arc-bard/masked-performer)||X|||X|||||||X|||||||X||||X|X|X||||
+|[Mute Musician](ref/arc-bard/mute-musician)||X|||||||||X|X||||X|X|||||||X|X|||X|
+|[Negotiator](ref/arc-bard/negotiator)||X|X||||||||||||||||X||||||X||||
+|[Phrenologist](ref/arc-bard/phrenologist)||X||||||||X||X|X||||X|||||||||||X|
+|[Pitax: Academy of Grand Arts](ref/arc-bard/pitax-academy-of-grand-arts)|||||||||||||||||||||||||X||||
+|[Plant Speaker](ref/arc-bard/plant-speaker)||X|||||||||||||X||||X|||||||||X|
+|[Prankster](ref/arc-bard/prankster)||||||||||X|||||||||X||||X|X|||||
+|[Provocateur](ref/arc-bard/provocateur)||X|||||||||||||||||||||X|X||X|||
+|[Ringleader (AG)](ref/arc-bard/ringleader-ag)|||X||||||||||||||||||X||X|X|X|||X|
+|[Ringleader (UI)](ref/arc-bard/ringleader-ui)||||||||X|||X|X|||||||X||||||X|||X|
+|[Sandman](ref/arc-bard/sandman)||X||||X||||||X|X||X|X|||X||||X|X|X||||
+|[Savage Skald](ref/arc-bard/savage-skald)||||||||||X|||||||X||||X||X|X|||||
+|[Sea Singer](ref/arc-bard/sea-singer)||X|||X|||||||X|||||||||||X|X|X|||X|
+|[Shadow Puppeteer](ref/arc-bard/shadow-puppeteer)||||||||||||X|X||||||||||||||||
+|[Silver Balladeer](ref/arc-bard/silver-balladeer)|X||||||||||||||X||||||||X|X||X||X|
+|[Solacer](ref/arc-bard/solacer)||X||X|X||||||||||||X||X||||||X||||
+|[Songhealer](ref/arc-bard/songhealer)||||||X|||||X||||||||||||||X||||
+|[Sorrowsoul](ref/arc-bard/sorrowsoul)|||X||||||||||||||||X||X||||X|||X|
+|[Sound Striker](ref/arc-bard/sound-striker)||||||||||||X|||||||||||X||||||
+|[Speaker of the Palatine Eye](ref/arc-bard/speaker-of-the-palatine-eye)||||X|X||||||||||||X|||||X|||||||
+|[Stonesinger](ref/arc-bard/stonesinger)|||X||X|||X||||||||||||||X|||||||
+|[Street Performer](ref/arc-bard/street-performer)||X|||X|||||||X|X||X|X|||X||||||||||
+|[Studious Librarian](ref/arc-bard/studious-librarian)||||||X||X|X||||||||X||||||X|X|||||
+|[Thundercaller](ref/arc-bard/thundercaller)||X||||||X|||X|X|||||||||||X|X|||||
+|[Voice of Brigh](ref/arc-bard/voice-of-brigh)||||||||X||X|X||||||||||X||||||||
+|[Voice of the Wild](ref/arc-bard/voice-of-the-wild)||X|||X|||X||||X||||X|X||||||||X||||
+|[Wasteland Chronicler](ref/arc-bard/wasteland-chronicler)||X||||||||||X|||||||||||||||||
+|[Watersinger](ref/arc-bard/watersinger)||||||||||X||X||||||||X|||X|X|||||
+|[Wit](ref/arc-bard/wit)||X|||X|||X|||X|X|||||X||X||||||X||||
 
 ### Favored Class Bonuses
 

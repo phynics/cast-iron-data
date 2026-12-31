@@ -249,7 +249,7 @@ training in acrobatics is a valuable boon for rogues.
 
 **Class:** rogue
 
-**Modifies or Replaces:** Uncanny Dodge
+**Modifies or Replaces:** Uncanny Dodge; Improved Uncanny Dodge
 
 **Description:** Bandits tend to have a variety of skills; sometimes these skills are similar to a
 ranger's, but a bandit's tactics always deal with surprise followed by intimidation, with the clear
@@ -287,7 +287,7 @@ of the wealthy and forgotten tombs alike.
 
 **Class:** rogue
 
-**Modifies or Replaces:** 2nd, 4th, 6th-level Rogue Talents; Sneak Attack; Trap Sense
+**Modifies or Replaces:** Class Skills; 2nd, 4th, 6th-level Rogue Talents; Sneak Attack; Trap Sense
 
 **Description:** Carnivalists train their miniature minions to perform acts of larceny and often
 hide their true talents behind theatrical sideshows.
@@ -379,7 +379,7 @@ up those around her and periodically takes them down.
 
 **Class:** rogue
 
-**Modifies or Replaces:** Class Skills; Trapfinding; Trap Sense
+**Modifies or Replaces:** Class Skills; Trapfinding; 2nd-level Rogue Talents; Trap Sense
 
 **Description:** Desert raider learn the secrets of the deserts and become inured to their dangers.
 
@@ -436,8 +436,8 @@ the destruction of the gillmen's homeland.
 
 **Class:** rogue
 
-**Modifies or Replaces:** Armor Proficiency; Skills; Trap Sense; Sneak Attack; Rogue Talents;
-Uncanny Dodge; Improved Uncanny Dodge
+**Modifies or Replaces:** Skill Ranks; Armor Proficiency; Skills; Trap Sense; Sneak Attack; Rogue
+Talents; Uncanny Dodge; Improved Uncanny Dodge; Advanced Talents
 
 **Description:** Students of arcane magic, legerdemain, and stealth, eldritch scoundrels are a rare
 breed of adventurer most commonly found seeking lost and valuable arcane writings in the ruins of
@@ -515,7 +515,7 @@ infrastructure.
 **Class:** rogue
 
 **Modifies or Replaces:** Weapon Proficiencies; Trapfinding; Sneak Attack; Trap Finding; 6th-level
-Rogue Talent; Uncanny Dodge; Improved Uncanny Dodge
+Rogue Talent; Trap Sense; Uncanny Dodge; Improved Uncanny Dodge
 
 **Description:** Gun smugglers are adept at procuring firearms and concealing their secret weapons
 
@@ -626,7 +626,8 @@ and lead them to freedom.
 
 **Class:** rogue
 
-**Modifies or Replaces:** Class Skills; Sneak Attack; Trapfinding; Trap Sense; Master Strike
+**Modifies or Replaces:** Class Skills; Sneak Attack; Trapfinding; Rogue Talents; Trap Sense; Master
+Strike
 
 **Description:** Phantom thieves come from the ranks of the elite, having grown bored with their
 finery, and seek thrills from acts of daring, skill, and crime.
@@ -635,7 +636,7 @@ finery, and seek thrills from acts of daring, skill, and crime.
 
 **Class:** rogue
 
-**Modifies or Replaces:** Trapfinding; 2nd-level Rogue Talent; Trapfinding
+**Modifies or Replaces:** Trapfinding; 2nd-level Rogue Talent; Trap Sense
 
 **Description:** A pirate breaks from the confines of country and king to commit her crimes upon the
 high seas.
@@ -789,8 +790,8 @@ Uncanny Dodge
 
 **Class:** rogue
 
-**Modifies or Replaces:** Weapon/Armor Proficiency; Class Skills; Trapfinding; Rogue Talent;
-Advanced Rogue Talent; Trap Sense 1-4
+**Modifies or Replaces:** Skill Ranks; Weapon/Armor Proficiency; Class Skills; Trapfinding; Rogue
+Talent; Advanced Rogue Talent; Trap Sense 1-4
 
 **Description:** (Half-Orc Only) Pushed into a life of crime by the society around them, half-orcs
 gravitate toward criminal activities that suit them best.
@@ -912,8 +913,8 @@ finesse.
 
 **Class:** rogue
 
-**Modifies or Replaces:** Trapfinding; Trap Sense; Uncanny Dodge; Improved Uncanny Dodge; 4th,
-8th-level Rogue Talent
+**Modifies or Replaces:** Sneak Attack; Trapfinding; Trap Sense; Uncanny Dodge; Improved Uncanny
+Dodge; 4th, 8th-level Rogue Talent
 
 **Description:** Tidal tricksters roam the seas, using their skillful mastery of the currents to
 move across aquatic battlefields and throw their enemies off-balance.
@@ -971,11 +972,11 @@ foe knows it has begun.
 |Archetype|Armor Proficiency|Class Skills|Evasion|Improved Evasion|Master Strike|Rogue Talents|2nd-level Rogue Talent|4th-level Rogue Talent|6th-level Rogue Talent|8th-level Rogue Talent|10th-level Rogue Talent|12th-level Rogue Talent|14th-level Rogue Talent|16th-level Rogue Talent|18th-level Rogue Talent|20th-level Rogue Talent|Advanced Talents|Skill Ranks|Sneak Attack|Trap Sense|Trap Sense 1|Trap Sense 2|Trap Sense 3|Trap Sense 4|Trapfinding|Uncanny Dodge|Improved Uncanny Dodge|Weapon Proficiency|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |[Acrobat](ref/arc-rogue/acrobat)||||||||||||||||||||X|||||X||||
-|[Bandit](ref/arc-rogue/bandit)||||||||||||||||||||||||||X|||
+|[Bandit](ref/arc-rogue/bandit)||||||||||||||||||||||||||X|X||
 |[Bekyar Kidnapper](ref/arc-rogue/bekyar-kidnapper)||||||||||||||||||||X|||||X||||
 |[Bellflower Irrigator](ref/arc-rogue/bellflower-irrigator)||||||||X|||||||||||||||||X|X|X||
 |[Burglar](ref/arc-rogue/burglar)||||||||||||||||||||||||||X|X||
-|[Carnivalist](ref/arc-rogue/carnivalist)|||||||X|X|X||||||||||X|X|||||||||
+|[Carnivalist](ref/arc-rogue/carnivalist)||X|||||X|X|X||||||||||X|X|||||||||
 |[Cat Burglar](ref/arc-rogue/cat-burglar)||||||||||||||||||||||||||X|X||
 |[Chameleon](ref/arc-rogue/chameleon)||||||||||||||||||||X|||||X||||
 |[Charlatan](ref/arc-rogue/charlatan)||||||||||||||||||||X|||||X||||
@@ -985,7 +986,7 @@ foe knows it has begun.
 |[Cutpurse](ref/arc-rogue/cutpurse)||||||||||||||||||||X|||||X||||
 |[Dark Lurker](ref/arc-rogue/dark-lurker)|||X||||X|||X|||X|||X|||||||||||||
 |[Deadly Courtesan](ref/arc-rogue/deadly-courtesan)||X|||||X|||||||||||||X|||||||X||
-|[Desert Raider](ref/arc-rogue/desert-raider)||X||||||||||||||||||X|||||X||||
+|[Desert Raider](ref/arc-rogue/desert-raider)||X|||||X|||||||||||||X|||||X||||
 |[Discretion Specialist](ref/arc-rogue/discretion-specialist)||||||||X||||X||||||||X|||||X|X|X||
 |[Dreamthief](ref/arc-rogue/dreamthief)||X|||X|||||||X|||||||X|X||||||X|X||
 |[Driver](ref/arc-rogue/driver)||||||||||||||||||||X|||||X||||
@@ -1011,8 +1012,8 @@ foe knows it has begun.
 |[Needler](ref/arc-rogue/needler)|||X||||||X|||||||||||||||||X|X||
 |[Numerian Scavenger](ref/arc-rogue/numerian-scavenger)|||||||||||||||||||||||||X|X|X||
 |[Okeno Liberator](ref/arc-rogue/okeno-liberator)||||||||||||||||||||X|||||X|X|||
-|[Phantom Thief](ref/arc-rogue/phantom-thief)||X|||X||||||||||||||X|X|||||X||||
-|[Pirate](ref/arc-rogue/pirate)|||||||X||||||||||||||||||X||||
+|[Phantom Thief](ref/arc-rogue/phantom-thief)||X|||X|X|||||||||||||X|X|||||X||||
+|[Pirate](ref/arc-rogue/pirate)|||||||X|||||||||||||X|||||X||||
 |[Planar Sneak](ref/arc-rogue/planar-sneak)||||||||||||||||||||X||||||X|X||
 |[Poisoner](ref/arc-rogue/poisoner)||||||||||||||||||||X|||||X||||
 |[Rake](ref/arc-rogue/rake)||||||||||||||||||||X|||||X||||
@@ -1029,7 +1030,7 @@ foe knows it has begun.
 |[Shadow Scion](ref/arc-rogue/shadow-scion)|||||X||X|||X|||X||||||||||||X||||
 |[Shadow Walker](ref/arc-rogue/shadow-walker)|||||||X|||||||||||||X|||||X|X|X||
 |[Sharper](ref/arc-rogue/sharper)|||||||X|X|X|X|X|||X||||||X|||||X||||
-|[Skulking Slayer](ref/arc-rogue/skulking-slayer)|X|X||||X|||||||||||X||||X|X|X|X|X|||X|
+|[Skulking Slayer](ref/arc-rogue/skulking-slayer)|X|X||||X|||||||||||X|X|||X|X|X|X|X|||X|
 |[Sly Saboteur](ref/arc-rogue/sly-saboteur)||X||||||||||||||||||X||||||X|X||
 |[Smuggler](ref/arc-rogue/smuggler)|||X|||||||||||||||||X|||||X||||
 |[Snare Setter](ref/arc-rogue/snare-setter)|||||X||||||||||||||X||||||X||||
@@ -1042,7 +1043,7 @@ foe knows it has begun.
 |[Swordmaster](ref/arc-rogue/swordmaster)||X||||||||||||||||||X|||||||||
 |[Sylvan Trickster](ref/arc-rogue/sylvan-trickster)||X||||X|||||||||||||||||||X|X|X||
 |[Thug](ref/arc-rogue/thug)||||||||||||||||||||X|||||X||||
-|[Tidal Trickster](ref/arc-rogue/tidal-trickster)||||||||X||X||||||||||X|||||X|X|X||
+|[Tidal Trickster](ref/arc-rogue/tidal-trickster)||||||||X||X|||||||||X|X|||||X|X|X||
 |[Toxic Talon](ref/arc-rogue/toxic-talon)||||||||||||||||||||X|||||X|X|X|X|
 |[Trapsmith](ref/arc-rogue/trapsmith)||||||||||||||||||||||||||X|X||
 |[Underground Chemist](ref/arc-rogue/underground-chemist)|||X|||||X|||||||||X||||||||||||

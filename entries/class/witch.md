@@ -339,7 +339,7 @@ desire.
 
 **Class:** witch
 
-**Modifies or Replaces:** Familiar; 1st and 6th-level Hexes
+**Modifies or Replaces:** Familiar; Class Skills; 1st and 6th-level Hexes; Patron Spells
 
 **Description:** Some witches find their spark of magic in the long, dark shadows and forgotten
 places within the city.
@@ -413,7 +413,7 @@ Golarion, many seek the succor of demons as a means of survival.
 
 **Class:** witch
 
-**Modifies or Replaces:** 2nd-level Hex, 8th-level Hex, 12th-level Hex
+**Modifies or Replaces:** 2nd-level Hex, 8th-level Hex, 12th-level Hex; Patron Spells
 
 **Description:** The dimensional occultist sacrifices some of her mastery over hexes in return for
 much increased planar lore.
@@ -467,7 +467,8 @@ are feared for their ability to bend minds and sow discord.
 
 **Class:** witch
 
-**Modifies or Replaces:** 1st, 2nd, 4th, 8th, 10th, 12th, 14th, and 20th-level Hexes
+**Modifies or Replaces:** Alignment; 1st, 2nd, 4th, 8th, 10th, 12th, 14th, and 20th-level Hexes;
+Patron Spells
 
 **Description:** Whether a changeling in the process of succumbing to her mother's call, a witch
 cursed by a hag to become her instrument of torment, a vain and petty witch overeager for power, or
@@ -478,7 +479,7 @@ powerful, corrupt arcane magic.
 
 **Class:** witch
 
-**Modifies or Replaces:** Hexes
+**Modifies or Replaces:** Hexes; Patron Spells; Familiar
 
 **Description:** Although most witches are guided to subtle curses and debilitating hexes by their
 mysterious patrons, some are instead taught the secrets of harnessing raw, destructive elemental
@@ -571,7 +572,7 @@ with the spirits of the lofty reaches.
 
 **Class:** witch
 
-**Modifies or Replaces:** Deliver Touch Spells; 4th-level Hex
+**Modifies or Replaces:** Deliver Touch Spells; 4th-level Hex; Familiar
 
 **Description:** Nexian spellspies are witches who use their familiars and divining talents to spy
 on their rivals and protect themselves from similar intrusions.
@@ -589,7 +590,8 @@ witch takes this bond to an extreme by forging an inexorable pact with the Outer
 
 **Class:** witch
 
-**Modifies or Replaces:** (N/A; not technically an archetype, affects the familiar's owner) Spells
+**Modifies or Replaces:** (N/A; not technically an archetype, affects the familiar's owner) Spells;
+Familiar; Patron Spells
 
 **Description:** Witches' familiars are often tied to their patrons, enhancing and reinforcing the
 spellcasters' connections to the sources of their magical might.
@@ -598,7 +600,8 @@ spellcasters' connections to the sources of their magical might.
 
 **Class:** witch
 
-**Modifies or Replaces:** Familiar; Patron; 1st, 2nd, 4th, 6th, 10th, and 16th-level Hexes
+**Modifies or Replaces:** Familiar; Patron; Alignment; 1st, 2nd, 4th, 6th, 10th, and 16th-level
+Hexes
 
 **Description:** Some witches find their patrons while in the throes of despair and grief, when all
 they desire is to see the veneer of civilization peel back to reveal the filth and rot that
@@ -608,7 +611,7 @@ underlies all things.
 
 **Class:** witch
 
-**Modifies or Replaces:** 1st-level Hex; Spells
+**Modifies or Replaces:** Class Skills; 1st-level Hex; Spells
 
 **Description:** Rhetoricians feel driven to engage in debate, learn as much as they can about their
 potential foes, and seek ways to use information and quick talking to handle problems before
@@ -662,7 +665,8 @@ to create something more powerful than either alone.
 
 **Class:** witch
 
-**Modifies or Replaces:** Weapon Proficiencies; Cantrips; 1st, 4th, 8th, 12th, 16th-level Hex
+**Modifies or Replaces:** Weapon Proficiencies; Spellcasting; Cantrips; 1st, 4th, 8th, 12th,
+16th-level Hex
 
 **Description:** Some witches can bend the warp and weft of fabric and thread.
 
@@ -733,7 +737,7 @@ Golarion.
 
 |Archetype|Alertness|Alignment|Cantrips|Class Skills|Deliver Touch Spells|Familiar|Hexes|1st-level Hex|2nd-level Hex|4th-level Hex|6th-level Hex|8th-level Hex|10th-level Hex|12th-level Hex|14th-level Hex|16th-level Hex|20th-level Hex|Major Hex|Grand Hex|Key Ability Score|Patron|Patron Spells|4th-level Patron Spell|10th-level Patron Spell|16th-level Patron Spell|18th-level Patron Spell|Spellcasting|Weapon Proficiency|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Alley Witch](ref/arc-witch/alley-witch)||||||||X|||X||||||||||X|X|||||||
+|[Alley Witch](ref/arc-witch/alley-witch)||||X||X||X|||X||||||||||X|X|||||||
 |[Ashiftah](ref/arc-witch/ashiftah)||||||X|||X||X||||||||||||||||||
 |[Beast-Bonded](ref/arc-witch/beast-bonded)||||||||||X||X|X||||||||||||||||
 |[Bonded Witch](ref/arc-witch/bonded-witch)||||||X|||||||||||||||||||||||
@@ -741,14 +745,14 @@ Golarion.
 |[Cartomancer](ref/arc-witch/cartomancer)||||||X|||X||||||||||||||||||||
 |[Coral Witch](ref/arc-witch/coral-witch)||||||X||||||X|||||||||X||||||||
 |[Demon-Sworn](ref/arc-witch/demon-sworn)|||||||||||X|||||||||||X|||||||
-|[Dimensional Occultist](ref/arc-witch/dimensional-occultist)|||||||||X|||X||X|||||||||||||||
+|[Dimensional Occultist](ref/arc-witch/dimensional-occultist)|||||||||X|||X||X||||||||X|||||||
 |[Dreamweaver](ref/arc-witch/dreamweaver)||||X|||||X||X||X|||||||||X|||||||
 |[Flood Walker](ref/arc-witch/flood-walker)||X||X||||X|||X||X||||||||||X|X|X|X|||
 |[Gingerbread Witch](ref/arc-witch/gingerbread-witch)||||||X||X||X||X|X|X||X|||||||||||||
 |[Gravewalker](ref/arc-witch/gravewalker)||||||X||X||X||X||||||||||X|||||||
 |[Hag of Gyronna](ref/arc-witch/hag-of-gyronna)|||||||||X|||X||X|||||||X|X|||||||
-|[Hagbound](ref/arc-witch/hagbound)||||||||X|X|X||X|X|X|X||X||||||||||||
-|[Havocker](ref/arc-witch/havocker)|||||||X||||||||||||||||||||||
+|[Hagbound](ref/arc-witch/hagbound)||X||||||X|X|X||X|X|X|X||X|||||X|||||||
+|[Havocker](ref/arc-witch/havocker)||||||X|X|||||||||||||||X|||||||
 |[Hedge Witch](ref/arc-witch/hedge-witch)||||||||||X||X|||||||||||||||||
 |[Herb Witch](ref/arc-witch/herb-witch)||||||||X|X||||X||||||||X||||||||
 |[Hex Channeler](ref/arc-witch/hex-channeler)|||||||||X||||||||||||||||||||
@@ -758,17 +762,17 @@ Golarion.
 |[Medium](ref/arc-witch/medium)|||||||||X||X||||||X||||X||||||||
 |[Mirror Witch](ref/arc-witch/mirror-witch)||||||X|||||||||||||||||||||||
 |[Mountain Witch](ref/arc-witch/mountain-witch)|||||||X||X|||||||||||||X|||||||
-|[Nexian Spellspy](ref/arc-witch/nexian-spellspy)|||||X|||||X|||||||||||||||||||
+|[Nexian Spellspy](ref/arc-witch/nexian-spellspy)|||||X|X||||X|||||||||||||||||||
 |[Pact Witch](ref/arc-witch/pact-witch)||X||||X|||||X||||||||||X||||||||
 |[Patron Familiars](ref/arc-witch/patron-familiars)||||||X||||||||||||||||X|||||||
-|[Putrefactor](ref/arc-witch/putrefactor)||||||X||X|X|X|X||X|||X|||||X||||||||
-|[Rhetorician](ref/arc-witch/rhetorician)||||||||X||||||||||||||X|||||||
+|[Putrefactor](ref/arc-witch/putrefactor)||X||||X||X|X|X|X||X|||X|||||X||||||||
+|[Rhetorician](ref/arc-witch/rhetorician)||||X||||X||||||||||||||X|||||||
 |[Scarred Witch Doctor](ref/arc-witch/scarred-witch-doctor)||||||X|X|X|||||||||||||||||||X||
 |[Sea Witch](ref/arc-witch/sea-witch)||||||||X||||||||||||||X|||||||
 |[Season Witch](ref/arc-witch/season-witch)||||||||X|||||||||||||X||||||||
 |[Seducer](ref/arc-witch/seducer)||||||||X|||X|X||||||||X|X||||||||
 |[Synergist](ref/arc-witch/synergist)||||||||X||||X|||X||||||||||||||
-|[Tatterdemalion](ref/arc-witch/tatterdemalion)|||X|||||X||X||X||X||X||||||||||||X|
+|[Tatterdemalion](ref/arc-witch/tatterdemalion)|||X|||||X||X||X||X||X|||||||||||X|X|
 |Vellemancer||||X|||||X||X|X|||||||||||||||||
 |[Veneficus Witch](ref/arc-witch/veneficus-witch)|||||||||X||||X||||||||||||||||
 |[Venom Siphoner](ref/arc-witch/venom-siphoner)|X|||||||X|X||X||||||||||||||||||

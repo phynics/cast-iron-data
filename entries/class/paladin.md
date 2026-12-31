@@ -399,7 +399,7 @@ desire.
 
 **Class:** paladin
 
-**Modifies or Replaces:** Class Skills; 3rd-level Mercy
+**Modifies or Replaces:** Class Skills; Smite Evil; 3rd-level Mercy; Aura of Justice
 
 **Description:** The banishing warden is an expert at fighting all types of evil outsiders and
 sending them back to their native planes.
@@ -464,7 +464,7 @@ danger at the hands of evil.
 **Class:** paladin
 
 **Modifies or Replaces:** Heavy Armor Proficiency; Aura of Courage; Divine Bond; 6th-level Mercy;
-Aura of Resolve; Aura of Justice; Aura of Righteousness
+Aura of Resolve; Aura of Justice; Aura of Faith
 
 **Description:** The divine hunter prefers to engage evil from afar, striking down her foes before
 they can threaten her allies.
@@ -493,8 +493,9 @@ mortals in their struggle toward the light.
 
 **Class:** paladin
 
-**Modifies or Replaces:** Class Skills; Detect Evil; Aura of Good; Aura of Justice; Aura of Courage;
-Aura of Resolve; Aura of Faith; Aura of Righteousness; Smite Evil; Divine Bond; Holy Champion
+**Modifies or Replaces:** Class Skills; Skill Ranks; Detect Evil; Aura of Good; Aura of Justice;
+Aura of Courage; Aura of Resolve; Aura of Faith; Aura of Righteousness; Smite Evil; Divine Bond;
+Holy Champion
 
 **Description:** A faithful wanderer is self-sufficient and unobtrusive and learns to pick her
 battles carefully, lest her mission end abruptly in a blaze of glory
@@ -552,7 +553,8 @@ between towns as well as to escort travelers to safety.
 
 **Class:** paladin
 
-**Modifies or Replaces:** Weapon/Armor Proficiency; Detect Evil; Smite Evil; Divine Bond
+**Modifies or Replaces:** Weapon/Armor Proficiency; Detect Evil; Smite Evil; Divine Bond; Holy
+Champion
 
 **Description:** Not all paladins are knights in shining armor. Holy guns roam the world searching
 for evil. And where they find it, they put it down.
@@ -658,7 +660,7 @@ themselves.
 
 **Class:** paladin
 
-**Modifies or Replaces:** Lay on Hands; Mercy; Channel Positive Energy
+**Modifies or Replaces:** Lay on Hands; Mercy; Channel Positive Energy; Spellcasting
 
 **Description:** Veterans of mystical battles against demons of the Worldwound, mind swords merge
 psychic and divine power, probing and cleansing minds while their telekinetic blades cleave demonic
@@ -688,7 +690,7 @@ became that way because of circumstances and misfortune.
 
 **Class:** paladin
 
-**Modifies or Replaces:** Smite Evil; Divine Bond; Aura of Resolve
+**Modifies or Replaces:** Smite Evil; Spellcasting; Divine Bond; Aura of Resolve
 
 **Description:** Paladins as a general rule, venerate the gods of good and purity, but some take
 this a step further, dedicating themselves to a specific deity and furthering the cause of the
@@ -717,7 +719,7 @@ the peaceful transfer of power from the few to the many.
 
 **Class:** paladin
 
-**Modifies or Replaces:** Divine Health; Aura of Justice
+**Modifies or Replaces:** Divine Health; Divine Bond; Aura of Justice
 
 **Description:** While paladins often are seen mounted atop a loyal steed, the shining knight is the
 true symbol of mounted bravery.
@@ -727,7 +729,7 @@ true symbol of mounted bravery.
 **Class:** paladin
 
 **Modifies or Replaces:** Divine Bond; Channel Energy; Aura of Justice; Aura of Righteousness;
-Spells; Mercy; Smite Evil
+Spells; Mercy; Smite Evil; Deity
 
 **Description:** Drake-riding paladins who serve as priests of Apsu.
 
@@ -745,8 +747,8 @@ power to save it.
 
 **Class:** paladin
 
-**Modifies or Replaces:** Smite Evil; Divine Grace; 3rd, 9th, 12th, 15th, 18th-level Mercies;
-Spells; Channel Positive Energy; Divine Bond; Aura of Justice; Holy Champion
+**Modifies or Replaces:** Smite Evil; Divine Grace; Divine Health; 3rd, 9th, 12th, 15th, 18th-level
+Mercies; Spells; Channel Positive Energy; Divine Bond; Aura of Justice; Holy Champion
 
 **Description:** (Dwarf Only) A stonelord is a devoted sentinel of dwarven enclaves, drawing the
 power of the earth and ancient stone to protect her people.
@@ -763,7 +765,7 @@ power of the earth and ancient stone to protect her people.
 
 **Class:** paladin
 
-**Modifies or Replaces:** Spellcasting
+**Modifies or Replaces:** Spellcasting; Divine Bond
 
 **Description:** Tempered champions are trained in the Tempering Hall in Absalom to master their
 deities' favored weapons.
@@ -782,9 +784,9 @@ church.
 
 **Class:** paladin
 
-**Modifies or Replaces:** Key Ability Score; Skills; Detect Evil; Divine Grace; Smite Evil; Lay on
-Hands; Channel Energy; Divine Bond; Aura of Courage; Aura of Resolve; Aura of Faith; Aura of
-Righteousness; Aura of Justice; Lay on Hands
+**Modifies or Replaces:** Key Ability Score; Skills; Skill Ranks; Detect Evil; Divine Grace; Smite
+Evil; Lay on Hands; Channel Energy; Mercy; Spellcasting; Divine Bond; Aura of Courage; Aura of
+Resolve; Aura of Faith; Aura of Righteousness; Aura of Justice
 
 **Description:** Though tortured crusaders may be beaten and battered, body, mind, and soul, they
 still somehow continue through torment and hardship. Despite setbacks and impossible odds, they
@@ -826,7 +828,8 @@ companions than furthering a distant deity's cause.
 
 **Class:** paladin
 
-**Modifies or Replaces:** Armor Proficiency; Smite Evil; Mercy; Spellcasting
+**Modifies or Replaces:** Armor Proficiency; Smite Evil; Mercy; Spellcasting; Aura of Justice; Holy
+Champion
 
 **Description:** Virtuous bravos rely on their wit and grace rather than might and strong armor.
 
@@ -853,23 +856,23 @@ mountain peaks to tangled thickets.
 
 |Archetype|Alignment Restriction|Armor Proficiency|Aura of Courage|Aura of Faith|Aura of Good|Aura of Justice|Aura of Resolve|Aura of Righteousness|Channel Positive Energy|Class Skills|Code of Conduct|Deity|Detect Evil|Divine Bond|Divine Grace|Divine Health|Holy Champion|Key Ability Score|Lay on Hands|Mercy|3rd-level Mercy|6th-level Mercy|9th-level Mercy|12th-level Mercy|15th-level Mercy|18th-level Mercy|Skill Ranks|Smite Evil|Spellcasting|Weapon Proficiency|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Banishing Warden](ref/arc-paladin/banishing-warden)||||||||||X|||||||||||X||||||||||
+|[Banishing Warden](ref/arc-paladin/banishing-warden)||||||X||||X|||||||||||X|||||||X|||
 |[Champion of the Cascade](ref/arc-paladin/champion-of-the-cascade)||X||||||||X||||X||X||||X|||||||||||
 |[Chaos Knight](ref/arc-paladin/chaos-knight)||||X|||||||||||||||X|X|||||||||||
 |[Chosen One](ref/arc-paladin/chosen-one)|||||||||X|X||||X|X||||X|||||||||X|||
 |[Combat Healer Squire](ref/arc-paladin/combat-healer-squire)|||||||||||||X||X|X|||||||||||||||
 |[Divine Defender](ref/arc-paladin/divine-defender)||||||||||||||X||||||X|||||||||||
 |[Divine Guardian](ref/arc-paladin/divine-guardian)|||X||||||||||X||||||X||||||||||X||
-|[Divine Hunter](ref/arc-paladin/divine-hunter)||X|X|||X|X|X||||||X||||||||X|||||||||
+|[Divine Hunter](ref/arc-paladin/divine-hunter)||X|X|X||X|X|||||||X||||||||X|||||||||
 |[Dusk Knight](ref/arc-paladin/dusk-knight)||||||X|X||X|X||||X||||||||||||||X|||
 |[Empyreal Knight](ref/arc-paladin/empyreal-knight)|||||||||X|||||X|X||X||X|X|||||||||||
-|[Faithful Wanderer](ref/arc-paladin/faithful-wanderer)|||X|X|X|X|X|X||X|||X|X|||X|||||||||||X|||
+|[Faithful Wanderer](ref/arc-paladin/faithful-wanderer)|||X|X|X|X|X|X||X|||X|X|||X||||||||||X|X|||
 |[Forest Preserver](ref/arc-paladin/forest-preserver)|||X|X||X|X||X|X||||||X|||||||||||||||
 |[Forgefather's Seeker](ref/arc-paladin/forgefathers-seeker)||||X||X||||||X|X||||X|||||||||||X|||
 |[Ghost Hunter](ref/arc-paladin/ghost-hunter)||||||||||||||||||||||X|X|||||X|||
 |[Gray Paladin](ref/arc-paladin/gray-paladin)|X||X||X|X|X|X|X|X|X||||X|X||||||||||||X|||
 |[Holy Guide](ref/arc-paladin/holy-guide)||||||||||X|||||||||||X|X|||||||||
-|[Holy Gun](ref/arc-paladin/holy-gun)||X|||||||||||X|X||||||||||||||X||X|
+|[Holy Gun](ref/arc-paladin/holy-gun)||X|||||||||||X|X|||X|||||||||||X||X|
 |[Holy Tactician](ref/arc-paladin/holy-tactician)|||X|||X|X|||||||X||X|X|||||||||||X|||
 |[Hospitaler](ref/arc-paladin/hospitaler)||||||X|||X|||||||||||||||||||X|||
 |[Hunting Paladin](ref/arc-paladin/hunting-paladin)||X|||||X|||X|||X|||||||||||||||X|X||
@@ -880,24 +883,24 @@ mountain peaks to tangled thickets.
 |[Kraken Slayer](ref/arc-paladin/kraken-slayer)||||X||||||||||X||X||||||||||||X|||
 |[Legate](ref/arc-paladin/legate)||||||||||||||||||||X|||||||||||
 |[Martyr](ref/arc-paladin/martyr)|||X||||X|X|||||||X|X|||X|X||||||||X|||
-|[Mind Sword](ref/arc-paladin/mind-sword)|||||||||X||||||||||X|X|||||||||||
+|[Mind Sword](ref/arc-paladin/mind-sword)|||||||||X||||||||||X|X|||||||||X||
 |[Pearl Seeker](ref/arc-paladin/pearl-seeker)||X|X||||X||X|X|||X|X|||||||||||||||X||
 |[Redeemer](ref/arc-paladin/redeemer)||||||X|X||||||X|||||||||||||||X|||
-|[Sacred Servant](ref/arc-paladin/sacred-servant)|||||||X|||||||X||||||||||||||X|||
+|[Sacred Servant](ref/arc-paladin/sacred-servant)|||||||X|||||||X||||||||||||||X|X||
 |[Sacred Shield](ref/arc-paladin/sacred-shield)||||||X|||X|||||X|||X|||||||||||X|||
 |[Scion of Talmandor](ref/arc-paladin/scion-of-talmandor)||||||X|X|||X||||X|X||||||||||||||||
-|[Shining Knight](ref/arc-paladin/shining-knight)||||||X||||||||||X|||||||||||||||
-|[Silver Champion](ref/arc-paladin/silver-champion)||||||X||X|X|||||X||||||||X||X||X||X|X||
+|[Shining Knight](ref/arc-paladin/shining-knight)||||||X||||||||X||X|||||||||||||||
+|[Silver Champion](ref/arc-paladin/silver-champion)||||||X||X|X|||X||X||||||||X||X||X||X|X||
 |[Soul Sentinel](ref/arc-paladin/soul-sentinel)||||||X||||||||||||||||X||X|||||||
-|[Stonelord](ref/arc-paladin/stonelord)||||||X|||X|||||X|X||X||||X||X|X|X|X||X|X||
+|[Stonelord](ref/arc-paladin/stonelord)||||||X|||X|||||X|X|X|X||||X||X|X|X|X||X|X||
 |[Sword of Valor](ref/arc-paladin/sword-of-valor)||||||X|||||||||X|||||||X|||||||||
-|[Tempered Champion](ref/arc-paladin/tempered-champion)|||||||||||||||||||||||||||||X||
+|[Tempered Champion](ref/arc-paladin/tempered-champion)||||||||||||||X|||||||||||||||X||
 |[Temple Champion](ref/arc-paladin/temple-champion)||||||X||||||||X|||||||||||||||X||
-|[Tortured Crusader](ref/arc-paladin/tortured-crusader)|||X|X||X|X|X|X|X|||X|X|X|||X|X||||||||X|X|||
+|[Tortured Crusader](ref/arc-paladin/tortured-crusader)|||X|X||X|X|X|X|X|||X|X|X|||X|X|X|||||||X|X|X||
 |[Tranquil Guardian](ref/arc-paladin/tranquil-guardian)|||X|||X|X|||||||X|||X|||||||||||X|||
 |[Undead Scourge](ref/arc-paladin/undead-scourge)||||||X|X||||||||||||||||||||||||
 |[Vindictive Bastard](ref/arc-paladin/vindictive-bastard)||||X|X|X||X|X||||X|X|X|X|X||X|X||||||||X|||
-|[Virtuous Bravo](ref/arc-paladin/virtuous-bravo)||X||||||||||||||||||X||||||||X|X||
+|[Virtuous Bravo](ref/arc-paladin/virtuous-bravo)||X||||X|||||||||||X|||X||||||||X|X||
 |[Warrior of the Holy Light](ref/arc-paladin/warrior-of-the-holy-light)||||X|||||||||||||||||||||||||X||
 |[Wilderness Warden](ref/arc-paladin/wilderness-warden)|||X|||X|X|||X|||||X||||||X||X||X|||X|X||
 

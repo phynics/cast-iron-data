@@ -381,8 +381,8 @@ desire.
 
 **Class:** vigilante
 
-**Modifies or Replaces:** Dual Identity; Vigilante Specialization; 1st-level Social Talent;
-6th-level Vigilante Talent
+**Modifies or Replaces:** Alignment; Dual Identity; 2nd, 4th, 8th, 12th, 16th-level Vigilante
+Talents
 
 **Description:** Agathiels surrender a portion of their immortal souls to Nirvana in exchange for a
 measure of animalistic might to aid them in their righteous crusades.
@@ -411,8 +411,8 @@ into beasts, unleashing a primal fury on their foes before returning to an ordin
 
 **Class:** vigilante
 
-**Modifies or Replaces:** Dual Identity; Vigilante Specialization; 1st-level Social Talent;
-2nd-level Vigilante Talent
+**Modifies or Replaces:** Alignment; Dual Identity; Vigilante Specialization; 1st-level Social
+Talent; 2nd-level Vigilante Talent
 
 **Description:** Bellflower harvesters are the front-line operatives of the secretive Bellflower
 Network
@@ -421,8 +421,8 @@ Network
 
 **Class:** vigilante
 
-**Modifies or Replaces:** Alignment; Base Saving Throws; Weapon and Armor Proficiency; Vigilante
-Specialization; Vengeance Strike
+**Modifies or Replaces:** Alignment; Base Saving Throws; Weapon and Armor Proficiency; Dual
+Identity; Vigilante Specialization; Vigilante Talents; Vengeance Strike; Base Attack Bonus
 
 **Description:** Some vigilantes can transform into brutish versions of themselves, becoming larger,
 more terrifying in appearance, and far more formidable in combat - though at a price.
@@ -442,8 +442,8 @@ reputation as a sinister and dangerous vigilante.
 
 **Class:** vigilante
 
-**Modifies or Replaces:** Dual Identity; 1st-level Social Talent; 4th, 6th, 12th, 14th, 18th-level
-Vigilante Talent
+**Modifies or Replaces:** Alignment; Dual Identity; 1st-level Social Talent; 4th, 6th, 12th, 14th,
+18th-level Vigilante Talent
 
 **Description:** Donning terrifying masks, these vigilantes forsake their humanity to become more
 like the evil oni they mimic.
@@ -452,7 +452,8 @@ like the evil oni they mimic.
 
 **Class:** vigilante
 
-**Modifies or Replaces:** Dual Identity; 1st-level Social Talent; 4th-level Vigilante Talent
+**Modifies or Replaces:** Alignment; Dual Identity; 1st-level Social Talent; 4th-level Vigilante
+Talent
 
 **Description:** Select members of the Lantern Bearers undergo a horrific ritual allowing them to
 temporarily experience the dark transformation into a drow, but at the cost of their sanity.
@@ -471,8 +472,9 @@ these agents don fearsome draconic masks, becoming anonymous protectors of the k
 
 **Class:** vigilante
 
-**Modifies or Replaces:** Alignment; Vigilante Specialization; 1st-level Social Talent; Unshakable;
-Startling Appearance; Frightening Appearance; Stunning Appearance
+**Modifies or Replaces:** Class Skills; Weapon and Armor Proficiency; Vigilante Specialization;
+1st-level Social Talent; Unshakable; Startling Appearance; Frightening Appearance; Stunning
+Appearance
 
 **Description:** Some vigilantes adopt lives of secrecy to hide their strange experiments from
 public view.
@@ -502,7 +504,8 @@ half-orcs are deserving of respect
 
 **Class:** vigilante
 
-**Modifies or Replaces:** Weapon and Armor Proficiency; Vigilante Specialization; Unshakable
+**Modifies or Replaces:** Weapon and Armor Proficiency; Vigilante Specialization; Vigilante Talents;
+Unshakable
 
 **Description:** Gunmasters brandish firearms like extensions of their will, taking down their foes
 with deadly accuracy and skill.
@@ -547,8 +550,9 @@ devoted to reuniting the empire by conquering Lung Wa's successor states
 
 **Class:** vigilante
 
-**Modifies or Replaces:** Class Skills; Skill Ranks; Weapon and Armor Proficiency; 4th, 8th, 14th,
-16th-level Vigilante Talents; Vigilante Specialization
+**Modifies or Replaces:** Class Skills; Skill Ranks; Weapon and Armor Proficiency; 4th, 8th, 10th,
+14th, 16th-level Vigilante Talents; Vigilante Specialization; Startling Appearance; Frightening
+Appearance; Stunning Appearance; Vengeance Strike
 
 **Description:** Some vigilantes, no matter their age, carry a spark of capricious whimsy under
 which flows a powerful current of magic and wonder.
@@ -558,7 +562,7 @@ which flows a powerful current of magic and wonder.
 **Class:** vigilante
 
 **Modifies or Replaces:** Weapon and Armor Proficiencies; Dual Identity; Seamless Guise; 3rd, 7th,
-11th, 15th, 19th-level Social Talents
+11th, 15th, 19th-level Social Talents; Vigilante Specialization
 
 **Description:** Masked maidens find themselves leading a double life: ordinary (albeit troubled)
 citizen by day, faceless warrior by night. In the most tragic cases, the identities entirely
@@ -568,8 +572,8 @@ disassociate, with the maiden experiencing unexplained exhaustion and injuries u
 
 **Class:** vigilante
 
-**Modifies or Replaces:** Class Skills; Vigilante Specialization; 6th, 12th-level Vigilante Talent;
-Vengeance Strike
+**Modifies or Replaces:** Class Skills; Dual Identity; Vigilante Specialization; 6th, 12th-level
+Vigilante Talent; Vengeance Strike
 
 **Description:** Some vigilantes form special bonds with the creatures they use as steeds,
 considering these loyal and trusted mounts just as much heroes or antiheroes as they might be.
@@ -578,7 +582,7 @@ considering these loyal and trusted mounts just as much heroes or antiheroes as 
 
 **Class:** vigilante
 
-**Modifies or Replaces:** Vigilante Specialization; Vigilante Talents
+**Modifies or Replaces:** Vigilante Specialization; Vigilante Talents; Base Attack Bonus
 
 **Description:** Occasionally a mutation takes hold of the body of a vigilante, but he learns to
 hide his maladies, usually through alchemical concoctions or magical concealment
@@ -588,7 +592,7 @@ hide his maladies, usually through alchemical concoctions or magical concealment
 **Class:** vigilante
 
 **Modifies or Replaces:** Class Skills; 1st-level Social Talent; 2nd, 6th, 12th, 18th-level
-Vigilante Talent; Unshakable
+Vigilante Talent; Unshakable; Vengeance Strike
 
 **Description:** Psychometrists aren't spellcasters; instead, they collect strange items or create
 their own uncanny gadgets that seem to only work for them.
@@ -654,36 +658,36 @@ often because his religion is outlawed or persecuted in the region.
 
 ### Archetypes by Feature
 
-|Archetype|Alignment|Armor Proficiency|Base Saving Throws|Class Skills|Dual Identity|Frightening Appearance|Seamless Guise|Skill Ranks|Social Talents|1st-level Social Talent|3rd-level Social Talent|5th-level Social Talent|7th-level Social Talent|9th-level Social Talent|11th-level Social Talent|15th-level Social Talent|17th-level Social Talent|19th-level Social Talent|Startling Appearance|Stunning Appearance|Unshakable|Vengeance Strike|Vigilante Specialization|Vigilante Talents|2nd-level Vigilante Talent|4th-level Vigilante Talent|6th-level Vigilante Talent|8th-level Vigilante Talent|10th-level Vigilante Talent|12th-level Vigilante Talent|14th-level Vigilante Talent|16th-level Vigilante Talent|18th-level Vigilante Talent|Weapon Proficiency|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Agathiel](ref/arc-vigilante/agathiel)|||||X|||||X|||||||||||||X||||X||||||||
-|[Anaphexia Thought-Killer](ref/arc-vigilante/anaphexia-thought-killer)|||||||||X|||||||||||||||X|||||||||||
-|[Avenging Beast](ref/arc-vigilante/avenging-beast)||||X|X|X||X|||||||||||X|X|||X|||X||X|X||X|X|||
-|[Bellflower Harvester](ref/arc-vigilante/bellflower-harvester)|||||X|||||X|||||||||||||X||X||||||||||
-|[Brute](ref/arc-vigilante/brute)|X|X|X|||||||||||||||||||X|X|||||||||||X|
-|[Cabalist](ref/arc-vigilante/cabalist)||X||X||X||X|||||||||||X|X|||X|||X||X|X||X|X||X|
-|[Chu Ye Enforcer](ref/arc-vigilante/chu-ye-enforcer)|||||X|||||X||||||||||||||||X|X|||X|X||X||
-|[Darklantern](ref/arc-vigilante/darklantern)|||||X|||||X||||||||||||||||X|||||||||
-|[Dragonscale Loyalist](ref/arc-vigilante/dragonscale-loyalist)||||||X||||X|||||||||X|X|X||||||||||||||
-|[Experimenter](ref/arc-vigilante/experimenter)|X|||||X||||X|||||||||X|X|X||X||||||||||||
-|[Faceless Enforcer](ref/arc-vigilante/faceless-enforcer)||X|||X|||||||X|||X||X||||||||X||X|||||||X|
-|[Ferocious Hunter](ref/arc-vigilante/ferocious-hunter)|||||X||||||||||||||||X||||X|||X|||||||
-|[Gunmaster](ref/arc-vigilante/gunmaster)||X|||||||||||||||||||X||X|||||||||||X|
-|[Half-Elf Double Scion](ref/arc-vigilante/half-elf-double-scion)|||||X||||||||||||||||||||||||||||||
-|[Hangman](ref/arc-vigilante/hangman)||X||||X|||||||||||||X|X|X||X||X|X||||||||X|
-|[Hidden Current](ref/arc-vigilante/hidden-current)||||||X||||X|||||||||||||||X||||||||||
-|[Imperial Agent](ref/arc-vigilante/imperial-agent)||||||||||X||X|||||||||X||||||||||||||
-|[Magical Child](ref/arc-vigilante/magical-child)||X||X||||X|||||||||||||||X|||X||X|||X|X||X|
-|[Masked Maiden](ref/arc-vigilante/masked-maiden)||X|||X||X||||X||X||X|X||X||||||||||||||||X|
-|[Mounted Fury](ref/arc-vigilante/mounted-fury)||||X||||||||||||||||||X|X||||X|||X|||||
-|[Mutated Defender](ref/arc-vigilante/mutated-defender)|||||||||||||||||||||||X|X|||||||||||
-|[Psychometrist](ref/arc-vigilante/psychometrist)||||X||||||X|||||||||||X||||X||X|||X|||X||
-|[Serial Killer](ref/arc-vigilante/serial-killer)|X|||||X|||||||X|X||||X|X|X|X||X|||X|X|||X|X||||
-|[Splintersoul](ref/arc-vigilante/splintersoul)|||||X|X|||||X||X||||||X|X|X||||||||||||||
-|[Teisatsu](ref/arc-vigilante/teisatsu)||X|||||||||||||||||||||X|X|X|||||||||X|
-|[Warlock](ref/arc-vigilante/warlock)||X||X||||X|||||||||||||X||X|||X||X|X||X|X|||
-|[Wildsoul](ref/arc-vigilante/wildsoul)|||||||||||||||||||||||X||X||X|||X|||X||
-|[Zealot](ref/arc-vigilante/zealot)|X|||X||||X|||||||||||||||X|||X||X|X||X|X||X|
+|Archetype|Alignment|Armor Proficiency|Base Attack Bonus|Base Saving Throws|Class Skills|Dual Identity|Frightening Appearance|Seamless Guise|Skill Ranks|Social Talents|1st-level Social Talent|3rd-level Social Talent|5th-level Social Talent|7th-level Social Talent|9th-level Social Talent|11th-level Social Talent|15th-level Social Talent|17th-level Social Talent|19th-level Social Talent|Startling Appearance|Stunning Appearance|Unshakable|Vengeance Strike|Vigilante Specialization|Vigilante Talents|2nd-level Vigilante Talent|4th-level Vigilante Talent|6th-level Vigilante Talent|8th-level Vigilante Talent|10th-level Vigilante Talent|12th-level Vigilante Talent|14th-level Vigilante Talent|16th-level Vigilante Talent|18th-level Vigilante Talent|Weapon Proficiency|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Agathiel](ref/arc-vigilante/agathiel)|X|||||X||||||||||||||||||||X|X||X||X||X|||
+|[Anaphexia Thought-Killer](ref/arc-vigilante/anaphexia-thought-killer)||||||||||X|||||||||||||||X|||||||||||
+|[Avenging Beast](ref/arc-vigilante/avenging-beast)|||||X|X|X||X|||||||||||X|X|||X|||X||X|X||X|X|||
+|[Bellflower Harvester](ref/arc-vigilante/bellflower-harvester)|X|||||X|||||X|||||||||||||X||X||||||||||
+|[Brute](ref/arc-vigilante/brute)|X|X|X|X||X|||||||||||||||||X|X|X||||||||||X|
+|[Cabalist](ref/arc-vigilante/cabalist)||X|||X||X||X|||||||||||X|X|||X|||X||X|X||X|X||X|
+|[Chu Ye Enforcer](ref/arc-vigilante/chu-ye-enforcer)|X|||||X|||||X||||||||||||||||X|X|||X|X||X||
+|[Darklantern](ref/arc-vigilante/darklantern)|X|||||X|||||X||||||||||||||||X|||||||||
+|[Dragonscale Loyalist](ref/arc-vigilante/dragonscale-loyalist)|||||||X||||X|||||||||X|X|X||||||||||||||
+|[Experimenter](ref/arc-vigilante/experimenter)||X|||X||X||||X|||||||||X|X|X||X|||||||||||X|
+|[Faceless Enforcer](ref/arc-vigilante/faceless-enforcer)||X||||X|||||||X|||X||X||||||||X||X|||||||X|
+|[Ferocious Hunter](ref/arc-vigilante/ferocious-hunter)||||||X||||||||||||||||X||||X|||X|||||||
+|[Gunmaster](ref/arc-vigilante/gunmaster)||X||||||||||||||||||||X||X|X||||||||||X|
+|[Half-Elf Double Scion](ref/arc-vigilante/half-elf-double-scion)||||||X||||||||||||||||||||||||||||||
+|[Hangman](ref/arc-vigilante/hangman)||X|||||X|||||||||||||X|X|X||X||X|X||||||||X|
+|[Hidden Current](ref/arc-vigilante/hidden-current)|||||||X||||X|||||||||||||||X||||||||||
+|[Imperial Agent](ref/arc-vigilante/imperial-agent)|||||||||||X||X|||||||||X||||||||||||||
+|[Magical Child](ref/arc-vigilante/magical-child)||X|||X||X||X|||||||||||X|X||X|X|||X||X|X||X|X||X|
+|[Masked Maiden](ref/arc-vigilante/masked-maiden)||X||||X||X||||X||X||X|X||X|||||X|||||||||||X|
+|[Mounted Fury](ref/arc-vigilante/mounted-fury)|||||X|X|||||||||||||||||X|X||||X|||X|||||
+|[Mutated Defender](ref/arc-vigilante/mutated-defender)|||X|||||||||||||||||||||X|X|||||||||||
+|[Psychometrist](ref/arc-vigilante/psychometrist)|||||X||||||X|||||||||||X|X|||X||X|||X|||X||
+|[Serial Killer](ref/arc-vigilante/serial-killer)|X||||||X|||||||X|X||||X|X|X|X||X|||X|X|||X|X||||
+|[Splintersoul](ref/arc-vigilante/splintersoul)||||||X|X|||||X||X||||||X|X|X||||||||||||||
+|[Teisatsu](ref/arc-vigilante/teisatsu)||X||||||||||||||||||||||X|X|X|||||||||X|
+|[Warlock](ref/arc-vigilante/warlock)||X|||X||||X|||||||||||||X||X|||X||X|X||X|X|||
+|[Wildsoul](ref/arc-vigilante/wildsoul)||||||||||||||||||||||||X||X||X|||X|||X||
+|[Zealot](ref/arc-vigilante/zealot)|X||||X||||X|||||||||||||||X|||X||X|X||X|X||X|
 
 ### Favored Class Bonuses
 

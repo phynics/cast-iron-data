@@ -367,8 +367,8 @@ she is only ever truly at ease when under vast expanses of open sky.
 
 **Class:** druid
 
-**Modifies or Replaces:** Weapon Proficiencies; Nature Bond; Wild Empathy; Trackless Step; Woodland
-Stride; Spontaneous Casting; Resist Nature's Lure; A Thousand Faces
+**Modifies or Replaces:** Class Skills; Weapon Proficiencies; Nature Bond; Wild Empathy; Trackless
+Step; Woodland Stride; Spontaneous Casting; Resist Nature's Lure; A Thousand Faces
 
 **Description:** Ancient guardians revere nature and draw power from its divine energies, but also
 protect the customs, histories, and lore of their tribe and race.
@@ -377,7 +377,8 @@ protect the customs, histories, and lore of their tribe and race.
 
 **Class:** druid
 
-**Modifies or Replaces:** A Thousand Faces; Venom Immunity
+**Modifies or Replaces:** Nature Bond; Wild Empathy; Woodland Stride; Wild Shape; A Thousand Faces;
+Venom Immunity
 
 **Description:** A shaman with this totem calls upon the mighty ape, a peaceful but powerful simian
 whose strength is beyond compare.
@@ -386,8 +387,8 @@ whose strength is beyond compare.
 
 **Class:** druid
 
-**Modifies or Replaces:** Woodland Stride; Trackless Step; Resist Nature's Lure; Venom Immunity; A
-Thousand Faces
+**Modifies or Replaces:** Wild Empathy; Woodland Stride; Trackless Step; Resist Nature's Lure; Wild
+Shape; Venom Immunity; A Thousand Faces
 
 **Description:** Shepherds of the lakes and seas, aquatic druids guard ecosystems ranging from
 shallows streams to deep ocean trenches, ministering to their residents and communing with the
@@ -397,8 +398,8 @@ tides.
 
 **Class:** druid
 
-**Modifies or Replaces:** Woodland Stride; Trackless Step; Resist Nature's Lure; Venom Immunity; A
-Thousand Faces
+**Modifies or Replaces:** Woodland Stride; Trackless Step; Resist Nature's Lure; Wild Shape; Venom
+Immunity; A Thousand Faces
 
 **Description:** An arctic druid watches over the stark landscape of the far frozen reaches of the
 world.
@@ -407,7 +408,8 @@ world.
 
 **Class:** druid
 
-**Modifies or Replaces:** Resist Nature's Lure, one less Wild Shape/day, Venom Immunity
+**Modifies or Replaces:** Class Skills; Resist Nature's Lure; one less Wild Shape/day; Venom
+Immunity
 
 **Description:** Ashvawg Tamers are druids who have chosen to bond with a strange and monstrous
 creature.
@@ -416,7 +418,8 @@ creature.
 
 **Class:** druid
 
-**Modifies or Replaces:** A Thousand Faces; Venom Immunity
+**Modifies or Replaces:** Nature Bond; Wild Empathy; Woodland Stride; Wild Shape; A Thousand Faces;
+Venom Immunity
 
 **Description:** The bat shaman's totem is the agile bat, flitting and turning with incredible speed
 through even the most convoluted mazes.
@@ -425,7 +428,8 @@ through even the most convoluted mazes.
 
 **Class:** druid
 
-**Modifies or Replaces:** A Thousand Faces; Venom Immunity
+**Modifies or Replaces:** Nature Bond; Wild Empathy; Woodland Stride; Wild Shape; A Thousand Faces;
+Venom Immunity
 
 **Description:** A shaman with this focus calls upon the mighty bear, titan of the woodlands and
 mountains, a paragon of strength and ferocity, and yet also a quiet protector rich in wisdom.
@@ -434,8 +438,8 @@ mountains, a paragon of strength and ferocity, and yet also a quiet protector ri
 
 **Class:** druid
 
-**Modifies or Replaces:** Wild Empathy; Trackless Step; Resist Nature's Lure; Venom Immunity; A
-Thousand Faces
+**Modifies or Replaces:** Nature Bond; Wild Empathy; Trackless Step; Resist Nature's Lure; Venom
+Immunity; A Thousand Faces
 
 **Description:** The devoted servants of nature corrupted, ruined, and destroyed, blight druids are
 the caretakers of lands ravaged by natural disaster.
@@ -444,7 +448,8 @@ the caretakers of lands ravaged by natural disaster.
 
 **Class:** druid
 
-**Modifies or Replaces:** A Thousand Faces; Venom Immunity
+**Modifies or Replaces:** Nature Bond; Wild Empathy; Woodland Stride; Wild Shape; A Thousand Faces;
+Venom Immunity
 
 **Description:** A boar shaman chooses the stolid and ferocious boar as her totem.
 
@@ -452,7 +457,8 @@ the caretakers of lands ravaged by natural disaster.
 
 **Class:** druid
 
-**Modifies or Replaces:** Nature Sense; Woodland Stride; Trackless Step; Resist Nature's Lure
+**Modifies or Replaces:** Class Skills; Nature Bond; Nature Sense; Wild Empathy; Woodland Stride;
+Trackless Step; Resist Nature's Lure; Wild Shape
 
 **Description:** A few druids seek to preserve the hidden underdark and purge it of the fell horrors
 that creep up from below.
@@ -461,7 +467,8 @@ that creep up from below.
 
 **Class:** druid
 
-**Modifies or Replaces:** Nature Bond; Wild Shape; Resist Nature's Lure; Venom Immunity
+**Modifies or Replaces:** Nature Bond; Nature Sense; Wild Empathy; Wild Shape; Resist Nature's Lure;
+Venom Immunity
 
 **Description:** Some druids believe that birth and death are the most important parts of the
 natural cycle.
@@ -470,8 +477,8 @@ natural cycle.
 
 **Class:** druid
 
-**Modifies or Replaces:** Class Skills; Wild Empathy; Trackless Step; Resist Nature's Lure; Venom
-Immunity; A Thousand Faces
+**Modifies or Replaces:** Class Skills; Spontaneous Casting; Bonus Languages; Wild Empathy;
+Trackless Step; Resist Nature's Lure; Venom Immunity; A Thousand Faces
 
 **Description:** Some druids specialize in protecting Golarion from the threat of First World
 inhabitants.
@@ -480,8 +487,8 @@ inhabitants.
 
 **Class:** druid
 
-**Modifies or Replaces:** Woodland Stride; Trackless Step; Resist Nature's Lure; Venom Immunity; A
-Thousand Faces
+**Modifies or Replaces:** Woodland Stride; Trackless Step; Resist Nature's Lure; Wild Shape; Venom
+Immunity; A Thousand Faces
 
 **Description:** Desert druids come to the desert to pay homage, protect and maintain the few
 habitable locales, and witness nature's majesty in all its burning, merciless glory.
@@ -518,7 +525,8 @@ eventually transform into draconic forms.
 
 **Class:** druid
 
-**Modifies or Replaces:** A Thousand Faces; 8th-level Wild Shape; Venom Immunity
+**Modifies or Replaces:** Nature Bond; Wild Empathy; A Thousand Faces; 8th-level Wild Shape; Venom
+Immunity
 
 **Description:** Your totem is the legendary dragon, fearsome and deadly yet cunning and wise, a
 creature born of pure magic and raw elemental fury, bound within a shell of fangs, claws, and scales
@@ -537,7 +545,8 @@ protected and directed.
 
 **Class:** druid
 
-**Modifies or Replaces:** A Thousand Faces; Venom Immunity
+**Modifies or Replaces:** Nature Bond; Wild Empathy; Woodland Stride; Wild Shape; A Thousand Faces;
+Venom Immunity
 
 **Description:** A shaman with this totem calls upon the noble eagle, stern and proud, soaring high
 above the world with keen and pitiless eyes that miss nothing.
@@ -575,8 +584,8 @@ being as homage to the noble creatures of the wild.
 
 **Class:** druid
 
-**Modifies or Replaces:** Spontaneous Casting; Wild Shape; Nature Sense; Base Attack Bonus; Class
-Skills; Skill Ranks; Armor Proficiency
+**Modifies or Replaces:** Spells; Spontaneous Casting; Wild Shape; Nature Sense; Base Attack Bonus;
+Class Skills; Skill Ranks; Armor Proficiency
 
 **Description:** Some druids hear the whispers of the natural world like fey creatures do, and learn
 to mimic those tantalizing murmurs in order to influence the minds of both wild beasts and civilized
@@ -594,8 +603,8 @@ people.
 
 **Class:** druid
 
-**Modifies or Replaces:** Class Skills; Nature Sense; Nature Bond; Wild Empathy; Resist Nature's
-Lure; Wild Shape; Venom Immunity; A Thousand Faces
+**Modifies or Replaces:** Class Skills; Bonus Languages; Nature Sense; Nature Bond; Wild Empathy;
+Resist Nature's Lure; Wild Shape; Venom Immunity; A Thousand Faces
 
 **Description:** Goliath druids hone their spiritual and magical connections to nature's largest
 creatures, especially dinosaurs, giants, and megafauna, revering these massive creatures as living
@@ -615,7 +624,8 @@ Faith's traditions sometimes demonstrate abilities unique to their organization.
 
 **Class:** druid
 
-**Modifies or Replaces:** Spontaneous Casting; Nature Sense; Trackless Step; Resist Nature's Lure
+**Modifies or Replaces:** Class Skills; Spontaneous Casting; Nature Sense; Trackless Step; Resist
+Nature's Lure
 
 **Description:** Green scourges are militant druids sworn to restore natural order.
 
@@ -633,7 +643,8 @@ its inhabitants. Instead, like Old-Mage Jatembe, they treat with beings from the
 
 **Class:** druid
 
-**Modifies or Replaces:** Woodland Stride; Trackless Step; Resist Nature's Lure; A Thousand Faces
+**Modifies or Replaces:** Woodland Stride; Trackless Step; Resist Nature's Lure; Wild Shape; A
+Thousand Faces
 
 **Description:** The jungle druid waches over the fecund jungles of the equatorial regions, rich in
 life and ancient tradition.
@@ -672,7 +683,8 @@ that guarantees fertility and prosperity for lower creatures like plants and ani
 
 **Class:** druid
 
-**Modifies or Replaces:** A Thousand Faces; Venom Immunity
+**Modifies or Replaces:** Nature Bond; Wild Empathy; Woodland Stride; Wild Shape; A Thousand Faces;
+Venom Immunity
 
 **Description:** A shaman with this totem calls upon the proud lion, imposing and majestic, the
 mighty leader of deadly hunters.
@@ -709,8 +721,8 @@ endless cycles from light to dark and back again.
 
 **Class:** druid
 
-**Modifies or Replaces:** Woodland Stride; Trackless Step; Resist Nature's Lure; Venom Immunity; A
-Thousand Faces
+**Modifies or Replaces:** Woodland Stride; Trackless Step; Resist Nature's Lure; Wild Shape; Venom
+Immunity; A Thousand Faces
 
 **Description:** As more and more of the soft, easy lands become cultivated and civilized, many
 druids look for refuge and solitude among the eternal peaks of the highest mountains.
@@ -740,8 +752,8 @@ animals, or introduce diseases to unprotected habitats.
 
 **Class:** druid
 
-**Modifies or Replaces:** Deity; Class Skills; Weapon Proficiencies; Nature Sense; Nature Bond;
-Resist Nature's Lure; Venom Immunity
+**Modifies or Replaces:** Deity; Alignment; Class Skills; Weapon Proficiencies; Nature Sense; Nature
+Bond; Resist Nature's Lure; Venom Immunity
 
 **Description:** Nature priests serve two masters: their deities and nature itself, and can call
 upon the power of both to fuel their divine abilities.
@@ -750,7 +762,8 @@ upon the power of both to fuel their divine abilities.
 
 **Class:** druid
 
-**Modifies or Replaces:** Nature Sense; Nature Bond; Spontaneous Casting; Resist Nature's Lure
+**Modifies or Replaces:** Class Skills; Nature Sense; Nature Bond; Spontaneous Casting; Resist
+Nature's Lure
 
 **Description:** Nithveil adepts learn the secret magic of the First World fey in the moving,
 reality-phasing city of Nithveil
@@ -769,8 +782,8 @@ with total authority.
 
 **Class:** druid
 
-**Modifies or Replaces:** Woodland Stride; Trackless Step; Resist Nature's Lure; Venom Immunity; A
-Thousand Faces
+**Modifies or Replaces:** Woodland Stride; Trackless Step; Resist Nature's Lure; Wild Shape; Venom
+Immunity; A Thousand Faces
 
 **Description:** Out upon the wide and rolling prairies and savannahs, plains druids stand guard
 over the grasslands.
@@ -798,7 +811,8 @@ propagate natural and supernatural wonders.
 
 **Class:** druid
 
-**Modifies or Replaces:** Woodland Stride; Resist Nature's Lure; Venom Immunity; Timeless Body
+**Modifies or Replaces:** Woodland Stride; Resist Nature's Lure; Wild Shape; Venom Immunity;
+Timeless Body
 
 **Description:** Spun off into the endless circle of life, an incarnate druid is an embodiment of
 nature's eternal renewal.
@@ -844,7 +858,7 @@ down the dead to feed the living.
 
 **Class:** druid
 
-**Modifies or Replaces:** Venom Immunity
+**Modifies or Replaces:** Nature Bond; Wild Empathy; Wild Shape; Venom Immunity; A Thousand Faces
 
 **Description:** A shaman with this focus calls upon the primeval dinosaur, the archaic terror that
 lingers as a hungering, atavistic stranger at the fringes of the ecosystem, a destroyer and
@@ -873,7 +887,8 @@ transforming nature as they pass and taking pleasure in the transition between s
 
 **Class:** druid
 
-**Modifies or Replaces:** A Thousand Faces; Venom Immunity
+**Modifies or Replaces:** Nature Bond; Wild Empathy; Woodland Stride; Wild Shape; A Thousand Faces;
+Venom Immunity
 
 **Description:** A shaman with this totem calls upon the cunning serpent, the stealthy deceiver who
 draws the weak minded in and strikes while they are unaware.
@@ -882,7 +897,7 @@ draws the weak minded in and strikes while they are unaware.
 
 **Class:** druid
 
-**Modifies or Replaces:** A Thousand Faces; Venom Immunity
+**Modifies or Replaces:** Nature Bond; Wild Empathy; Wild Shape; A Thousand Faces; Venom Immunity
 
 **Description:** Some druids emulate the deadly shark, a remorseless hunter that marine dwellers
 dread.
@@ -910,8 +925,8 @@ the endless blue expanse of the skies.
 
 **Class:** druid
 
-**Modifies or Replaces:** Spontaneous Casting; Woodland Stride; Trackless Step; Resist Nature's
-Lure; Venom Immunity; A Thousand Faces
+**Modifies or Replaces:** Spontaneous Casting; Nature Bond; Woodland Stride; Trackless Step; Resist
+Nature's Lure; Venom Immunity; A Thousand Faces
 
 **Description:** While most druids focus their attention upon the rich earth and the bounty of
 nature that springs forth from it, the storm druid's eyes have ever been cast to the skies and the
@@ -931,8 +946,8 @@ survive in harsh desert terrain, while simultaneously making it even harsher for
 
 **Class:** druid
 
-**Modifies or Replaces:** Weapon/Armor Proficiencies; Nature Bond; Wild Empathy; Nature Sense;
-Trackless Step; Resist Nature's Lure; Wild Shape
+**Modifies or Replaces:** Class Skills; Weapon/Armor Proficiencies; Nature Bond; Wild Empathy;
+Nature Sense; Trackless Step; Resist Nature's Lure; Wild Shape
 
 **Description:** Supernaturalists wholly embrace paranormal phenomena as extensions of nature.
 
@@ -950,7 +965,8 @@ magic in favor of more pragmatic and worldly survival methods.
 
 **Class:** druid
 
-**Modifies or Replaces:** Woodland Stride; Trackless Step; Resist Nature's Lure; A Thousand Faces
+**Modifies or Replaces:** Woodland Stride; Trackless Step; Resist Nature's Lure; Wild Shape; A
+Thousand Faces
 
 **Description:** Some druids eschew pleasant glades and groves and instead seek out dank marshes,
 misty bogs and heaths, and trackless swamps as the place they call home and watch over with care,
@@ -971,8 +987,8 @@ disease, and their own singular will to survive.
 
 **Class:** druid
 
-**Modifies or Replaces:** Alignment; Weapon and Armor Proficiencies; Nature Bond; Nature Sense;
-Trackless Step; Resist Nature's Lure; Venom Immunity
+**Modifies or Replaces:** Alignment; Weapon and Armor Proficiencies; Spontaneous Casting; Nature
+Bond; Nature Sense; Trackless Step; Resist Nature's Lure; Venom Immunity
 
 **Description:** Some druids have come to worship the Eye of Abendego as an aspect of pure elemental
 fury, channeling its mysteries into their own magic
@@ -990,8 +1006,8 @@ whirlpools are among the most powerful forces in the ocean.
 
 **Class:** druid
 
-**Modifies or Replaces:** Spontaneous Casting; Wild Empathy; Woodland Stride; Trackless Step; Resist
-Nature's Lure; Wild Shape
+**Modifies or Replaces:** Spells; Spontaneous Casting; Wild Empathy; Woodland Stride; Trackless
+Step; Resist Nature's Lure; Wild Shape
 
 **Description:** Toxicologists specialize in the stealthy application of insidious poisons to their
 targets, believing word of their foes' horrifying deaths will deter others from attempting similar
@@ -1020,8 +1036,8 @@ single-minded devotion to the welfare of the troll tribe.
 
 **Class:** druid
 
-**Modifies or Replaces:** Domains; Woodland Stride; Trackless Step; Resist Nature's Lure; Wild
-Shape; Venom Immunity
+**Modifies or Replaces:** Domains; Nature Bond; Woodland Stride; Trackless Step; Resist Nature's
+Lure; Wild Shape; Venom Immunity
 
 **Description:** (Undine Only) An undine adept dedicates herself to preserving the knowledge of the
 first undines and ensuring her people's ancient connections to the natural world remain undisturbed.
@@ -1030,8 +1046,8 @@ first undines and ensuring her people's ancient connections to the natural world
 
 **Class:** druid
 
-**Modifies or Replaces:** Spontaneous Casting; Woodland Stride; Trackless Step; Resist Nature's
-Lure; Venom Immunity
+**Modifies or Replaces:** Class Skills; Spontaneous Casting; Nature Bond; Woodland Stride; Trackless
+Step; Resist Nature's Lure; Wild Shape; Venom Immunity
 
 **Description:** While many druids keep to the wilderness, some make their way within settlements,
 communing with the animals and vermin who live there and speaking for the nature that runs rampant
@@ -1041,7 +1057,7 @@ in civilization's very cradle.
 
 **Class:** druid
 
-**Modifies or Replaces:** Nature Bond; Resist Nature's Lure
+**Modifies or Replaces:** Nature Bond; Resist Nature's Lure; Venom Immunity
 
 **Description:** When an urushiol druid forms a bond with nature, it takes a vastly different form
 than for most druids. His body becomes increasingly toxic, allowing him to secrete a deadly poison
@@ -1060,7 +1076,8 @@ behavior.
 
 **Class:** druid
 
-**Modifies or Replaces:** A Thousand Faces; Venom Immunity
+**Modifies or Replaces:** Nature Bond; Wild Empathy; Woodland Stride; Wild Shape; A Thousand Faces;
+Venom Immunity
 
 **Description:** A shaman with this totem calls upon the clever wolf, capable of roaming alone yet
 wise enough to run with a pack when facing dangers too great for one alone.
@@ -1079,79 +1096,79 @@ themselves to travel the entire world.
 |Archetype|A Thousand Faces|Alignment|Armor Proficiency|Base Attack Bonus|Bonus Languages|Class Skills|Deity|Domains|Nature Bond|Nature Sense|Resist Nature's Lure|Skill Ranks|Spellcasting|Spontaneous Casting|Timeless Body|Trackless Step|Venom Immunity|Weapon Proficiency|Wild Empathy|Wild Shape|6th-level Wild Shape|8th-level Wild Shape|10th-level Wild Shape|12th-level Wild Shape|Woodland Stride|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |[Aerie Protector](ref/arc-druid/aerie-protector)|||X||||||X||X||||||X|X|X|X|||||X|
-|[Ancient Guardian](ref/arc-druid/ancient-guardian)|X||||||||X||X|||X||X||X|X||||||X|
-|[Ape Shaman](ref/arc-druid/ape-shaman)|X||||||||||||||||X|||||||||
-|[Aquatic Druid](ref/arc-druid/aquatic-druid)|X||||||||||X|||||X|X||||||||X|
-|[Arctic Druid](ref/arc-druid/arctic-druid)|X||||||||||X|||||X|X||||||||X|
-|[Ashvawg Tamer](ref/arc-druid/ashvawg-tamer)|||||||||||X||||||X|||X||||||
-|[Bat Shaman](ref/arc-druid/bat-shaman)|X||||||||||||||||X|||||||||
-|[Bear Shaman](ref/arc-druid/bear-shaman)|X||||||||||||||||X|||||||||
-|[Blight Druid](ref/arc-druid/blight-druid)|X||||||||||X|||||X|X||X|||||||
-|[Boar Shaman](ref/arc-druid/boar-shaman)|X||||||||||||||||X|||||||||
-|[Cave Druid](ref/arc-druid/cave-druid)||||||||||X|X|||||X|||||||||X|
-|[Death Druid](ref/arc-druid/death-druid)|||||||||X||X||||||X|||X||||||
-|[Defender of the True World](ref/arc-druid/defender-of-the-true-world)|X|||||X|||||X|||||X|X||X|||||||
-|[Desert Druid](ref/arc-druid/desert-druid)|X||||||||||X|||||X|X||||||||X|
+|[Ancient Guardian](ref/arc-druid/ancient-guardian)|X|||||X|||X||X|||X||X||X|X||||||X|
+|[Ape Shaman](ref/arc-druid/ape-shaman)|X||||||||X||||||||X||X|X|||||X|
+|[Aquatic Druid](ref/arc-druid/aquatic-druid)|X||||||||||X|||||X|X||X|X|||||X|
+|[Arctic Druid](ref/arc-druid/arctic-druid)|X||||||||||X|||||X|X|||X|||||X|
+|[Ashvawg Tamer](ref/arc-druid/ashvawg-tamer)||||||X|||||X||||||X|||X||||||
+|[Bat Shaman](ref/arc-druid/bat-shaman)|X||||||||X||||||||X||X|X|||||X|
+|[Bear Shaman](ref/arc-druid/bear-shaman)|X||||||||X||||||||X||X|X|||||X|
+|[Blight Druid](ref/arc-druid/blight-druid)|X||||||||X||X|||||X|X||X|||||||
+|[Boar Shaman](ref/arc-druid/boar-shaman)|X||||||||X||||||||X||X|X|||||X|
+|[Cave Druid](ref/arc-druid/cave-druid)||||||X|||X|X|X|||||X|||X|X|||||X|
+|[Death Druid](ref/arc-druid/death-druid)|||||||||X|X|X||||||X||X|X||||||
+|[Defender of the True World](ref/arc-druid/defender-of-the-true-world)|X||||X|X|||||X|||X||X|X||X|||||||
+|[Desert Druid](ref/arc-druid/desert-druid)|X||||||||||X|||||X|X|||X|||||X|
 |[Devolutionist](ref/arc-druid/devolutionist)|||||||||X||X||||||X|||||||||
 |[Dinosaur Druid](ref/arc-druid/dinosaur-druid)|||||||||X||X|||X||||||X||||||
 |[Draconic Druid](ref/arc-druid/draconic-druid)|X||||||||X|X|X||||X||X||X||||||X|
-|[Dragon Shaman](ref/arc-druid/dragon-shaman)|X||||||||||||||||X|||||X||||
+|[Dragon Shaman](ref/arc-druid/dragon-shaman)|X||||||||X||||||||X||X|||X||||
 |[Drovier](ref/arc-druid/drovier)|||||||||X|||||||||||X||||||
-|[Eagle Shaman](ref/arc-druid/eagle-shaman)|X||||||||||||||||X|||||||||
+|[Eagle Shaman](ref/arc-druid/eagle-shaman)|X||||||||X||||||||X||X|X|||||X|
 |[Elemental Ally](ref/arc-druid/elemental-ally)|||||||||X||X||||||||X|X||||||
 |[Feral Child](ref/arc-druid/feral-child)|X||X|||X|||X||X||||X|X|X|X||X||||||
 |[Feral Shifter](ref/arc-druid/feral-shifter)|X||||||||X||||||X||X|||||||||
-|[Feyspeaker](ref/arc-druid/feyspeaker)|||X|X||X||||X||X||X||||||X||||||
+|[Feyspeaker](ref/arc-druid/feyspeaker)|||X|X||X||||X||X|X|X||||||X||||||
 |[Fungal Pilgrim](ref/arc-druid/fungal-pilgrim)|||||||||X||||||X|||||X||||||
-|[Goliath Druid](ref/arc-druid/goliath-druid)|X|||||X|||X|X|X||||||X||X|X||||||
+|[Goliath Druid](ref/arc-druid/goliath-druid)|X||||X|X|||X|X|X||||||X||X|X||||||
 |[Green Faith Initiate](ref/arc-druid/green-faith-initiate)|X|||||||||||||||X|X||||X||X|||
-|[Green Scourge](ref/arc-druid/green-scourge)||||||||||X|X|||X||X||||||||||
+|[Green Scourge](ref/arc-druid/green-scourge)||||||X||||X|X|||X||X||||||||||
 |[Halcyon Druid](ref/arc-druid/halcyon-druid)|X|||||X|||X|X|X|||X|||||X|X||||||
-|[Jungle Druid](ref/arc-druid/jungle-druid)|X||||||||||X|||||X|||||||||X|
+|[Jungle Druid](ref/arc-druid/jungle-druid)|X||||||||||X|||||X||||X|||||X|
 |[Kraken Caller](ref/arc-druid/kraken-caller)|X||||X||||||X|||||X||||X|||||X|
 |[Leshy Warden](ref/arc-druid/leshy-warden)|X||||||||X||X|||X|||||X|X||||||
 |[Life Channeler](ref/arc-druid/life-channeler)||X|||||||X||||||||X|||X||||||
-|[Lion Shaman](ref/arc-druid/lion-shaman)|X||||||||||||||||X|||||||||
+|[Lion Shaman](ref/arc-druid/lion-shaman)|X||||||||X||||||||X||X|X|||||X|
 |[Mantella](ref/arc-druid/mantella)||||||||||||||X|||X|||X||||||
 |[Menhir Savant](ref/arc-druid/menhir-savant)|X|||||||||X||||||X|||X||||||X|
 |[Mooncaller](ref/arc-druid/mooncaller)|X||||||||||X||||||X||||||||X|
-|[Mountain Druid](ref/arc-druid/mountain-druid)|X||||||||||X|||||X|X||||||||X|
+|[Mountain Druid](ref/arc-druid/mountain-druid)|X||||||||||X|||||X|X|||X|||||X|
 |[Naga Aspirant](ref/arc-druid/naga-aspirant)|X||||||||||X|||X|X||X|||X||||||
 |[Nature Fang](ref/arc-druid/nature-fang)||||||||||X|X||||||X||X|X|||||X|
-|[Nature Priest](ref/arc-druid/nature-priest)||||||X|X||X|X|X||||||X|X||||||||
-|[Nithveil Adept](ref/arc-druid/nithveil-adept)|||||||||X|X|X|||X||||||||||||
+|[Nature Priest](ref/arc-druid/nature-priest)||X||||X|X||X|X|X||||||X|X||||||||
+|[Nithveil Adept](ref/arc-druid/nithveil-adept)||||||X|||X|X|X|||X||||||||||||
 |[Pack Lord](ref/arc-druid/pack-lord)|||||||||X||||||||||||X|||||
-|[Plains Druid](ref/arc-druid/plains-druid)|X||||||||||X|||||X|X||||||||X|
+|[Plains Druid](ref/arc-druid/plains-druid)|X||||||||||X|||||X|X|||X|||||X|
 |[Planar Extremist](ref/arc-druid/planar-extremist)||X|||||||X||X||X|X||||||X||||||
 |[Progenitor](ref/arc-druid/progenitor)|||||||||X|||||X||||||X||||||
-|[Reincarnated Druid](ref/arc-druid/reincarnated-druid)|||||||||||X||||X||X||||||||X|
+|[Reincarnated Druid](ref/arc-druid/reincarnated-druid)|||||||||||X||||X||X|||X|||||X|
 |[Restorer](ref/arc-druid/restorer)|X|||||||||X|X|||X||||||||||||
 |[River Druid](ref/arc-druid/river-druid)||||||X||||X|X||||X|X||||X|||||X|
 |[Road Keeper](ref/arc-druid/road-keeper)|||||||||X||X|||X|||||X|X|||||X|
 |[Rot Warden](ref/arc-druid/rot-warden)|||||||||X||X|||X||X|X||X|X||||||
-|[Saurian Shaman](ref/arc-druid/saurian-shaman)|||||||||||||||||X|||||||||
+|[Saurian Shaman](ref/arc-druid/saurian-shaman)|X||||||||X||||||||X||X|X||||||
 |[Season Keeper](ref/arc-druid/season-keeper)|||||||||X||||||X|X|X|||X||||||
 |[Season Sage](ref/arc-druid/season-sage)||||||||||||||||||||X||||||
-|[Serpent Shaman](ref/arc-druid/serpent-shaman)|X||||||||||||||||X|||||||||
-|[Shark Shaman](ref/arc-druid/shark-shaman)|X||||||||||||||||X|||||||||
+|[Serpent Shaman](ref/arc-druid/serpent-shaman)|X||||||||X||||||||X||X|X|||||X|
+|[Shark Shaman](ref/arc-druid/shark-shaman)|X||||||||X||||||||X||X|X||||||
 |[Skinshaper](ref/arc-druid/skinshaper)|X|||||X||||||||||||||X||||||
 |[Sky Druid](ref/arc-druid/sky-druid)|X||X||||||X||X|||||X|X|X||X|||||X|
-|[Storm Druid](ref/arc-druid/storm-druid)|X||||||||||X|||X||X|X||||||||X|
+|[Storm Druid](ref/arc-druid/storm-druid)|X||||||||X||X|||X||X|X||||||||X|
 |[Sunrider](ref/arc-druid/sunrider)|||X|||X|||X||X|||||X||X||X|||||X|
-|[Supernaturalist](ref/arc-druid/supernaturalist)|||X||||||X|X|X|||||X||X|X|X||||||
+|[Supernaturalist](ref/arc-druid/supernaturalist)|||X|||X|||X|X|X|||||X||X|X|X||||||
 |[Survivor](ref/arc-druid/survivor)|||X|||X|||X||X||X||||X|X||X||||||
-|[Swamp Druid](ref/arc-druid/swamp-druid)|X||||||||||X|||||X|||||||||X|
+|[Swamp Druid](ref/arc-druid/swamp-druid)|X||||||||||X|||||X||||X|||||X|
 |[Swarm Monger](ref/arc-druid/swarm-monger)|||||||||X|X|X|||||||||||||X|X|
-|[Tempest Druid](ref/arc-druid/tempest-druid)||X|X||||||X|X|X|||||X|X|X||||||||
+|[Tempest Druid](ref/arc-druid/tempest-druid)||X|X||||||X|X|X|||X||X|X|X||||||||
 |[Tempest Tamer](ref/arc-druid/tempest-tamer)|||||X||||||X|||||||||X||||||
-|[Toxicologist](ref/arc-druid/toxicologist)|||||||||||X|||X||X|||X|X|||||X|
+|[Toxicologist](ref/arc-druid/toxicologist)|||||||||||X||X|X||X|||X|X|||||X|
 |Treesinger|||||||||X||||||||||X|X||||||
 |[Troll Fury](ref/arc-druid/troll-fury)|||||||||||X||||||X||X|||||||
-|[Undine Adept](ref/arc-druid/undine-adept)||||||||X|||X|||||X|X|||X|||||X|
-|[Urban Druid](ref/arc-druid/urban-druid)|||||||||||X|||X||X|X||||||||X|
-|[Urushiol](ref/arc-druid/urushiol)|||||||||X||X|||||||||||||||
+|[Undine Adept](ref/arc-druid/undine-adept)||||||||X|X||X|||||X|X|||X|||||X|
+|[Urban Druid](ref/arc-druid/urban-druid)||||||X|||X||X|||X||X|X|||X|||||X|
+|[Urushiol](ref/arc-druid/urushiol)|||||||||X||X||||||X|||||||||
 |[Wild Whisperer](ref/arc-druid/wild-whisperer)|||||||||||X|||||X||||X|||||X|
-|[Wolf Shaman](ref/arc-druid/wolf-shaman)|X||||||||||||||||X|||||||||
+|[Wolf Shaman](ref/arc-druid/wolf-shaman)|X||||||||X||||||||X||X|X|||||X|
 |[World Walker](ref/arc-druid/world-walker)|||||||||||X||||X|X|X|||||||||
 
 ### Favored Class Bonuses

@@ -432,8 +432,8 @@ unlikely power in the battlefield.
 
 **Class:** occultist
 
-**Modifies or Replaces:** Implements; 3rd-level Focus Power; Shift Focus; Outside Contact; Magic
-Circles; Binding Circles; Fast Circles
+**Modifies or Replaces:** Implements; Mental Focus; 3rd-level Focus Power; Shift Focus; Outside
+Contact; Magic Circles; Binding Circles; Fast Circles
 
 **Description:** Most occultists acquire and study antiques at a steady pace, learning new
 techniques one at a time. A lucky few join wealthy organizations replete with relics or inherit
@@ -517,7 +517,8 @@ seeks these ruins not only for their esoteric artifacts but also to learn the st
 
 **Class:** occultist
 
-**Modifies or Replaces:** Shift Focus; Outside Contact; Magic Circles; Binding Circles; Fast Circles
+**Modifies or Replaces:** Implements; Shift Focus; Outside Contact; Magic Circles; Binding Circles;
+Fast Circles
 
 **Description:** Some occultists specialize in a particular panoply, fully dedicating themselves to
 mastering the secrets of the psychic resonance of each of its component implements, as well as the
@@ -549,8 +550,8 @@ their fallen foes.
 
 **Class:** occultist
 
-**Modifies or Replaces:** Weapon Proficiencies; Spells; Focus Powers; Implements; Knacks; Mental
-Focus
+**Modifies or Replaces:** Alignment; Weapon Proficiencies; Spells; Focus Powers; Implements; Knacks;
+Mental Focus
 
 **Description:** Not all occultists derive their power from psychic impressions left on objects.
 Some find faith first, and draw out the divine potential in religious relics.
@@ -581,7 +582,8 @@ connection with minor servitor genies from the elemental planes.
 **Class:** occultist
 
 **Modifies or Replaces:** Spellcasting; Class Skills; Knacks; Implements; Weapon and Armor
-Proficiency; Outside Contact; Magic Circles; Binding Circles; Fast Circles; Implement Mastery
+Proficiency; Mental Focus; Outside Contact; Magic Circles; Binding Circles; Fast Circles; Implement
+Mastery
 
 **Description:** Silksworn draw their power from wearing luxurious garments and can be found in many
 noble courts throughout Golarion
@@ -608,28 +610,28 @@ word by physically devouring books and scrolls to create magical effects and gai
 
 ### Archetypes by Feature
 
-|Archetype|Armor Proficiency|Aura Sight|Class Skills|Implements|6th-level Implement|Implement Mastery|Knacks|Magic Circles|Binding Circles|Fast Circles|Magic Item Skill|Mental Focus|Shift Focus|Focus Powers|3rd-level Focus Power|5th-level Focus Power|7th-level Focus Power|9th-level Focus Power|13th-level Focus Power|15th-level Focus Power|17th-level Focus Power|Object Reading|Outside Contact|Outside Contact 2|Outside Contact 3|Outside Contact 4|Spellcasting|Weapon Proficiency|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Ancestral Aspirant](ref/arc-occultist/ancestral-aspirant)|||X|X||||||||||||||||||X|X||||||
-|[Battle Host](ref/arc-occultist/battle-host)|X|X|X|X||X||X|X|X|X|X|X|||||||||X|X||||X||
-|[Construct Collector](ref/arc-occultist/construct-collector)||||||||X|X|X|||||X|||X||X|||X||||||
-|[Curator](ref/arc-occultist/curator)||||X||||X|X|X|||X||X||||||||X||||||
-|[Esoteric Initiate](ref/arc-occultist/esoteric-initiate)||X||X||||||||X|X||||||||||||||||
-|[Extemporaneous Channeler](ref/arc-occultist/extemporaneous-channeler)||||||||X|X|X||X|X||||||||||X|||||X|
-|[Geomancer](ref/arc-occultist/geomancer)||X|X|X|||||||X|X|||||X||X||||||||||
-|[Haunt Collector](ref/arc-occultist/haunt-collector)||X||X||||X|X|X|||||||||||||X||||||
-|[Naturalist](ref/arc-occultist/naturalist)|||X|||||X|X|X||X|||||||||||X||||||
-|[Necroccultist](ref/arc-occultist/necroccultist)||X||X||X||||||||||||||||X|X||||||
-|[Occult Historian](ref/arc-occultist/occult-historian)||X|||||||||||||X|||||||X||X|X|X|||
-|[Panoply Savant](ref/arc-occultist/panoply-savant)||||||||X|X|X|||X||||||||||X||||||
-|[Planar Harmonizer](ref/arc-occultist/planar-harmonizer)||X||X||X||X|||X||X|||X|X||||||||||||
-|[Psychodermist](ref/arc-occultist/psychodermist)||X|X|X|||||X|X|X|||||||||||X|X||||||
-|[Reliquarian](ref/arc-occultist/reliquarian)||||X|||X|||||X||X|||||||||||||X|X|
-|[Secret Broker](ref/arc-occultist/secret-broker)|||X|X||X||X|X|X|X||X||||||||||||||||
-|[Sha'ir](ref/arc-occultist/shair)||X||X||X|||||X|X||||||||||X|X||||X||
-|[Silksworn](ref/arc-occultist/silksworn)|X||X|X||X|X|X|X|X|||||||||||||X||||X||
-|[Talisman Crafter](ref/arc-occultist/talisman-crafter)||X||X|||||||X||X|||X|||||X|X|||||||
-|[Tome Eater](ref/arc-occultist/tome-eater)||X||X|X|X||X|X|X||X|X||||||||||X||||X||
+|Archetype|Alignment|Armor Proficiency|Aura Sight|Class Skills|Implements|6th-level Implement|Implement Mastery|Knacks|Magic Circles|Binding Circles|Fast Circles|Magic Item Skill|Mental Focus|Shift Focus|Focus Powers|3rd-level Focus Power|5th-level Focus Power|7th-level Focus Power|9th-level Focus Power|13th-level Focus Power|15th-level Focus Power|17th-level Focus Power|Object Reading|Outside Contact|Outside Contact 2|Outside Contact 3|Outside Contact 4|Spellcasting|Weapon Proficiency|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Ancestral Aspirant](ref/arc-occultist/ancestral-aspirant)||||X|X||||||||||||||||||X|X||||||
+|[Battle Host](ref/arc-occultist/battle-host)||X|X|X|X||X||X|X|X|X|X|X|||||||||X|X||||X||
+|[Construct Collector](ref/arc-occultist/construct-collector)|||||||||X|X|X|||||X|||X||X|||X||||||
+|[Curator](ref/arc-occultist/curator)|||||X||||X|X|X||X|X||X||||||||X||||||
+|[Esoteric Initiate](ref/arc-occultist/esoteric-initiate)|||X||X||||||||X|X||||||||||||||||
+|[Extemporaneous Channeler](ref/arc-occultist/extemporaneous-channeler)|||||||||X|X|X||X|X||||||||||X|||||X|
+|[Geomancer](ref/arc-occultist/geomancer)|||X|X|X|||||||X|X|||||X||X||||||||||
+|[Haunt Collector](ref/arc-occultist/haunt-collector)|||X||X||||X|X|X|||||||||||||X||||||
+|[Naturalist](ref/arc-occultist/naturalist)||||X|||||X|X|X||X|||||||||||X||||||
+|[Necroccultist](ref/arc-occultist/necroccultist)|||X||X||X||||||||||||||||X|X||||||
+|[Occult Historian](ref/arc-occultist/occult-historian)|||X|||||||||||||X|||||||X||X|X|X|||
+|[Panoply Savant](ref/arc-occultist/panoply-savant)|||||X||||X|X|X|||X||||||||||X||||||
+|[Planar Harmonizer](ref/arc-occultist/planar-harmonizer)|||X||X||X||X|||X||X|||X|X||||||||||||
+|[Psychodermist](ref/arc-occultist/psychodermist)|||X|X|X|||||X|X|X|||||||||||X|X||||||
+|[Reliquarian](ref/arc-occultist/reliquarian)|X||||X|||X|||||X||X|||||||||||||X|X|
+|[Secret Broker](ref/arc-occultist/secret-broker)||||X|X||X||X|X|X|X||X||||||||||||||||
+|[Sha'ir](ref/arc-occultist/shair)|||X||X||X|||||X|X||||||||||X|X||||X||
+|[Silksworn](ref/arc-occultist/silksworn)||X||X|X||X|X|X|X|X||X|||||||||||X||||X||
+|[Talisman Crafter](ref/arc-occultist/talisman-crafter)|||X||X|||||||X||X|||X|||||X|X|||||||
+|[Tome Eater](ref/arc-occultist/tome-eater)|||X||X|X|X||X|X|X||X|X||||||||||X||||X||
 
 ### Favored Class Bonuses
 

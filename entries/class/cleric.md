@@ -316,7 +316,7 @@ channel the power of an unknown entity or force of the universe
 
 **Class:** cleric
 
-**Modifies or Replaces:** Weapon/Armor Proficiencies; Domains; Spells
+**Modifies or Replaces:** Class Skills; Skill Ranks; Weapon/Armor Proficiencies; Domains; Spells
 
 **Description:** Cloistered clerics typically live in a temple and rarely interact with the outside
 world. They are bookish and well learned in the lore of the faith, paying less attention to its
@@ -355,7 +355,7 @@ channeling demonic energy.
 
 **Class:** cleric
 
-**Modifies or Replaces:** Domain; Aura
+**Modifies or Replaces:** Alignment; Domain; Aura
 
 **Description:** Divine paragons strive to emulate their god's ideals as closely as possible.
 
@@ -401,7 +401,8 @@ for the eventual return of their alien masters.
 
 **Class:** cleric
 
-**Modifies or Replaces:** Domains; Channel Energy; Spontaneous Casting
+**Modifies or Replaces:** Class Skills; Weapon and Armor Proficiency; Domains; Channel Energy;
+Spontaneous Casting
 
 **Description:** The evangelist is the voice of her religion in the world.
 
@@ -409,7 +410,7 @@ for the eventual return of their alien masters.
 
 **Class:** cleric
 
-**Modifies or Replaces:** Domains; Channel Energy
+**Modifies or Replaces:** Alignment; Domains; Channel Energy
 
 **Description:** (Tiefling Only) Fiendish vessels, through their fiendish heritage, share an innate
 connection with their patron, and that connection grants them understanding and power.
@@ -436,7 +437,7 @@ foundation of faith is unshakable in her convictions.
 
 **Class:** cleric
 
-**Modifies or Replaces:** Class Skills; Domains; Armor Proficiencies
+**Modifies or Replaces:** Class Skills; Skill Ranks; Domains; Armor Proficiencies
 
 **Description:** Unlike warpriests or paladins, who charge headlong into battle in the name of their
 patron deities, herald callers are adept at calling powerful outsiders to aid their brethren in
@@ -464,7 +465,7 @@ his deity's realm.
 
 **Class:** cleric
 
-**Modifies or Replaces:** Class Skills; Channel Energy; Spellcasting
+**Modifies or Replaces:** Class Skills; Channel Energy; Spellcasting; Spontaneous Casting
 
 **Description:** Iron priests preach of the messengers from beyond the stars, envoys of the divine
 brought to Golarion in a falling star.
@@ -482,7 +483,7 @@ the Inner Sea region.
 
 **Class:** cleric
 
-**Modifies or Replaces:** Domains
+**Modifies or Replaces:** Weapon and Armor Proficiency; Spellcasting; Domains
 
 **Description:** Crusade-minded clerics of Iomedae, Gorum, and other churches come to Mendev to
 learn battlefield tactics and the weaknesses of demons.
@@ -519,8 +520,8 @@ typically worship deities of beauty, love, and sex.
 
 **Class:** cleric
 
-**Modifies or Replaces:** 1st Level Domain Power, Channel Energy 5th level increase, 4th-level spell
-slot
+**Modifies or Replaces:** 1st Level Domain Power; Channel Energy 5th level increase, 4th-level spell
+slot; Class Skills
 
 **Description:** Those who trade some of their potential to better understand ancient texts and
 scrolls can become learned scroll scholars.
@@ -529,7 +530,7 @@ scrolls can become learned scroll scholars.
 
 **Class:** cleric
 
-**Modifies or Replaces:** Domains
+**Modifies or Replaces:** Weapon and Armor Proficiency; Domains
 
 **Description:** A radical cleric, unsatisfied with the orthodoxy of her deity's teachings, forges
 her own path of defiant divine expression.
@@ -589,30 +590,30 @@ primarily on the road and during the journey.
 |[Blossoming Light](ref/arc-cleric/blossoming-light)|X|X||||X||||||X||||||||
 |[Cardinal](ref/arc-cleric/cardinal)||X||X||||||X||X|||X|||X||
 |[Channeler of the Unknown](ref/arc-cleric/channeler-of-the-unknown)||X|X|||X||||||X||||X||X|X|
-|[Cloistered Cleric](ref/arc-cleric/cloistered-cleric)||X||||||||||X||||X|||X|
+|[Cloistered Cleric](ref/arc-cleric/cloistered-cleric)||X||||||||X||X|||X|X|||X|
 |[Crashing Wave](ref/arc-cleric/crashing-wave)|||||X|X|||||X|||||||X||
 |[Crusader](ref/arc-cleric/crusader)||||||||||||X||||X||||
 |[Demonic Apostle](ref/arc-cleric/demonic-apostle)||||||X||||||X||||||||
-|[Divine Paragon](ref/arc-cleric/divine-paragon)|||X|||||||||X||||||||
+|[Divine Paragon](ref/arc-cleric/divine-paragon)|X||X|||||||||X||||||||
 |[Divine Scourge](ref/arc-cleric/divine-scourge)||||||X||||||X||||||||
 |[Divine Strategist](ref/arc-cleric/divine-strategist)||||||X||||||X||||||||
 |[Ecclesitheurge](ref/arc-cleric/ecclesitheurge)||X||||X||||||X|||||||X|
 |[Elder Mythos Cultist](ref/arc-cleric/elder-mythos-cultist)|X|||||X|X|X|X|||X||||||X||
-|[Evangelist](ref/arc-cleric/evangelist)||||||X||||||X||||||X||
-|[Fiendish Vessel](ref/arc-cleric/fiendish-vessel)||||||X||||||X||||||||
+|[Evangelist](ref/arc-cleric/evangelist)||X||||X||||X||X||||||X|X|
+|[Fiendish Vessel](ref/arc-cleric/fiendish-vessel)|X|||||X||||||X||||||||
 |[Forgemaster](ref/arc-cleric/forgemaster)||||||X||||||X||||||||
 |[Foundation of Faith](ref/arc-cleric/foundation-of-faith)||||||X||||||||||||||
-|[Herald Caller](ref/arc-cleric/herald-caller)||X||||||||X||X||||||||
+|[Herald Caller](ref/arc-cleric/herald-caller)||X||||||||X||X|||X|||||
 |[Hidden Priest](ref/arc-cleric/hidden-priest)|||||||||||||X|X||||||
 |[Idealist](ref/arc-cleric/idealist)||||||X||||||||||||X||
-|[Iron Priest](ref/arc-cleric/iron-priest)||||||X||||X||||||X||||
+|[Iron Priest](ref/arc-cleric/iron-priest)||||||X||||X||||||X||X||
 |[Lawspeaker](ref/arc-cleric/lawspeaker)|X|||||||||||X||||||||
-|[Mendevian Priest](ref/arc-cleric/mendevian-priest)||||||||||||X||||||||
+|[Mendevian Priest](ref/arc-cleric/mendevian-priest)||X||||||||||X||||X|||X|
 |[Merciful Healer](ref/arc-cleric/merciful-healer)||||||X||||||X||||||||
 |[Roaming Exorcist](ref/arc-cleric/roaming-exorcist)||X||||X||||||X|||X||||X|
 |[Sacred Attendant](ref/arc-cleric/sacred-attendant)||X||||X||||||X||||||||
-|[Scroll Scholar](ref/arc-cleric/scroll-scholar)|||||||X||||||X||||X|||
-|[Separatist](ref/arc-cleric/separatist)||||||||||||X||||||||
+|[Scroll Scholar](ref/arc-cleric/scroll-scholar)|||||||X|||X|||X||||X|||
+|[Separatist](ref/arc-cleric/separatist)||X||||||||||X|||||||X|
 |[Stoic Caregiver](ref/arc-cleric/stoic-caregiver)||||||X||||||X||||||||
 |[Theologian](ref/arc-cleric/theologian)||||||||||||X||||||||
 |[Triadic Priest](ref/arc-cleric/triadic-priest)||||||||||||X||||||||
