@@ -40,3 +40,7 @@ AC: +2 natural armor
 Ability Scores: Str +4, Con +4
 Special Qualities: pack animal (speed is never modified by encumbrance)
 :::
+
+A Medium [paladin](ref/class/paladin) can select a yak or zebra as a bonded mount. A
+[ranger](ref/class/ranger) can select a bustard, capybara, falcon, marsupial devil, reindeer, snake
+(reef snake or spitting cobra), wolfdog, yak, or zebra as an animal companion.

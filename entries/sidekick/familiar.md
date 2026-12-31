@@ -152,6 +152,31 @@ _[scrying](ref/spell/scrying)_ spell) once per day.
 
 ### Archetypes
 
+Some nonstandard familiars also alter or replace these common features; such familiars can't take
+familiar archetypes that alter or replace the same feature, just like two archetypes can't be
+combined if they alter or replace the same feature. Where levels are referenced in archetype
+descriptions, they refer to the class level of the familiar's master in the class that grants the
+familiar as a class feature. In some cases, certain familiars or types of familiars cannot choose
+specific archetypes, as summarized below.
+
+**Figment and Soulbound Archetypes:** Elemental whisper familiars, shaman spirit animals, witch
+familiars, and familiars that grant spells can't take the figment or soulbound familiar archetypes,
+because they are attached to patrons or spirits.
+
+**Improved Familiars:** The abilities of an [improved familiar](ref/feat/improved-familiar) don't
+stack with those of any familiar archetype that alters or replaces the variable bonus a familiar
+grants its master or speak with animals of its kind. (A leshy warden's leshy familiar doesn't grant
+a variable bonus or speak with animals of its kind, so it doesn't have abilities that stack with
+those familiar archetypes.)
+
+**Protector Archetype:** Tumor familiars can't take the protector archetype since they are
+originally part of an alchemist's body.
+
+**Shapechanging Familiars:** Familiars that can take various forms, such as the magical child's
+animal guide, imps, and quasits, must have the same archetype for each form, and it must be legal
+for all of those forms (meaning if any form is an improved familiar, it can't take archetypes that
+don't stack with improved familiar).
+
 **Ambassador**
 
 **Class:** familiar

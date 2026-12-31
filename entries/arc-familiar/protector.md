@@ -59,3 +59,6 @@ addition, the familiar's hit points are now equal to its master's total hit poin
 temporary hit points), regardless of its actual Hit Dice.
 
 This replaces [spell resistance](ref/rule/spell-resistance).
+
+Tumor familiars can't take the protector archetype since they are originally part of an alchemist's
+body.
