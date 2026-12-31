@@ -32,7 +32,7 @@ Weight: -
 :::
 
 This special ability can only be placed on one-handed or two-handed firearms. A lucky firearm has
-its own magical reservoir of [grit](ref/talent/grit). Usually this grit is stored within the marks
+its own magical reservoir of [grit](ref/class/gunslinger#grit). Usually this grit is stored within the marks
 of an engraving or in a trinket that hangs from the firearm. Often these marks take the form of holy
 symbols or fetishes, but such a reservoir can take just about any form. This reservoir holds 1 grit
 point, which is refreshed at the start of each day. Whether or not the wielder of a lucky firearm

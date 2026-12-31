@@ -2,7 +2,7 @@
 id = "ref/rule/types-of-traits"
 kind = "rule"
 title = "Types of Traits"
-source_ids = ["advanced-players-guide", "adventurers-armory", "wilderness-origins", "occult-mysteries", "cohorts-and-companions", "chronicle-of-legends"]
+source_ids = ["advanced-players-guide", "adventurers-armory", "wilderness-origins", "occult-mysteries", "cohorts-and-companions", "chronicle-of-legends", "ultimate-campaign"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "types_of_traits", path = "json/rules_basics01.json" },
 ]
@@ -24,6 +24,9 @@ page = "18"
 [[sources]]
 publication = "chronicle-of-legends"
 page = "2-3"
+[[sources]]
+publication = "ultimate-campaign"
+page = "64"
 
 [fields]
 kind = "none"

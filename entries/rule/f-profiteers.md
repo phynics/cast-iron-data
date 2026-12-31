@@ -76,7 +76,7 @@ the cost by +5 CPA to affect a larger settlement.
 location (typically a settlement at least the size of a small city) as his base of operations and
 gains a +2 bonus on Appraise, Bluff, Diplomacy, Intimidate, Knowledge (local), and Knowledge
 (nobility) checks regarding that location and its trade interactions (this bonus can stack with the
-+4 bonus on one check [listed here](ref/rule/faction-costs). The character now reports to a Gold
++4 bonus on one check [listed here](ref/rule/faction-costs)). The character now reports to a Gold
 agent (who may be in the city or in another location). He can give orders to any lower-ranked
 Consortium agent in his base of operations, even those reporting to other Silvers (though abusing
 this ability can lower his TPA if it interferes too much with the Consortium's plans there). He may
