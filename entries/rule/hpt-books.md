@@ -24,7 +24,7 @@ Cards in the suit of Books are tied to Intelligence.
 
 **The Wanderer (NG)**
 
-> **Plot Twist** Target can uncover an item worth up to 5OO gp among junk or refuse.\
+> **Plot Twist** Target can uncover an item worth up to 500 gp among junk or refuse.\
 > **Seed** A crucial character or treasure has left town for points unknown.
 
 **The Joke (CG)**

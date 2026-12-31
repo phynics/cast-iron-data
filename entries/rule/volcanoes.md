@@ -38,7 +38,7 @@ Creatures under cover or capable of covering themselves (like with a shield) gai
 save. Particularly large lava bombs might sometimes occur, dealing 12d6 points of damage. Normal
 lava bombs have a CR of 2, large lava bombs have a CR of 5.
 
-### Poisonius Gases - CR 5
+### Poisonous Gases - CR 5
 
 One of the more insidious threats of a volcano is toxic gas, often escaping notice amid the fire and
 destruction. A wide variety of poisonous vapors can result from a volcanic eruption, some visible,
