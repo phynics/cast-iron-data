@@ -22,6 +22,9 @@ features = [
 An [aeon](ref/family/aeon) is an inscrutable force that dispassionately seeks to bring perfect
 balance to the multiverse.
 
+Only a medium with the [outer channeler](ref/arc-medium/outer-channeler) archetype can invoke this
+outsider subtype. The medium's alignment must be within one step of the alignment below.
+
 **Alignment:** Neutral.
 
 **Spirits:** [Akhana](ref/monster/aeon-akhana) (guardian), [bythos](ref/monster/aeon-bythos)
@@ -43,6 +46,8 @@ with any provided by similar abilities, such as from a suit of armor with the li
 heavy [fortification](ref/magic-enh/fortification) special ability.
 
 ### Gift
+
+The outer channeler gains this gift at 13th level.
 
 #### Telepathy (Su) {#telepathy}
 

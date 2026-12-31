@@ -17,6 +17,8 @@ kind = "none"
 A highway is a paved and well-maintained version of a Road. You may upgrade a Road into a Highway.
 You must have a kingdom of Size 26 or greater to build a Highway.
 
+This improvement can share the same hex as other improvements.
+
 **Terrain:** Any hex with a Road.
 
 **Effect:** Economy +1 for every 4 hexes of Highway, Stability +1 for every 8 hexes of Highway;

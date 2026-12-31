@@ -37,10 +37,7 @@ When using his toxic skin ability, the alchemist can choose to excrete a Constit
 [[entry]]
 id = "ref/discovery/defoliant-bomb"
 anchor = "defoliant-bomb"
-print = '''
-These poisonous bombs clear away foliage, dealing extra damage to plant creatures.
-
-When the alchemist creates a bomb, he can choose to have it deal extra damage against plant creatures but less damage against other creatures. Against creatures with the plant type, a defoliant bomb deals 1d8 points of damage, plus 1d8 points of damage for every odd-numbered level the alchemist possesses, instead of 1d6. Against all other creatures, the defoliant bomb only deals 1d4 points of damage, plus 1d4 points of damage for every odd-numbered level, instead of 1d6. This is a poison effect. A defoliant bomb kills all normal vegetation in the target's square and its splash area; any plant-based [difficult terrain](ref/rule/terrain-and-obstacles) in the affected area becomes normal terrain.'''
+print = "Discoveries that modify bombs that are marked with an asterisk (\\*) do not stack. Only one such discovery can be applied to an individual bomb.\n\nThese poisonous bombs clear away foliage, dealing extra damage to plant creatures.\n\nWhen the alchemist creates a bomb, he can choose to have it deal extra damage against plant creatures but less damage against other creatures. Against creatures with the plant type, a defoliant bomb deals 1d8 points of damage, plus 1d8 points of damage for every odd-numbered level the alchemist possesses, instead of 1d6. Against all other creatures, the defoliant bomb only deals 1d4 points of damage, plus 1d4 points of damage for every odd-numbered level, instead of 1d6. This is a poison effect. A defoliant bomb kills all normal vegetation in the target's square and its splash area; any plant-based [difficult terrain](ref/rule/terrain-and-obstacles) in the affected area becomes normal terrain."
 
 [[entry]]
 id = "ref/discovery/fire-brand"

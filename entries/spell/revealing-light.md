@@ -29,7 +29,7 @@ levels = [
   { class = "Wizard", level = 2 },
 ]
 casting_time = "1 standard action"
-components = "V, S, M/DF (piece of a mirror)"
+components = "V, M/DF (piece of a mirror)"
 range = "touch"
 effects = [
   { label = "Target", value = "object touched" },
@@ -46,7 +46,7 @@ School: evocation
 Level: 1: Bard, Medium, Skald\
 2: Arcanist, Cleric, Inquisitor, Oracle, Psychic, Sorcerer, Warpriest, Wizard
 Casting time: 1 standard action
-Components: V, S, M/DF (piece of a mirror)
+Components: V, M/DF (piece of a mirror)
 Range: touch
 Duration: 10 minutes/level
 Saving throw: none

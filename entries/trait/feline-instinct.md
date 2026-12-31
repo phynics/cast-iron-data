@@ -16,7 +16,7 @@ kind = "trait"
 category = "Race"
 +++
 
-**Prerequisite:** [Skinwalker](ref/race/skinwalker); Weretiger-kin
+**Prerequisite:** [Skinwalker](ref/race/skinwalker); weretiger-kin or weretiger
 
 **Flavor:** When your weretiger heritage first manifested, you spent a period of time living off
 what you could catch, developing a sharp instinct to act when your foes were most vulnerable.

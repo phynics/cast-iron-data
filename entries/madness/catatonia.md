@@ -17,7 +17,7 @@ kind = "none"
 
 ::: statblock
 Type: greater madness
-Save DC: 24
+Save: Will DC 24
 Onset: immediate
 Effect: The afflicted character acts as if she were [cowering](ref/misc/cowering), but this is not a fear effect, unlike other forms of cowering.
 Dormancy Effect: The afflicted character is [staggered](ref/misc/staggered).

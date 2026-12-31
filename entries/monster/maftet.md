@@ -82,7 +82,7 @@ Ability scores: Str 16, Dex 17, Con 16, Int 10, Wis 15, Cha 11
 Base attack bonus: +8
 Combat maneuver bonus: +11
 Combat maneuver defense: 24
-Feats: Combat Reflexes, Double Slice, Improved Two-Weapon Fighting, Two-Weapon Fighting, Weapon Focus (scimitar)
+Feats: Combat Reflexes^B^, Double Slice, Improved Two-Weapon Fighting, Two-Weapon Fighting, Weapon Focus (scimitar)
 Skills: Fly +10, Knowledge (history) +8, Perception +13, Stealth +18
 Racial Modifiers: +4 Stealth
 Languages: Common, Sphinx

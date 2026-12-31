@@ -22,7 +22,7 @@ their faith. Many clerics focus on battle and choose various combat options.
 
 **Required Array:** Spellcaster.
 
-**Statistics Adjustments:** Increase Fortitude saving throw bonus by 2; skill-master Knowledge
+**Statistic Adjustments:** Increase Fortitude saving throw bonus by 2; skill-master Knowledge
 (religion); option-channel energy, spontaneous casting (cure or inflict), one any.
 
 **CR 12:** Options-one magic, one any.
@@ -123,7 +123,7 @@ types. A druid changed in this way can still cast spells.
 
 **Required Array:** Spellcaster.
 
-**Statistics Adjustments:** Increase Fortitude saving throw bonuses by 2; skills-master Knowledge
+**Statistic Adjustments:** Increase Fortitude saving throw bonuses by 2; skills-master Knowledge
 (nature) and Survival; options-spontaneous casting (summon nature's ally), one any.
 
 **CR 1:** Options-terrain stride (undergrowth).
@@ -159,7 +159,7 @@ their grit and determination see them through almost any conflict.
 
 **Required Array:** Combatant.
 
-**Statistics Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; option-one
+**Statistic Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; option-one
 combat.
 
 **CR 1:** Options-one combat.
@@ -186,7 +186,7 @@ weapons they have mastered. Guns blazing, they tend to fearlessly lead the way i
 
 **Required Array:** Combatant.
 
-**Statistics Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; options-firearm
+**Statistic Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; options-firearm
 savvy, one combat.
 
 **CR 3:** Options-one any.
@@ -209,7 +209,7 @@ with the grim determination required to deal with those who oppose their deities
 
 **Required Array:** Expert.
 
-**Statistics Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1, increase Will
+**Statistic Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1, increase Will
 saving throw bonus by 2; skills-master Intimidate and Sense Motive; options-secondary magic, one
 any.
 

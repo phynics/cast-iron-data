@@ -33,7 +33,7 @@ range = "see text"
 effects = [
   { label = "Target", value = "one small chest or coffer and up to 1 cu. ft. of goods" },
 ]
-duration = "60 days or until discharged"
+duration = "14 days or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
 +++
@@ -45,7 +45,7 @@ Level: 3: Arcanist, Sorcerer, Witch, Wizard
 Casting time: 10 minutes
 Components: V, S, F (the chest and its replica)
 Range: see text
-Duration: 60 days or until discharged
+Duration: 14 days or until discharged
 Saving throw: none
 Spell resistance: no
 Target: one small chest or coffer and up to 1 cu. ft. of goods

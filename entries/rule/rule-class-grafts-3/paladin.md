@@ -19,7 +19,7 @@ Paladins champion law and good and bring divine power to bear against the agents
 
 **Required Array:** Combatant.
 
-**Statistics Adjustments:** Increase Fortitude saving throw bonus by 2, increase Will saving throw
+**Statistic Adjustments:** Increase Fortitude saving throw bonus by 2, increase Will saving throw
 bonus by 3; [detect evil](ref/spell/detect-evil) at will; options-smite (evil), one any.
 
 **CR 1:** Options-healing touch.

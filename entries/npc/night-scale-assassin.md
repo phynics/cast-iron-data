@@ -60,7 +60,7 @@ Cha: 10
 Base Atk: +3
 CMB: +4
 CMD: 17
-Feats: [Point-Blank Shot](ref/feat/point-blank-shot), [Rapid Reload](ref/feat/rapid-reload) (hand crossbow), [Skill Focus](ref/feat/skill-focus) (Stealth), [Weapon Focus](ref/feat/weapon-focus) (hand crossbow)
+Feats: [Point-Blank Shot](ref/feat/point-blank-shot), [Rapid Reload](ref/feat/rapid-reload) (hand crossbow), [Skill Focus](ref/feat/skill-focus) (Stealth)^B^, [Weapon Focus](ref/feat/weapon-focus) (hand crossbow)
 Skills: Acrobatics +12, Bluff +9, Climb +10, Disable Device +12, Disguise +9, Escape Artist +12, Intimidate +8, Perception +11, Sleight of Hand +12, Stealth +15; Racial Modifiers +2 Perception
 Languages: Common, Elven, Shoanti, Varisian
 SQ: elf blood, [poison use](ref/ability/poison-use), rogue talents ([bleeding attack](ref/talent/bleeding-attack) +3, [lasting poison](ref/talent/lasting-poison)), [trapfinding](ref/ability/trapfinding) +2

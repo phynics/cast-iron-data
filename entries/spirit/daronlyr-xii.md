@@ -30,6 +30,9 @@ spirit's power.
 
 **Base Legend:** [Archmage](ref/spirit/archmage).
 
+**Favored Locations:** Lands belonging to Taldor, including embassies and strongholds in other
+nations.
+
 **Gaining Favor:** The Overthrower respects only those who are willing to reach out and claim power.
 You must use magic to gain control over the leader of a group of 50 or more individuals. Following
 this accomplishment, you must vow that you will never pass up an opportunity to gain further power

@@ -73,7 +73,7 @@ Spec Att: frenzy, spit
 Ability scores: Str 23, Dex 17, Con 18, Int 7, Wis 10, Cha 16
 Base attack bonus: +5
 Combat maneuver bonus: +12 (+14 overrun)
-Combat maneuver defense: 25 (27 vs. overrun)
+Combat maneuver defense: 25 (27 vs. overrun; can't be tripped)
 Feats: Acrobatic Steps, Improved Overrun, Nimble Moves, Power Attack
 Skills: Acrobatics +8 (+12 when jumping), Climb +16, Perception +5, Stealth +6, Swim +8
 Languages: Orc

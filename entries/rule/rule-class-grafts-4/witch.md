@@ -18,7 +18,7 @@ otherworldly beings and draw magic from their mysterious patrons.
 
 **Required Array:** Spellcaster.
 
-**Statistics Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; skill-Knowledge
+**Statistic Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; skill-Knowledge
 (arcana); option-one magic.
 
 **CR 1:** Options-one any.

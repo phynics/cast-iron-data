@@ -70,7 +70,7 @@ Ability scores: Str 19, Dex 15, Con 14, Int -, Wis 12, Cha 9
 Base attack bonus: +5
 Combat maneuver bonus: +9 (+13 grappling, or +17 grappling on a charge)
 Combat maneuver defense: 21 (29 vs. trip)
-Feats: Flyby Attack
+Feats: Flyby Attack^B^
 Skills: Fly +10
 :::
 

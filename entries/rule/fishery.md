@@ -16,6 +16,8 @@ kind = "none"
 
 A Fishery is like a Farm, except it provides abundant fish rather than planted crops.
 
+This improvement can share the same hex as other improvements.
+
 **Terrain:** Coastline, water, river, or marsh.
 
 **Effect:** Consumption decreases by 1 BP.

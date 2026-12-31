@@ -16,6 +16,8 @@ kind = "none"
 
 A Canal is an artificial waterway that allows barge traffic to haul heavy commodities.
 
+This improvement can share the same hex as other improvements.
+
 **Terrain:** Desert, hill, or plain.
 
 **Effect:** Settlements in a hex with a Canal treat the hex as if it had a river.

@@ -88,7 +88,7 @@ Per day: 3/day: demand (DC 25)\
 Ability scores: Str 42, Dex 13, Con 30, Int 23, Wis 29, Cha 24
 Base attack bonus: +18
 Combat maneuver bonus: +36 (+38 bull rush, +40 grapple)
-Combat maneuver defense: 47
+Combat maneuver defense: 47 (49 vs. bull rush)
 Feats: Awesome Blow, Critical Focus, Greater Vital Strike, Improved Bull Rush, Improved Critical (claw), Improved Critical (tentacle), Improved Initiative, Improved Iron Will, Improved Vital Strike, Iron Will, Power Attack, Staggering Critical, Vital Strike
 Skills: Fly +25, Intimidate +35, Knowledge (arcana, geography, planes) +31, Perception +37, Sense Motive +34, Spellcraft +34, Swim +52, Use Magic Device +32
 Languages: Aklo; [telepathy](ref/umr/telepathy) 300 ft.

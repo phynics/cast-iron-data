@@ -73,7 +73,7 @@ Spec Att: record audio, self-destruct
 Ability scores: Str 10, Dex 13, Con -, Int -, Wis 11, Cha 1
 Base attack bonus: +1
 Combat maneuver bonus: +0
-Combat maneuver defense: 12
+Combat maneuver defense: 12 (20 vs. trip)
 Feats: Improved Initiative, Lightning Reflexes
 Skills: Climb +3, Fly -3, Stealth +11
 Racial Modifiers: +2 Climb, +2 Stealth

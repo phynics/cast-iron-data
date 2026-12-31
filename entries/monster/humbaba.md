@@ -83,8 +83,8 @@ Per day: 3/day: greater shout (DC 23)\
 ::: statblock
 Ability scores: Str 41, Dex 16, Con 30, Int 11, Wis 24, Cha 21
 Base attack bonus: +22
-Combat maneuver bonus: +45
-Combat maneuver defense: 58
+Combat maneuver bonus: +45 (+47 bull rush)
+Combat maneuver defense: 58 (60 vs. bull rush)
 Feats: Awesome Blow, Cleave, Critical Focus, Improved Bull Rush, Improved Critical (longsword), Improved Initiative, Intimidating Prowess, Iron Will, Power Attack, Staggering Critical, Vital Strike
 Skills: Climb +34, Intimidate +45, Perception +32, Survival +32
 Languages: Abyssal, Common, Giant

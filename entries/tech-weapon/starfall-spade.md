@@ -23,8 +23,8 @@ Cost: 8,620 gp
 Type: two-handed melee
 Proficiency: martial
 Weight: 12 lbs.
-Damage: Special (small), Special (medium)
-Damage Type: Special
+Damage: 1d4/1d4 (small), 1d6/1d6 (medium)
+Damage Type: see text
 Critical: ×2
 Range: -
 Capacity: 10

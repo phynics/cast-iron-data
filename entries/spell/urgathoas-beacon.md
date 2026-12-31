@@ -14,7 +14,7 @@ page = "29"
 [fields]
 kind = "spell"
 school = "necromancy"
-descriptors = ["emotion", "fear", "haunted", "mind-affecting"]
+descriptors = ["emotion", "evil", "fear", "haunted", "mind-affecting"]
 levels = [
   { class = "Antipaladin", level = 2 },
   { class = "Cleric", level = 2 },
@@ -45,7 +45,7 @@ Duration: 1 hour/level (D)
 Saving throw: Will negates
 Spell resistance: yes
 Area: one 5-ft cube/level (S)
-Descriptors: emotion, fear, haunted, mind-affecting
+Descriptors: emotion, evil, fear, haunted, mind-affecting
 :::
 
 You shroud an area in Urgathoa's unclean influence, rendering those who pass through it and fail

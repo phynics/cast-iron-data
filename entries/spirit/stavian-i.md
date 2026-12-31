@@ -30,6 +30,9 @@ against Qadiran Sarenites.
 
 **Base Legend:** [Guardian](ref/spirit/guardian).
 
+**Favored Locations:** Lands belonging to Taldor, including embassies and strongholds in other
+nations.
+
 **Gaining Favor:** Stavian tolerates no ambivalence toward or acceptance of an enemy's faith. To
 gain Stavian's favor, you must destroy an altar or other permanent fixture dedicated to a deity or
 religion whose followers have wronged you. You must then completely submerge yourself in purifying

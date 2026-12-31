@@ -19,7 +19,7 @@ their faith. Many clerics focus on battle and choose various combat options.
 
 **Required Array:** Spellcaster.
 
-**Statistics Adjustments:** Increase Fortitude saving throw bonus by 2; skill-master Knowledge
+**Statistic Adjustments:** Increase Fortitude saving throw bonus by 2; skill-master Knowledge
 (religion); option-channel energy, spontaneous casting (cure or inflict), one any.
 
 **CR 12:** Options-one magic, one any.

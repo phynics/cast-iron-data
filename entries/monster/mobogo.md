@@ -85,8 +85,8 @@ Per day: 3/day: control water, fog cloud, gust of wind (DC 15), plant growth, qu
 ::: statblock
 Ability scores: Str 28, Dex 15, Con 21, Int 6, Wis 15, Cha 16
 Base attack bonus: +13
-Combat maneuver bonus: +24 (+28 grapple)
-Combat maneuver defense: 36 (40 vs. trip)
+Combat maneuver bonus: +24 (+28 grapple, +26 overrun)
+Combat maneuver defense: 36 (38 vs. overrun, 40 vs. trip)
 Feats: Awesome Blow, Cleave, Combat Reflexes, Improved Bull Rush, Improved Overrun, Iron Will, Power Attack
 Skills: Acrobatics +9 (+17 when jumping), Fly -6, Perception +19, Stealth +0 (+8 in swamps), Swim +17
 Racial Modifiers: +8 Acrobatics when jumping, +8 Perception, +8 Stealth in swamps

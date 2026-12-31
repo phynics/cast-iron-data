@@ -73,7 +73,7 @@ Ability scores: Str 13, Dex 16, Con 13, Int 2, Wis 11, Cha 7
 Base attack bonus: +5
 Combat maneuver bonus: +6
 Combat maneuver defense: 19
-Feats: Improved Critical (bite), Skill Focus (Perception), Skill Focus (Stealth), Weapon Focus (bite)
+Feats: Improved Critical (bite)^B^, Skill Focus (Perception), Skill Focus (Stealth), Weapon Focus (bite)
 Skills: Escape Artist +5, Perception +8, Stealth +10, Swim +9
 Special qualities: [amphibious](ref/umr/amphibious)
 :::

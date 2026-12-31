@@ -18,8 +18,8 @@ ancestor whose magic traveled through the generations until it woke within the s
 
 **Required Array:** Spellcaster.
 
-**Statistics Adjustments:** Increase either Fortitude or Reflex saving throw bonus by 1;
-skill-master Knowledge (arcana); option-one magic.
+**Statistic Adjustments:** Increase either Fortitude or Reflex saving throw bonus by 1; skill-master
+Knowledge (arcana); option-one magic.
 
 **CR 3:** Options-one any.
 

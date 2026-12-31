@@ -29,9 +29,9 @@ still achieve a cleric's flavor by choosing the secondary magic option in Step 7
 replicates a cleric built under the standard creation system that took combat feats and pre-casts
 many of its spells to give itself combat bonuses.
 
-**Statistics Adjustments:** These change or replace some of the baseline numbers, skills, and
-options given by the monster's array. Apply the adjustments as written. Any skill listed replaces
-one of the choices of skills the monster gets from its array (with either a master or good bonus, as
+**Statistic Adjustments:** These change or replace some of the baseline numbers, skills, and options
+given by the monster's array. Apply the adjustments as written. Any skill listed replaces one of the
+choices of skills the monster gets from its array (with either a master or good bonus, as
 specified). If a monster gains additional skills above the normal allotment, this entry lists "one
 additional master skill" or "one additional good skill." The adjustments might also specify options,
 which replace the allotted options the monster gets from its array.

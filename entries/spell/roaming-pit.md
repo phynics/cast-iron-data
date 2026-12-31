@@ -36,7 +36,7 @@ casting_time = "1 standard action"
 components = "V, S, M (powered diamond dust worth 10 gp)"
 range = "medium (100 ft. + 10 ft./level)"
 effects = [
-  { label = "Effect", value = "mobile 10-ft.-by-10-ft. hold, 10 ft. deep/2 levels" },
+  { label = "Effect", value = "mobile 10-ft.-by-10-ft. hole, 10 ft. deep/2 levels" },
 ]
 duration = "1 round/level"
 saving_throw = "Reflex negates"
@@ -54,7 +54,7 @@ Range: medium (100 ft. + 10 ft./level)
 Duration: 1 round/level
 Saving throw: Reflex negates
 Spell resistance: no
-Effect: mobile 10-ft.-by-10-ft. hold, 10 ft. deep/2 levels
+Effect: mobile 10-ft.-by-10-ft. hole, 10 ft. deep/2 levels
 Subschool: creation
 :::
 

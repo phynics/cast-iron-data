@@ -22,7 +22,7 @@ levels = [
   { class = "Wizard", level = 7 },
 ]
 casting_time = "1 standard action"
-components = "V, S, M/DF (lodestone and iron fillings)"
+components = "V, S, M/DF (lodestone and iron filings)"
 range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Area", value = "up to one 10-ft. cube/level (S)" },
@@ -39,7 +39,7 @@ School: transmutation
 Level: 7: Arcanist, Psychic, Sorcerer, Wizard\
 8: Druid
 Casting time: 1 standard action
-Components: V, S, M/DF (lodestone and iron fillings)
+Components: V, S, M/DF (lodestone and iron filings)
 Range: medium (100 ft. + 10 ft./level)
 Duration: 1 round/level (D)
 Saving throw: none, see text

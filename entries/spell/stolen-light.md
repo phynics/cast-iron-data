@@ -26,7 +26,7 @@ levels = [
   { class = "Sorcerer", level = 3 },
   { class = "Wizard", level = 3 },
 ]
-casting_time = "1 full-round action"
+casting_time = "1 full round"
 components = "V, S, F (a gem worth at least 500 gp)"
 range = "touch"
 effects = [
@@ -42,7 +42,7 @@ summary = { text = "Store an image in a gem and show it later. The gem must be w
 title = "Spell statistics"
 School: illusion
 Level: 3: Arcanist, Bard, Red Mantis Assassin, Skald, Sorcerer, Wizard
-Casting time: 1 full-round action
+Casting time: 1 full round
 Components: V, S, F (a gem worth at least 500 gp)
 Range: touch
 Duration: permanent or 1 minute/level (see text)

@@ -70,7 +70,7 @@ Ability scores: Str 15, Dex 15, Con 11, Int 2, Wis 12, Cha 2
 Base attack bonus: +2
 Combat maneuver bonus: +4 (+8 grapple)
 Combat maneuver defense: 16
-Feats: Improved Initiative, Lightning Reflexes, Multiattack
+Feats: Improved Initiative, Lightning Reflexes, Multiattack^B^
 Skills: Perception +7, Swim +10
 :::
 

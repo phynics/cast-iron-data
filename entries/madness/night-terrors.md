@@ -17,7 +17,7 @@ kind = "none"
 
 ::: statblock
 Type: lesser madness
-Save DC: 16
+Save: Will DC 16
 Onset: 1 day
 Effect: Each night when the afflicted character sleeps, she must succeed at a saving throw or wake up [fatigued](ref/misc/fatigued) (see below).
 Dormancy Effect: None

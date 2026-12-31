@@ -18,7 +18,7 @@ with spells, typically favoring those that enchant, beguile, and befuddle.
 
 **Required Array:** Expert.
 
-**Statistics Adjustments:** Increase Reflex saving throw bonuses by 2; skills-master Perform, one
+**Statistic Adjustments:** Increase Reflex saving throw bonuses by 2; skills-master Perform, one
 additional master; options-inspire courage, knowledgeable, secondary magic, one social.
 
 **CR 3:** Replace secondary magic with spellcasting (as if CR 2); option-one any.

@@ -68,7 +68,7 @@ Cha: 16
 Base Atk: +3
 CMB: +6
 CMD: 16
-Feats: [Agile Maneuvers](ref/feat/agile-maneuvers), [Skill Focus](ref/feat/skill-focus) (Perform \[string\]), [Weapon Finesse](ref/feat/weapon-finesse)
+Feats: [Agile Maneuvers](ref/feat/agile-maneuvers), [Skill Focus](ref/feat/skill-focus) (Perform \[string\])^B^, [Weapon Finesse](ref/feat/weapon-finesse)
 Skills: Acrobatics +10, Bluff +10, Diplomacy +10, Perception +8, Perform (string) +13, Profession (sailor) +6, Sense Motive +6, Use Magic Device +10; Racial Modifiers +2 Perception
 Languages: Aquan, Common, Elven
 SQ: bardic knowledge +2, elf blood, versatile performance (string)

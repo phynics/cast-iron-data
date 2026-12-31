@@ -41,7 +41,7 @@ Defensive Abilities: orc ferocity
 ::: statblock
 Speed: 30 ft.
 Melee: +2 sword of life stealing +19/+14/+9 (1d8+5/17-20)
-Special Attacks: bardic performance 43 rounds/day (swift action; [countersong](ref/performance/countersong), [dirge of doom](ref/performance/dirge-of-doom), [distraction](ref/performance/distraction), [fascinate](ref/performance/fascinate), [frightening tune](ref/performance/frightening-tune), [inspire competence](ref/performance/inspire-competence) +5, [inspire courage](ref/performance/inspire-courage) +4, [inspire greatness](ref/performance/inspire-greatness), [inspire heroics](ref/performance/inspire-heroics), mass [suggestion](ref/performance/suggestion), [soothing performance](ref/performance/soothing-performance), [suggestion](ref/performance/suggestion))
+Special Attacks: bardic performance 43 rounds/day (swift action; [countersong](ref/performance/countersong), [dirge of doom](ref/performance/dirge-of-doom), [distraction](ref/performance/distraction), [fascinate](ref/performance/fascinate), [frightening tune](ref/performance/frightening-tune), [inspire competence](ref/performance/inspire-competence) +5, [inspire courage](ref/performance/inspire-courage) +4, [inspire greatness](ref/performance/inspire-greatness), [inspire heroics](ref/performance/inspire-heroics), [mass suggestion](ref/performance/mass-suggestion), [soothing performance](ref/performance/soothing-performance), [suggestion](ref/performance/suggestion))
 :::
 
 ::: statblock

@@ -21,7 +21,7 @@ ac = "33/21/31"
 hp = "270 (20d6+200); regeneration 10 (cold iron)"
 fortitude = "+18"
 reflex = "+18"
-will = "+21"
+will = "+21; +8 vs. mind-affecting spells and effects; +4 vs. death spells and effects"
 melee = "shears +21/+21/+16 (1d8+12/15-20 plus energy drain), touch +11 (energy drain)"
 special_attacks = "energy drain (2 levels, DC 30)~shift fate~snip thread"
 special_qualities = "change shape (humanoid; alter self or giant form II)"
@@ -52,7 +52,7 @@ AC modifiers: +7 armor, +2 Dex, +10 insight, +5 natural, -1 size
 Hit points: 270 (20d6+200); [regeneration](ref/umr/regeneration) 10 (cold iron)
 Fort: +18
 Ref: +18
-Will: +21
+Will: +21; +8 vs. mind-affecting spells and effects; +4 vs. death spells and effects
 Defensive abilities: _[death ward](ref/spell/death-ward)_, fated, _[foresight](ref/spell/foresight)_, _[mind blank](ref/spell/mind-blank)_, never surprised or flat-footed
 Dr: 15/cold iron
 Immune: cold, energy drain, negative energy

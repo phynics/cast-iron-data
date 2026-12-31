@@ -75,7 +75,7 @@ Ability scores: Str 15, Dex 10, Con 16, Int 11, Wis 12, Cha 9
 Base attack bonus: +1
 Combat maneuver bonus: +3 (+5 disarm, grapple and steal)
 Combat maneuver defense: 13
-Feats: Power Attack, Skill Focus (Intimidate)
+Feats: Power Attack, Skill Focus (Intimidate)^B^
 Skills: Intimidate +4, Perception +5, Stealth +6 (+12 in forests)
 Racial Modifiers: +2 Stealth (+6 in forests)
 Languages: Sylvan, Treant

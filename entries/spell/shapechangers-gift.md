@@ -24,7 +24,7 @@ levels = [
   { class = "Wizard", level = 5 },
 ]
 casting_time = "1 standard action"
-components = "V, S, M (a piece of the creature whose form you plan to assume)"
+components = "V, S, M (a piece of the creature whose form you plan to grant)"
 range = "touch"
 effects = [
   { label = "Target", value = "willing living creature touched" },
@@ -40,7 +40,7 @@ title = "Spell statistics"
 School: transmutation
 Level: 5: Alchemist, Arcanist, Investigator, Magus, Sorcerer, Wizard
 Casting time: 1 standard action
-Components: V, S, M (a piece of the creature whose form you plan to assume)
+Components: V, S, M (a piece of the creature whose form you plan to grant)
 Range: touch
 Duration: 10 minutes/level
 Saving throw: Fortitude negates (harmless)

@@ -42,7 +42,7 @@ Defensive Abilities: misdirection
 Speed: 30 ft.
 Melee: 2 rapier +20/+15/+10 (1d6+2/18-20)
 Ranged: +2 dagger +19/+14 (1d4+2/19-20)
-Special Attacks: bardic performance 47 rounds/day (swift action; [countersong](ref/performance/countersong), [dirge of doom](ref/performance/dirge-of-doom), [distraction](ref/performance/distraction), [fascinate](ref/performance/fascinate), [frightening tune](ref/performance/frightening-tune), [inspire competence](ref/performance/inspire-competence) +6, [inspire courage](ref/performance/inspire-courage) +4, [inspire greatness](ref/performance/inspire-greatness), [inspire heroics](ref/performance/inspire-heroics), mass [suggestion](ref/performance/suggestion), [soothing performance](ref/performance/soothing-performance), [suggestion](ref/performance/suggestion))
+Special Attacks: bardic performance 47 rounds/day (swift action; [countersong](ref/performance/countersong), [dirge of doom](ref/performance/dirge-of-doom), [distraction](ref/performance/distraction), [fascinate](ref/performance/fascinate), [frightening tune](ref/performance/frightening-tune), [inspire competence](ref/performance/inspire-competence) +6, [inspire courage](ref/performance/inspire-courage) +4, [inspire greatness](ref/performance/inspire-greatness), [inspire heroics](ref/performance/inspire-heroics), [mass suggestion](ref/performance/mass-suggestion), [soothing performance](ref/performance/soothing-performance), [suggestion](ref/performance/suggestion))
 :::
 
 ::: statblock

@@ -36,7 +36,7 @@ kind = "none"
 weather is devastating. Attempt a DC 20 Survival check. If you succeed, you've anticipated the
 weather and your building is unaffected. If you fail, the bad weather damages some of your supplies,
 and you lose 1d4 points of Goods. If the bad weather is devastating, your
-[building gains the broken condition](ref/rule/conditions).
+[building gains the broken condition](ref/rule/rooms-and-teams).
 
 **Building-Specific Event:** Roll on the specific table for your building. If there is no event
 table for that kind of building, reroll this result.

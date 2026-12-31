@@ -75,8 +75,8 @@ Spec Att: all-seeing attacks, cacophonous roar, fast swallow, rock throwing (120
 ::: statblock
 Ability scores: Str 31, Dex 8, Con 29, Int 10, Wis 17, Cha 6
 Base attack bonus: +12
-Combat maneuver bonus: +24 (+28 grapple)
-Combat maneuver defense: 33
+Combat maneuver bonus: +24 (+26 bull rush, +28 grapple)
+Combat maneuver defense: 33 (35 vs. bull rush)
 Feats: Awesome Blow, Great Fortitude, Improved Bull Rush, Improved Critical (club), Improved Initiative, Lightning Reflexes, Power Attack, Vital Strike
 Skills: Climb +29, Perception +26
 Racial Modifiers: +4 Perception

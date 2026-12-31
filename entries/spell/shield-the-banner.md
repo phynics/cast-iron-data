@@ -30,7 +30,7 @@ casting_time = "1 standard action"
 components = "V, S, DF"
 range = "touch"
 effects = [
-  { label = "Target", value = "object touched" },
+  { label = "Target", value = "standard touched" },
 ]
 duration = "1 minute/level"
 saving_throw = "Will negates"
@@ -48,7 +48,7 @@ Range: touch
 Duration: 1 minute/level
 Saving throw: Will negates
 Spell resistance: no
-Target: object touched
+Target: standard touched
 :::
 
 This spell is used to protect one of a tribe's most valuable possessions: its tribal banner. Any

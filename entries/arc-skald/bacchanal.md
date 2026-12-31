@@ -106,5 +106,5 @@ This raging song replaces dirge of doom.
 ## Rage Powers {#rage-powers}
 
 The following rage powers complement the bacchanal archetype: animal fury, boasting taunt, fearless
-rage, fierce fortitude, increased [damage reduction](ref/rule/damage-reduction), internal fortitude,
-liquid courage, night vision, roaring drunk, and staggering drunk.
+rage, fierce fortitude, [increased damage reduction](ref/ragepower/increased-damage-reduction),
+internal fortitude, liquid courage, night vision, roaring drunk, and staggering drunk.

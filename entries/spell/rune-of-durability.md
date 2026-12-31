@@ -24,7 +24,7 @@ levels = [
   { class = "Wizard", level = 3 },
 ]
 casting_time = "1 minute"
-components = "V, S, M (iron fillings)"
+components = "V, S, M (iron filings)"
 range = "touch"
 effects = [
   { label = "Target", value = "weapon touched" },
@@ -40,7 +40,7 @@ title = "Spell statistics"
 School: transmutation
 Level: 3: Arcanist, Red Mantis Assassin, Sorcerer, Wizard
 Casting time: 1 minute
-Components: V, S, M (iron fillings)
+Components: V, S, M (iron filings)
 Range: touch
 Duration: permanent
 Saving throw: none

@@ -14,7 +14,7 @@ page = "31"
 kind = "item"
 category = "Wondrous Items"
 price = "12,500 gp (Type V), 15,000 gp (Type VI)"
-weight = "100-150 lbs."
+weight = "100 lbs. (Type V), 150 lbs. (Type VI)"
 slot = "none"
 aura = "moderate conjuration"
 caster_level = "9th"
@@ -25,7 +25,7 @@ Aura: moderate conjuration
 CL: 9th
 Slot: none
 Price: 12,500 gp (Type V), 15,000 gp (Type VI)
-Weight: 100-150 lbs.
+Weight: 100 lbs. (Type V), 150 lbs. (Type VI)
 :::
 
 This appears to be a rugged leather sack about 4 feet by 6 feet in size. It functions exactly the

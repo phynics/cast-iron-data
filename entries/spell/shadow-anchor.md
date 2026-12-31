@@ -35,7 +35,6 @@ components = "S"
 range = "touch"
 effects = [
   { label = "Target", value = "creature touched" },
-  { label = "Effect", value = "a shadowy shadow tether" },
 ]
 duration = "1 round/level (d); see text"
 saving_throw = "Will negates"
@@ -54,7 +53,6 @@ Duration: 1 round/level (d); see text
 Saving throw: Will negates
 Spell resistance: yes
 Target: creature touched
-Effect: a shadowy shadow tether
 Subschool: shadow
 Descriptors: shadow
 :::

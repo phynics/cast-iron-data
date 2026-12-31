@@ -20,7 +20,7 @@ kind = "none"
 
 ::: statblock
 Type: greater madness
-Save DC: 22
+Save: Will DC 22
 Onset: 1d6 days
 Effect: -4 penalty on Wisdom- and Charisma-based checks; cannot take 10 or take 20 on any check; chance of becoming confused (see below)
 Dormancy Effect: cannot take 10 or take 20 on any check

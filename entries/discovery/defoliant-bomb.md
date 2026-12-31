@@ -15,6 +15,9 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
+Discoveries that modify bombs that are marked with an asterisk (\*) do not stack. Only one such
+discovery can be applied to an individual bomb.
+
 These poisonous bombs clear away foliage, dealing extra damage to plant creatures.
 
 When the alchemist creates a bomb, he can choose to have it deal extra damage against plant

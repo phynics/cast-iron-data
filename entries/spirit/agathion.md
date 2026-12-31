@@ -22,6 +22,9 @@ features = [
 An [agathion](ref/family/agathion) is an animal-like spirit from Nirvana, a defender of innocence
 and a champion of good.
 
+Only a medium with the [outer channeler](ref/arc-medium/outer-channeler) archetype can invoke this
+outsider subtype. The medium's alignment must be within one step of the alignment below.
+
 **Alignment:** Neutral good.
 
 **Spirits:** [Avoral](ref/monster/agathion-avoral) (guardian),
@@ -43,6 +46,8 @@ You gain the [lay on hands](ref/ability/lay-on-hands) class feature, using your 
 effective paladin level.
 
 ### Gift
+
+The outer channeler gains this gift at 13th level.
 
 #### Voice of Nirvana (Su) {#voice-of-nirvana}
 

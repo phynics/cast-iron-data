@@ -79,7 +79,7 @@ Ability scores: Str 25, Dex 13, Con 18, Int 8, Wis 10, Cha 6
 Base attack bonus: +1
 Combat maneuver bonus: +9 (+11 grapple)
 Combat maneuver defense: 18 (20 vs. grapple)
-Feats: Improved Grapple, Power Attack
+Feats: Improved Grapple^B^, Power Attack
 Skills: Climb +11, Intimidate +2, Survival +4
 Languages: Terran
 Special qualities: fast movement, grabbing appendages

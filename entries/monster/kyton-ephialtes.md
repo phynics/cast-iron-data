@@ -69,6 +69,7 @@ Sr: 27
 Speed: 30 ft.
 Melee: bite +24 (2d6+8), 2 chains +25 (2d8+8/19-20), 2 claws +24 (1d8+8), tail +19 (1d8+4)
 Reach: 15
+Reach P: 30 ft. with chains
 Space: 15
 Spec Att: breath weapon (50-ft. cone, 2d8+8 piercing damage plus [grab](ref/umr/grab), Reflex DC 27 for half, usable every 1d4 rounds), dancing chains, entrapping chains, pull (breath weapon, 10 feet), rend (2 chains, 2d8+12)
 :::

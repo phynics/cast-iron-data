@@ -20,7 +20,7 @@ kind = "none"
 
 ::: statblock
 Type: greater madness
-Save DC: 22
+Save: Will DC 22
 Onset: 3d6 days
 Effect: The afflicted character's alignment shifts to evil, and he gains a +10 competence bonus on Bluff checks to hide this madness. Once per day, the afflicted character can attempt a Will saving throw to suppress this effect for 24 hours.
 Dormancy Effect: None

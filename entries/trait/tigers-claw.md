@@ -16,7 +16,7 @@ kind = "trait"
 category = "Race"
 +++
 
-**Prerequisite:** [Skinwalker](ref/race/skinwalker); Weretiger-kin
+**Prerequisite:** [Skinwalker](ref/race/skinwalker); weretiger-kin or weretiger
 
 **Flavor:** Your feline agility helps you inflict a devastating blow at the end of a charge.
 

@@ -21,7 +21,7 @@ adversaries, rogues can always stay one step ahead of the foe.
 
 **Required Array:** Expert.
 
-**Statistics Adjustments:** Increase Reflex saving throw bonus by 3; skills-master Perception and
+**Statistic Adjustments:** Increase Reflex saving throw bonus by 3; skills-master Perception and
 Stealth; options-improved initiative, sneak attack.
 
 **CR 1:** Options-evasion, one any.
@@ -47,8 +47,8 @@ ancestor whose magic traveled through the generations until it woke within the s
 
 **Required Array:** Spellcaster.
 
-**Statistics Adjustments:** Increase either Fortitude or Reflex saving throw bonus by 1;
-skill-master Knowledge (arcana); option-one magic.
+**Statistic Adjustments:** Increase either Fortitude or Reflex saving throw bonus by 1; skill-master
+Knowledge (arcana); option-one magic.
 
 **CR 3:** Options-one any.
 
@@ -115,7 +115,7 @@ an independent creature; see the Animal Companion and Mount section below.
 
 **Required Array:** Spellcaster.
 
-**Statistics Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; skill-master
+**Statistic Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; skill-master
 Knowledge (planes); options-spontaneous casting ([summon monster](ref/spell/summon-monster)), one
 magic.
 
@@ -139,7 +139,7 @@ otherworldly beings and draw magic from their mysterious patrons.
 
 **Required Array:** Spellcaster.
 
-**Statistics Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; skill-Knowledge
+**Statistic Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; skill-Knowledge
 (arcana); option-one magic.
 
 **CR 1:** Options-one any.
@@ -165,8 +165,8 @@ varied and useful spells in existence.
 
 **Required Array:** Spellcaster.
 
-**Statistics Adjustments:** Increase either Fortitude or Reflex saving throw bonus by 1;
-skill-master Knowledge (arcana); option-one magic.
+**Statistic Adjustments:** Increase either Fortitude or Reflex saving throw bonus by 1; skill-master
+Knowledge (arcana); option-one magic.
 
 **CR 3:** Options-one any.
 

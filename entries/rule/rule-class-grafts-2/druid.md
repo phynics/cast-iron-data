@@ -23,7 +23,7 @@ types. A druid changed in this way can still cast spells.
 
 **Required Array:** Spellcaster.
 
-**Statistics Adjustments:** Increase Fortitude saving throw bonuses by 2; skills-master Knowledge
+**Statistic Adjustments:** Increase Fortitude saving throw bonuses by 2; skills-master Knowledge
 (nature) and Survival; options-spontaneous casting (summon nature's ally), one any.
 
 **CR 1:** Options-terrain stride (undergrowth).

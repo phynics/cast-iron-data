@@ -17,7 +17,7 @@ page = "172"
 [fields]
 kind = "spell"
 school = "evocation"
-descriptors = ["electricity"]
+descriptors = ["electricity", "sonic"]
 levels = [
   { class = "Arcanist", level = 4 },
   { class = "Druid", level = 4 },
@@ -50,7 +50,7 @@ Effect: 5-ft.-diameter sphere
 Duration: 1 round/level
 Saving throw: Reflex negates and Fortitude negates (see text)
 Spell resistance: yes
-Descriptors: electricity
+Descriptors: electricity, sonic
 :::
 
 ### Greater Aggressive Thundercloud

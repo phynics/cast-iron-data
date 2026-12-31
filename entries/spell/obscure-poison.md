@@ -33,7 +33,7 @@ levels = [
   { class = "Wizard", level = 1 },
 ]
 casting_time = "1 standard action"
-components = "S, M (herbs used in antitoxin worth 10 gp)"
+components = "S, M (herbs used in antitoxins worth 10 gp)"
 range = "touch"
 effects = [
   { label = "Target", value = "one dose of poison or one venomous creature touched" },
@@ -49,7 +49,7 @@ title = "Spell statistics"
 School: abjuration
 Level: 1: Alchemist, Antipaladin, Arcanist, Bard, Cleric, Druid, Hunter, Investigator, Mesmerist, Oracle, Shaman, Skald, Sorcerer, Warpriest, Witch, Wizard
 Casting time: 1 standard action
-Components: S, M (herbs used in antitoxin worth 10 gp)
+Components: S, M (herbs used in antitoxins worth 10 gp)
 Range: touch
 Duration: 1 hour/level
 Saving throw: none

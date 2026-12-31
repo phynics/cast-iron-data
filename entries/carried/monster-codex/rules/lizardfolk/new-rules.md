@@ -8,6 +8,9 @@ parent = "ref/carried/monster-codex/rules/lizardfolk"
 provenance = [
   { dataset = "psrd-data", record = "pfsrd://Monster Codex/Rules/Lizardfolk/New Rules", path = "monster_codex/rules/lizardfolk.json" },
 ]
+[[sources]]
+publication = "monster-codex"
+page = "140"
 
 [fields]
 kind = "none"

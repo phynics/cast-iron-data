@@ -15,6 +15,7 @@ page = "225"
 kind = "spell"
 school = "illusion"
 subschools = ["glamer"]
+descriptors = ["sonic"]
 levels = [
   { class = "Alchemist", level = 2 },
   { class = "Antipaladin", level = 2 },
@@ -56,6 +57,7 @@ Saving throw: Will negates (harmless) and Will disbelief (if interacted with); s
 Spell resistance: no
 Target: one creature or object up to 10 feet across
 Subschool: glamer
+Descriptors: sonic
 :::
 
 You cause the target to sound as if it is elsewhere within range, including its movements, speech,

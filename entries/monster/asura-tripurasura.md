@@ -21,7 +21,7 @@ ac = "16/16/13"
 hp = "19 (3d10+3); fast healing 2"
 fortitude = "+4"
 reflex = "+3"
-will = "+5"
+will = "+5; +2 vs. enchantments"
 melee = "sting +7 (1d4-1 plus poison)"
 special_qualities = "change shape (any Small humanoid; alter self), elusive"
 abilities = ["8", "14", "12", "13", "15", "13"]
@@ -52,7 +52,7 @@ AC modifiers: +2 Dex, +1 dodge, +1 insight, +2 size
 Hit points: 19 (3d10+3); [fast healing](ref/umr/fast-healing) 2
 Fort: +4
 Ref: +3
-Will: +5
+Will: +5; +2 vs. enchantments
 Dr: 5/cold iron or good
 Immune: curse effects, disease, poison
 Resist: acid 10, electricity 10

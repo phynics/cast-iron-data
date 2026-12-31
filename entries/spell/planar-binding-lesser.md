@@ -40,7 +40,7 @@ summary = { text = "Traps extraplanar creature of 6 HD or less until it performs
 
 ::: statblock
 title = "Spell statistics"
-School: conjuration \[see text for lesser planar binding\]
+School: conjuration \[see text\]
 Level: 4: Medium, Summoner\
 5: Arcanist, Elementalist Wizard, Occultist, Psychic, Sorcerer, Unchained Summoner, Wizard
 Casting time: 10 minutes

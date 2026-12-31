@@ -12,6 +12,11 @@ print = "[Trickster](ref/spirit/trickster)."
 
 [[entry]]
 id = "ref/spirit/beldam-i"
+anchor = "favored-locations"
+print = "Lands belonging to Taldor, including embassies and strongholds in other nations."
+
+[[entry]]
+id = "ref/spirit/beldam-i"
 anchor = "gaining-favor"
 print = "Beldam answers the call of only those who share his esoteric sense of humor. You must convince someone to place a non-sentient animal in a position of authority, so long as such an act would not cause civil unrest or instability. You must then swear a vow to never act without due consideration of the consequences of your actions and attempt a Charisma check. If you succeed, Beldam answers your call."
 
@@ -39,6 +44,11 @@ print = "Cyricas the Leaping Lion is a favorite hero among Taldan youth, due to 
 id = "ref/spirit/cyricas"
 anchor = "base-legend"
 print = "[Hierophant](ref/spirit/hierophant)."
+
+[[entry]]
+id = "ref/spirit/cyricas"
+anchor = "favored-locations"
+print = "Lands belonging to Taldor, including embassies and strongholds in other nations."
 
 [[entry]]
 id = "ref/spirit/cyricas"
@@ -82,6 +92,11 @@ print = "[Archmage](ref/spirit/archmage)."
 
 [[entry]]
 id = "ref/spirit/daronlyr-xii"
+anchor = "favored-locations"
+print = "Lands belonging to Taldor, including embassies and strongholds in other nations."
+
+[[entry]]
+id = "ref/spirit/daronlyr-xii"
 anchor = "gaining-favor"
 print = "The Overthrower respects only those who are willing to reach out and claim power. You must use magic to gain control over the leader of a group of 50 or more individuals. Following this accomplishment, you must vow that you will never pass up an opportunity to gain further power for yourself, no matter the cost. This requires an Intelligence check. If you succeed, Daronlyr answers your call."
 
@@ -109,6 +124,11 @@ print = "If Taldaris was the greatest leader of the empire's history, then Grand
 id = "ref/spirit/gennaris-iii"
 anchor = "base-legend"
 print = "[Champion](ref/spirit/champion)."
+
+[[entry]]
+id = "ref/spirit/gennaris-iii"
+anchor = "favored-locations"
+print = "Lands belonging to Taldor, including embassies and strongholds in other nations."
 
 [[entry]]
 id = "ref/spirit/gennaris-iii"
@@ -142,6 +162,11 @@ print = "[Guardian](ref/spirit/guardian)."
 
 [[entry]]
 id = "ref/spirit/stavian-i"
+anchor = "favored-locations"
+print = "Lands belonging to Taldor, including embassies and strongholds in other nations."
+
+[[entry]]
+id = "ref/spirit/stavian-i"
 anchor = "gaining-favor"
 print = "Stavian tolerates no ambivalence toward or acceptance of an enemy's faith. To gain Stavian's favor, you must destroy an altar or other permanent fixture dedicated to a deity or religion whose followers have wronged you. You must then completely submerge yourself in purifying waters for as long as you can; this requires a Constitution check. If you succeed, Stavian answers your call."
 
@@ -169,6 +194,11 @@ print = "Never since the days of Taldor's founding has there been any leader so 
 id = "ref/spirit/taldaris"
 anchor = "base-legend"
 print = "[Marshal](ref/spirit/marshal)."
+
+[[entry]]
+id = "ref/spirit/taldaris"
+anchor = "favored-locations"
+print = "Lands belonging to Taldor, including embassies and strongholds in other nations."
 
 [[entry]]
 id = "ref/spirit/taldaris"

@@ -20,7 +20,7 @@ The magus blends weapon training and magic to become an effective master of both
 
 **Required Array:** Expert.
 
-**Statistics Adjustments:** Increase Fortitude saving throw bonus by 2; options-magic weapon,
+**Statistic Adjustments:** Increase Fortitude saving throw bonus by 2; options-magic weapon,
 secondary magic, spell combat, one magic.
 
 **CR 1:** Options-spellstrike.
@@ -59,7 +59,7 @@ array.
 
 **Required Array:** Combatant.
 
-**Statistics Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1, increase Will
+**Statistic Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1, increase Will
 saving throw bonus by 2; skill-master Acrobatics; options-extra attack, stun attack, one combat;
 monk unarmed damage 1d6.
 
@@ -133,7 +133,7 @@ The traits gained at each CR are cumulative. Choose one of the following.
 
 **Required Array:** Spellcaster.
 
-**Statistics Adjustments:** Increase Reflex and Will saving throw bonuses by 1; options-mystery
+**Statistic Adjustments:** Increase Reflex and Will saving throw bonuses by 1; options-mystery
 (any), one any.
 
 **CR 3:** Options-one magic.
@@ -186,7 +186,7 @@ Paladins champion law and good and bring divine power to bear against the agents
 
 **Required Array:** Combatant.
 
-**Statistics Adjustments:** Increase Fortitude saving throw bonus by 2, increase Will saving throw
+**Statistic Adjustments:** Increase Fortitude saving throw bonus by 2, increase Will saving throw
 bonus by 3; [detect evil](ref/spell/detect-evil) at will; options-smite (evil), one any.
 
 **CR 1:** Options-healing touch.
@@ -228,7 +228,7 @@ section below.
 
 **Required Array:** Combatant.
 
-**Statistics Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; skills-master
+**Statistic Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; skills-master
 Perception, one additional master (typically Stealth or Survival); options-favored enemy, one any.
 
 **CR 3:** Options-secondary magic (as if CR 1), one combat.

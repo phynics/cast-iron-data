@@ -17,7 +17,7 @@ The magus blends weapon training and magic to become an effective master of both
 
 **Required Array:** Expert.
 
-**Statistics Adjustments:** Increase Fortitude saving throw bonus by 2; options-magic weapon,
+**Statistic Adjustments:** Increase Fortitude saving throw bonus by 2; options-magic weapon,
 secondary magic, spell combat, one magic.
 
 **CR 1:** Options-spellstrike.

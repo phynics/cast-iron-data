@@ -16,7 +16,7 @@ kind = "trait"
 category = "Race"
 +++
 
-**Prerequisite:** [Skinwalker](ref/race/skinwalker); Werebat-kin
+**Prerequisite:** [Skinwalker](ref/race/skinwalker); werebat-kin or werebat
 
 **Flavor:** You have always been most comfortable in a group. Since awakening to your werebat
 powers, this feeling has only grown.

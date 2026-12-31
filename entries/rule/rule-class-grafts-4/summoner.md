@@ -24,7 +24,7 @@ an independent creature; see the Animal Companion and Mount section below.
 
 **Required Array:** Spellcaster.
 
-**Statistics Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; skill-master
+**Statistic Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; skill-master
 Knowledge (planes); options-spontaneous casting ([summon monster](ref/spell/summon-monster)), one
 magic.
 

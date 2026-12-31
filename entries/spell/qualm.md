@@ -15,7 +15,7 @@ page = "241"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["mind-affecting"]
+descriptors = ["emotion", "mind-affecting"]
 levels = [
   { class = "Arcanist", level = 2 },
   { class = "Bard", level = 2 },
@@ -52,7 +52,7 @@ Saving throw: Will negates
 Spell resistance: yes
 Target: one creature
 Subschool: compulsion
-Descriptors: mind-affecting
+Descriptors: emotion, mind-affecting
 :::
 
 The target is suddenly beset with unexplainable doubts about the effectiveness of its actions and

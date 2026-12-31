@@ -14,7 +14,7 @@ page = "27"
 [fields]
 kind = "spell"
 school = "necromancy"
-descriptors = ["emotion", "fear", "haunted", "mind-affecting"]
+descriptors = ["cold", "emotion", "fear", "haunted", "mind-affecting"]
 levels = [
   { class = "Arcanist", level = 4 },
   { class = "Cleric", level = 4 },
@@ -32,7 +32,7 @@ casting_time = "1 standard action"
 components = "V, S, M/DF (a bloody icicle)"
 range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
-  { label = "Area", value = "one 5-ft. cube/level" },
+  { label = "Area", value = "one 5-ft. cube/level (S)" },
 ]
 duration = "1 hour/level (D)"
 saving_throw = "Will negates"
@@ -51,8 +51,8 @@ Range: close (25 ft. + 5 ft./2 levels)
 Duration: 1 hour/level (D)
 Saving throw: Will negates
 Spell resistance: yes
-Area: one 5-ft. cube/level
-Descriptors: emotion, fear, haunted, mind-affecting
+Area: one 5-ft. cube/level (S)
+Descriptors: cold, emotion, fear, haunted, mind-affecting
 :::
 
 You harness the Irriseni people's palpable fear of their frozen environment and cruel Jadwiga

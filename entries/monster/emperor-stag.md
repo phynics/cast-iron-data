@@ -67,7 +67,7 @@ Ability scores: Str 15, Dex 18, Con 20, Int 2, Wis 15, Cha 11
 Base attack bonus: +3
 Combat maneuver bonus: +5
 Combat maneuver defense: 19 (23 vs. trip)
-Feats: Endurance, Run, Skill Focus (Acrobatics, Perception)
+Feats: Endurance^B^, Run^B^, Skill Focus (Acrobatics, Perception)
 Skills: Acrobatics +12 (+20 when jumping), Perception +10
 :::
 

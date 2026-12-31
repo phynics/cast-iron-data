@@ -19,7 +19,7 @@ page = "28"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["draconic", "mind-affecting"]
+descriptors = ["draconic", "evil", "mind-affecting"]
 levels = [
   { class = "Arcanist", level = 5 },
   { class = "Mesmerist", level = 5 },
@@ -53,7 +53,7 @@ Saving throw: Will negates
 Spell resistance: yes
 Target: creature touched
 Subschool: compulsion
-Descriptors: draconic, mind-affecting
+Descriptors: draconic, evil, mind-affecting
 :::
 
 You unleash all the target's anger and destructive urges, causing it to fly into a violent

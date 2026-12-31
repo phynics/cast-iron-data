@@ -17,7 +17,7 @@ page = "500"
 kind = "item"
 category = "Wondrous Items"
 price = "2,500 gp (Type I), 5,000 gp (Type II), 7,400 gp (Type III), 10,000 gp (Type IV)"
-weight = "15+ lbs."
+weight = "15 lbs. (Type I), 25 lbs. (Type II), 35 lbs. (Type III), 60 lbs. (Type IV)"
 slot = "none"
 aura = "moderate conjuration"
 caster_level = "9th"
@@ -28,7 +28,7 @@ Aura: moderate conjuration
 CL: 9th
 Slot: none
 Price: 2,500 gp (Type I), 5,000 gp (Type II), 7,400 gp (Type III), 10,000 gp (Type IV)
-Weight: 15+ lbs.
+Weight: 15 lbs. (Type I), 25 lbs. (Type II), 35 lbs. (Type III), 60 lbs. (Type IV)
 :::
 
 This appears to be a common cloth sack about 2 feet by 4 feet in size. The bag of holding opens into

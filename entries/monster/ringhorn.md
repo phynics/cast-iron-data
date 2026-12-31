@@ -68,7 +68,7 @@ Ability scores: Str 13, Dex 16, Con 13, Int 2, Wis 12, Cha 13
 Base attack bonus: +1
 Combat maneuver bonus: +2
 Combat maneuver defense: 15 (19 vs. trip)
-Feats: Nimble Moves, Skill Focus (Perception)
+Feats: Nimble Moves^B^, Skill Focus (Perception)
 Skills: Acrobatics +7 (+11 when jumping), Climb +5, Perception +8
 Racial Modifiers: +4 Climb
 Special qualities: surefooted

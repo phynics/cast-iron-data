@@ -32,7 +32,7 @@ levels = [
   { class = "Wizard", level = 2 },
 ]
 casting_time = "1 standard action"
-components = "V, S, M (thread from a tabard of livery)"
+components = "V, S, M (thread from a tabard or livery)"
 range = "touch"
 effects = [
   { label = "Target", value = "creature touched" },
@@ -49,7 +49,7 @@ School: divination
 Level: 1: Bard, Medium, Paladin, Skald\
 2: Arcanist, Cleric, Inquisitor, Mesmerist, Occultist, Oracle, Psychic, Sorcerer, Warpriest, Wizard
 Casting time: 1 standard action
-Components: V, S, M (thread from a tabard of livery)
+Components: V, S, M (thread from a tabard or livery)
 Range: touch
 Duration: 10 minutes/level
 Saving throw: Will negates (harmless)

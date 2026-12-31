@@ -15,6 +15,9 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
+Discoveries that modify bombs that are marked with an asterisk (\*) do not stack. Only one such
+discovery can be applied to an individual bomb.
+
 When the alchemist creates a bomb, he can choose to have it deal evil divine damage. Good creatures
 that take a direct hit from a profane bomb must succeed at a Fortitude save or be
 [staggered](ref/misc/staggered) on their next turn. Against a neutral creature, a profane bomb deals

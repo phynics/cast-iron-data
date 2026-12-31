@@ -27,7 +27,7 @@ group = "kineticist-wild-talent"
 
 **Type:** defense (Su)
 
-**Level:** 0
+**Level:** —
 
 **Burn:** 0
 

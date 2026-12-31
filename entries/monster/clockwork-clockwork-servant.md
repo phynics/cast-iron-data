@@ -73,7 +73,7 @@ Ranged: net +4 (entangle)
 Ability scores: Str 19, Dex 14, Con -, Int -, Wis 11, Cha 1
 Base attack bonus: +2
 Combat maneuver bonus: +6
-Combat maneuver defense: 20
+Combat maneuver defense: 20 (22 vs. trip)
 Feats: Improved Initiative^B^, Lightning Reflexes^B^
 Special qualities: repair clockwork, swift reactions, winding
 :::

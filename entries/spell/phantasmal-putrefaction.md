@@ -28,7 +28,7 @@ casting_time = "1 standard action"
 components = "V, S"
 range = "medium (100 ft. + 10 ft./level)"
 effects = [
-  { label = "Target", value = "one creature/level, no two of which can be omore than 30 ft. apart" },
+  { label = "Target", value = "one creature/level, no two of which can be more than 30 ft. apart" },
 ]
 duration = "1 round/level (D)"
 saving_throw = "Will disbelief, then Fortitude partial (see text)"
@@ -48,7 +48,7 @@ Range: medium (100 ft. + 10 ft./level)
 Duration: 1 round/level (D)
 Saving throw: Will disbelief, then Fortitude partial (see text)
 Spell resistance: yes
-Target: one creature/level, no two of which can be omore than 30 ft. apart
+Target: one creature/level, no two of which can be more than 30 ft. apart
 Subschool: phantasm
 Descriptors: fear, mind-affecting
 :::

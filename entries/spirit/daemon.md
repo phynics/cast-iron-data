@@ -22,6 +22,9 @@ features = [
 A [daemon](ref/family/daemon) is a nihilistic fiend from Abaddon, an entity obsessed with the
 eradication of mortal life.
 
+Only a medium with the [outer channeler](ref/arc-medium/outer-channeler) archetype can invoke this
+outsider subtype. The medium's alignment must be within one step of the alignment below.
+
 **Alignment:** Neutral evil.
 
 **Spirits:** [Astradaemon](ref/monster/daemon-astradaemon) (hierophant),
@@ -51,6 +54,8 @@ by 1 (to a maximum of summon monster IX at 20th level). You can use this ability
 per day equal to 3 + your Charisma modifier.
 
 ### Gift
+
+The outer channeler gains this gift at 13th level.
 
 #### Consume the Soul (Sp) {#consume-the-soul}
 

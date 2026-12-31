@@ -30,7 +30,7 @@ sultans, a highly prized royal physician of Osirian descent by the name of Meren
 previously unknown black, tar-like substance as an ingredient in numerous salves, potions, and pills
 she concocted to treat ailments and revitalize her wealthy clientele.
 
-Calling the drug mumia, Merenfren managed to keep the key ingredient of her potent cure - all hidden
+Calling the drug mumia, Merenfren managed to keep the key ingredient of her potent cure-all hidden
 from her patients until 2271 AR, when a rival scholar finally discovered her sinister secret: Mumia
 was nothing more than the flesh of carefully preserved corpses excavated from Osirian tombs. Even
 the sweet elixir that she sold as the "water of life" was merely a diluted substance derived from

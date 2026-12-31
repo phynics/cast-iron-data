@@ -22,6 +22,9 @@ features = [
 A [demon](ref/family/demon) is a fiendish spawn of the fecund Abyss, discord and destruction made
 flesh.
 
+Only a medium with the [outer channeler](ref/arc-medium/outer-channeler) archetype can invoke this
+outsider subtype. The medium's alignment must be within one step of the alignment below.
+
 **Alignment:** Chaotic evil.
 
 **Spirits:** [Glabrezu](ref/monster/demon-glabrezu) (archmage), [incubus](ref/monster/demon-incubus)
@@ -49,6 +52,8 @@ by 1 (to a maximum of summon monster IX at 20th level). You can use this ability
 per day equal to 3 + your Charisma modifier.
 
 ### Gift
+
+The outer channeler gains this gift at 13th level.
 
 #### Demonic Taint (Su) {#demonic-taint}
 

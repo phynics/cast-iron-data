@@ -29,7 +29,7 @@ casting_time = "1 round"
 components = "V, S, DF"
 range = "long (400 ft. + 40 ft./level)"
 effects = [
-  { label = "Effect", value = "one swarm of wasps per three levels, each of which be adjacent to at least one other swarm" },
+  { label = "Effect", value = "one swarm of wasps per three levels, each of which must be adjacent to at least one other swarm" },
 ]
 duration = "1 minute/level"
 saving_throw = "none"
@@ -48,7 +48,7 @@ Range: long (400 ft. + 40 ft./level)
 Duration: 1 minute/level
 Saving throw: none
 Spell resistance: no
-Effect: one swarm of wasps per three levels, each of which be adjacent to at least one other swarm
+Effect: one swarm of wasps per three levels, each of which must be adjacent to at least one other swarm
 Subschool: summoning
 :::
 

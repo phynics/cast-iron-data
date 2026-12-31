@@ -15,6 +15,7 @@ page = "243"
 kind = "spell"
 school = "conjuration"
 subschools = ["creation"]
+descriptors = ["shadow"]
 levels = [
   { class = "Alchemist", level = 2 },
   { class = "Investigator", level = 2 },
@@ -43,6 +44,7 @@ Saving throw: special, see below
 Spell resistance: special, see below
 Target: you
 Subschool: creation
+Descriptors: shadow
 :::
 
 Upon drinking an extract created with this formula, you make a significant change to your magical

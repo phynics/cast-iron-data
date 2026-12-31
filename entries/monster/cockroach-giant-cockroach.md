@@ -68,7 +68,7 @@ Ability scores: Str 11, Dex 12, Con 19, Int -, Wis 11, Cha 2
 Base attack bonus: +0
 Combat maneuver bonus: -1
 Combat maneuver defense: 10
-Feats: Diehard, Endurance
+Feats: Diehard^B^, Endurance^B^
 Skills: Climb +8, Fly -1, Perception +4, Stealth +9
 Racial Modifiers: +4 Perception, +4 Stealth
 Special qualities: [hold breath](ref/umr/hold-breath)

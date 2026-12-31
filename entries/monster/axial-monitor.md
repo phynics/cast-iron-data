@@ -87,7 +87,7 @@ Per day: 3/day: detect thoughts (DC 15), dimension door, dimensional anchor, dis
 ::: statblock
 Ability scores: Str 23, Dex 16, Con 21, Int 14, Wis 18, Cha 17
 Base attack bonus: +20
-Combat maneuver bonus: +27 (+29 disarm and trip)
+Combat maneuver bonus: +27 (+29 disarm and trip, +31 grapple)
 Combat maneuver defense: 40 (42 vs. disarm and trip)
 Feats: Cleave, Combat Expertise, Great Cleave, Improved Disarm, Improved Initiative, Improved Trip, Iron Will, Lightning Reflexes, Power Attack, Skill Focus (Perception)
 Skills: Acrobatics +23, Diplomacy +26, Intimidate +26, Knowledge (local) +25, Knowledge (planes) +25, Perception +41, Sense Motive +31, Spellcraft +22

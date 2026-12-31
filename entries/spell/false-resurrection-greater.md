@@ -17,7 +17,8 @@ page = "214"
 [fields]
 kind = "spell"
 school = "conjuration"
-subschools = ["healing"]
+subschools = ["calling"]
+descriptors = ["evil", "lawful", "ruse"]
 levels = [
   { class = "Cleric", level = 9 },
   { class = "Oracle", level = 9 },
@@ -45,7 +46,8 @@ Target: dead creature touched
 Duration: permanent
 Saving throw: none
 Spell resistance: yes (harmless)
-Subschool: healing
+Subschool: calling
+Descriptors: evil, lawful, ruse
 :::
 
 ### Greater False Resurrection

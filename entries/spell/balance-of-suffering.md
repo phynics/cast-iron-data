@@ -18,6 +18,7 @@ page = "8"
 kind = "spell"
 school = "conjuration"
 subschools = ["healing"]
+descriptors = ["death"]
 levels = [
   { class = "Cleric", level = 6 },
   { class = "Inquisitor", level = 6 },
@@ -52,6 +53,7 @@ Saving throw: Will half; see text
 Spell resistance: yes; see text
 Targets: 1 living creature and another single living or undead creature
 Subschool: healing
+Descriptors: death
 :::
 
 You borrow life force from a living creature and infuse it into another living creature, potentially

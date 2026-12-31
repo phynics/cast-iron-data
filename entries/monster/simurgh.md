@@ -86,8 +86,8 @@ Per day: 3/day: flame strike (DC 21), mass cure critical wounds
 ::: statblock
 Ability scores: Str 34, Dex 16, Con 27, Int 16, Wis 19, Cha 23
 Base attack bonus: +24
-Combat maneuver bonus: +40
-Combat maneuver defense: 54
+Combat maneuver bonus: +40 (+42 disarm)
+Combat maneuver defense: 54 (56 vs. disarm)
 Feats: Combat Expertise, Combat Reflexes, Dodge, Flyby Attack, Hover, Improved Disarm, Improved Initiative, Iron Will, Mobility, Multiattack, Snatch, Wingover
 Skills: Diplomacy +26, Fly +7, Heal +14, Knowledge (arcana) +33, Knowledge (dungeoneering) +21, Knowledge (all others) +15, Perception +27, Perform (sing) +19, Survival +14
 Racial Modifiers: +10 Knowledge (all)

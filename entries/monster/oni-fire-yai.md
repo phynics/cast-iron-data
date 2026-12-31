@@ -86,8 +86,8 @@ Per day: 3/day: charm monster (DC 16), deep slumber (DC 15), fireball (DC 15), f
 ::: statblock
 Ability scores: Str 31, Dex 16, Con 26, Int 14, Wis 17, Cha 15
 Base attack bonus: +17
-Combat maneuver bonus: +28
-Combat maneuver defense: 41
+Combat maneuver bonus: +28 (+30 overrun)
+Combat maneuver defense: 41 (43 vs. overrun)
 Feats: Cleave, Combat Reflexes, Great Cleave, Improved Initiative, Improved Overrun, Iron Will, Lightning Reflexes, Power Attack, Vital Strike
 Skills: Bluff +22, Craft (weapons) +12, Craft (armor) +12, Diplomacy +11, Disguise +11, Fly +19, Intimidate +22, Knowledge (arcana) +14, Perception +23, Sense Motive +23, Spellcraft +11, Use Magic Device +14
 Languages: Common, Giant

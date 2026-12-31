@@ -8,6 +8,9 @@ tags = ["animal", "large"]
 provenance = [
   { dataset = "psrd-data", record = "pfsrd://Monster Codex/Rules/Ogres/Example Ogres/Ogre Destroyer/Fiendish Rhinoceros Companion", path = "monster_codex/creature/fiendish_rhinoceros_companion.json" },
 ]
+[[sources]]
+publication = "monster-codex"
+page = "158"
 
 [fields]
 kind = "creature"

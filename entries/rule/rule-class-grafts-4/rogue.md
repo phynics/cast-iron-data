@@ -18,7 +18,7 @@ adversaries, rogues can always stay one step ahead of the foe.
 
 **Required Array:** Expert.
 
-**Statistics Adjustments:** Increase Reflex saving throw bonus by 3; skills-master Perception and
+**Statistic Adjustments:** Increase Reflex saving throw bonus by 3; skills-master Perception and
 Stealth; options-improved initiative, sneak attack.
 
 **CR 1:** Options-evasion, one any.

@@ -18,7 +18,7 @@ weapons they have mastered. Guns blazing, they tend to fearlessly lead the way i
 
 **Required Array:** Combatant.
 
-**Statistics Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; options-firearm
+**Statistic Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; options-firearm
 savvy, one combat.
 
 **CR 3:** Options-one any.

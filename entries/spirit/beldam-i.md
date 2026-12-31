@@ -31,6 +31,9 @@ spirit of Beldam seek to emulate.
 
 **Base Legend:** [Trickster](ref/spirit/trickster).
 
+**Favored Locations:** Lands belonging to Taldor, including embassies and strongholds in other
+nations.
+
 **Gaining Favor:** Beldam answers the call of only those who share his esoteric sense of humor. You
 must convince someone to place a non-sentient animal in a position of authority, so long as such an
 act would not cause civil unrest or instability. You must then swear a vow to never act without due

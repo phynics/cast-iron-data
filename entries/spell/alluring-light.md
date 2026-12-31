@@ -18,6 +18,7 @@ page = "72"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
+descriptors = ["light", "mind-affecting"]
 levels = [
   { class = "Bard", level = 1 },
   { class = "Skald", level = 1 },
@@ -47,6 +48,7 @@ Saving throw: Will negates (see text)
 Spell resistance: yes
 Area: 30-ft.-radius emanation centered on you
 Subschool: compulsion
+Descriptors: light, mind-affecting
 :::
 
 You glow with a soft radiance that calls out to all who see it. Each enemy that fails its save is

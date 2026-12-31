@@ -15,7 +15,7 @@ page = "8"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["curse", "language-dependent"]
+descriptors = ["curse", "language-dependent", "mind-affecting"]
 levels = [
   { class = "Arcanist", level = 2 },
   { class = "Bard", level = 2 },
@@ -50,7 +50,7 @@ Saving throw: Will negates
 Spell resistance: yes
 Target: one living creature with 7 HD or fewer
 Subschool: compulsion
-Descriptors: curse, language-dependent
+Descriptors: curse, language-dependent, mind-affecting
 :::
 
 You curse the target with insatiable greed, causing it to attempt to steal any item worth 100 gp or

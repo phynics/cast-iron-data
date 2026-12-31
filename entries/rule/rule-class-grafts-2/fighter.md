@@ -18,7 +18,7 @@ their grit and determination see them through almost any conflict.
 
 **Required Array:** Combatant.
 
-**Statistics Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; option-one
+**Statistic Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; option-one
 combat.
 
 **CR 1:** Options-one combat.

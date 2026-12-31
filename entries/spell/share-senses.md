@@ -23,7 +23,7 @@ levels = [
   { class = "Witch", level = 3 },
   { class = "Wizard", level = 4 },
 ]
-casting_time = "1 full-round action"
+casting_time = "1 full round"
 components = "V, S, M (a hair, scale, or feather from your familiar)"
 range = "long (400 ft. + 40 ft./level)"
 effects = [
@@ -40,7 +40,7 @@ title = "Spell statistics"
 School: divination
 Level: 3: Medium, Psychic, Witch\
 4: Arcanist, Sorcerer, Wizard
-Casting time: 1 full-round action
+Casting time: 1 full round
 Components: V, S, M (a hair, scale, or feather from your familiar)
 Range: long (400 ft. + 40 ft./level)
 Duration: 1 minute/level (D)

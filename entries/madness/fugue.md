@@ -17,7 +17,7 @@ kind = "none"
 
 ::: statblock
 Type: lesser madness
-Save DC: 18
+Save: Will DC 18
 Onset: 1d4 days
 Effect: -2 penalty on Will saving throws and skill checks, and some memory loss (see below)
 Dormancy Effect: -2 penalty on Will saving throws

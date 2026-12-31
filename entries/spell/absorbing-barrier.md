@@ -34,7 +34,7 @@ effects = [
   { label = "Area", value = "40-ft.-radius sphere; see text (S)" },
 ]
 duration = "1 hour/level or until discharged"
-saving_throw = "none"
+saving_throw = "none (harmless)"
 spell_resistance = "no (harmless)"
 summary = { text = "40-ft. sphere grants DR 20/magic vs. ranged weapons. Stops up to 20 per level (max 200).", written = true }
 +++
@@ -47,7 +47,7 @@ Casting time: 1 standard action
 Components: V, S, F (a jagged scrap of metal)
 Range: medium (100 ft. + 10 ft./level)
 Duration: 1 hour/level or until discharged
-Saving throw: none
+Saving throw: none (harmless)
 Spell resistance: no (harmless)
 Area: 40-ft.-radius sphere; see text (S)
 :::

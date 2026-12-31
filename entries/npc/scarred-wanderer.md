@@ -43,7 +43,7 @@ Immune: frightened, harmful vapors and gases, nauseated, shaken, sickened
 ::: statblock
 Speed: 30 ft., fly 60 ft. (good)
 Melee: +5 bashing spiked heavy shield +31/+26/+21/+16 (2d6+11) or +5 bashing spiked heavy shield +29/+24/+19/+14 (2d6+11), +1 adamantine dwarven waraxe +25 (1d10+4/×3)
-Special Attacks: +1 on attack rolls against goblinoid and orc humanoids, mighty rage (50 rounds/day), rage powers (clear mind, fearless rage, increased [damage reduction](ref/rule/damage-reduction) +3, internal fortitude, knockback, mighty swing, strength surge +20, superstition +7)
+Special Attacks: +1 on attack rolls against goblinoid and orc humanoids, mighty rage (50 rounds/day), rage powers (clear mind, fearless rage, [increased damage reduction](ref/ragepower/increased-damage-reduction) +3, internal fortitude, knockback, mighty swing, strength surge +20, superstition +7)
 :::
 
 ### Tactics
