@@ -29,7 +29,7 @@ group = "hellknight-order"
 
 **Reckoning:** Strike your femur repeatedly
 
-**Analagous Order:** None
+**Analogous Order:** None
 
 One of several bands of mercenaries dubbed Hellknights during the Chelish civil war, the skull-clad
 Order of the Crux refused to disband after the revolution. Hunted down and destroyed by the
@@ -38,5 +38,3 @@ their fortress, Citadel Gheisteno, put to the torch. However, 25 years later, th
 [graveknights](ref/template/graveknight) clad in scarred Hellknight armor rose from the ruin.
 Calling themselves the Order of the Crux and led by the venomous Lictor Shokneir, the undead triune
 lurks upon the border of Nidal and Molthune, seemingly biding their time.
-
-**Lesser Orders**

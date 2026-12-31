@@ -29,12 +29,10 @@ group = "hellknight-order"
 
 **Reckoning:** Shallowly cut your palm or wrist
 
-**Analagous Order:** [Order of the Chain](ref/hkorder/order-of-the-chain)
+**Analogous Order:** [Order of the Chain](ref/hkorder/order-of-the-chain)
 
 Created during the Chelish civil war, the Order of the Scar was originally formed to protect King
 Gaspodar from assassins. After more than 40 prevented assassinations, the order nearly dissolved
 after a successful attempt. Resurfacing in Taldor, the order now has a reputation as mercenary
 assassin-hunters skilled at creating safe houses and tracking and slaying assassins, snipers, and
 poisoners.
-
-**Lesser Orders**
