@@ -43,3 +43,6 @@ Attack: bite (1d10)
 Ability Scores: Str +8, Dex -2, Con +4
 Special Qualities: puncture armor, [rock throwing](ref/umr/rock-throwing)
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

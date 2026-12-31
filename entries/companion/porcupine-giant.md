@@ -44,3 +44,6 @@ Attack: tail slap (1d6)
 Ability Scores: Str +2, Dex -2, Con +4
 Special Attacks: quills (as [giant porcupine](ref/monster/porcupine-giant-porcupine) quills)
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

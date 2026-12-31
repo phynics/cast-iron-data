@@ -40,3 +40,6 @@ AC: +2 natural armor
 Ability Scores: Str +4, Con +4
 Special Qualities: pack animal (speed is never modified by encumbrance)
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

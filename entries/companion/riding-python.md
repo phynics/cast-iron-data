@@ -41,3 +41,6 @@ CMD: can't be tripped
 Ability Scores: Str +2, Con +2
 Special Attacks: combat training (see [Handle Animal](ref/skill/handle-animal))
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

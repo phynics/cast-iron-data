@@ -42,3 +42,6 @@ Attack: gore (1d8), 2 hooves (1d4)
 Ability Scores: Str +6, Dex -2, Con +4
 Special Attacks: [powerful charge](ref/umr/powerful-charge) (gore, 1d8)
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

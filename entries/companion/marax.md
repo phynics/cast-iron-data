@@ -52,3 +52,6 @@ Attack: bite (1d8), 2 claws (1d4)
 Ability Scores: Str +6, Dex -2, Con +2
 Special Attacks: [pounce](ref/umr/pounce)
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

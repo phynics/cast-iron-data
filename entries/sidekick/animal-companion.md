@@ -207,6 +207,17 @@ Animal companions can select from the following feats.
 Animal companions with an Intelligence of 3 or higher can select any feat they are physically
 capable of using. GMs might expand this list to include feats from other sources.
 
+### Animal Choices {#sec-animal-choices}
+
+Each animal companion has different starting sizes, speed, attacks, ability scores, and special
+qualities. All animal attacks are made using the creature's full base attack bonus unless otherwise
+noted. Animal attacks add the animal's Strength modifier to the damage roll, unless it is its only
+attack, in which case it adds 1-1/2 its Strength modifier. Some have special abilities, such as
+[scent](ref/umr/scent). As you gain levels, your animal companion improves as well, usually at 4th
+or 7th level, in addition to the standard bonuses noted on the Base Statistics table. Instead of
+taking the listed benefit at 4th or 7th level, you can instead choose to increase the companion's
+Dexterity and Constitution by 2.
+
 ### Archetypes
 
 **Aberrant Companion**

@@ -41,3 +41,6 @@ Ability Scores: Dex +2, Con +2
 Special Attacks: electricity (1d6)
 Special Qualities: electricity resistance 10
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

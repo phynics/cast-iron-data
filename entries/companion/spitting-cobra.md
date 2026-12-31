@@ -48,3 +48,6 @@ Cure: 1 save
 Ability Scores: Dex +2, Con +2
 Special Attacks: poison (effect becomes [blindness](ref/misc/blinded) 1 round)
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

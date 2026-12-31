@@ -42,3 +42,6 @@ AC: +2 natural armor
 Attack: gore (1d8) or 2 hooves (1d4)
 Ability Scores: Str +8, Dex -2, Con +4
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

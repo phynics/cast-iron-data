@@ -45,3 +45,6 @@ Ability Scores: Str +8, Dex -2, Con +4
 Special Attacks: spray (usable 2/day)
 Special Qualities: musk (Fort save or [nauseated](ref/misc/nauseated) for 1d3 rounds)
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

@@ -45,3 +45,6 @@ Attack: 2 claws (1d6)
 Ability Scores: Str +8, Dex -2, Con +4
 Special Attacks: [rend](ref/umr/rend) (2 claws, 1d8)
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

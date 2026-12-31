@@ -41,3 +41,6 @@ Attack: bite (1d8), 2 claws (1d4)
 Ability Scores: Str +8, Dex -2, Con +4
 Special Qualities: [grab](ref/umr/grab) (bite)
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

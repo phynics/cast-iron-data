@@ -43,3 +43,6 @@ Attack: tentacles (1d6 plus grab), bite (1d4)
 Ability Scores: Str +4, Dex -2, Con +2
 Special Attacks: [constrict](ref/umr/constrict) (1d6)
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

@@ -36,7 +36,7 @@ power flows through your veins.
 
 **Bonus Spells:** _[mage armor](ref/spell/mage-armor)_ (3rd),
 _[resist energy](ref/spell/resist-energy)_ (5th), _[fly](ref/spell/fly)_ (7th),
-_[fear](ref/spell/fear)_ (9th), _[spell resistance](ref/rule/spell-resistance)_ (11th),
+_[fear](ref/spell/fear)_ (9th), _[spell resistance](ref/spell/spell-resistance)_ (11th),
 _[form of the dragon I](ref/spell/form-of-the-dragon-1)_ (13th),
 _[form of the dragon II](ref/spell/form-of-the-dragon-2)_ (15th),
 _[form of the dragon III](ref/spell/form-of-the-dragon-3)_ (17th), _[wish](ref/spell/wish)_ (19th).

@@ -40,3 +40,6 @@ Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/um
 Ability Scores: Str +2, Con +2
 Special Qualities: combat trained (see the [Handle Animal](ref/skill/handle-animal) skill)
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

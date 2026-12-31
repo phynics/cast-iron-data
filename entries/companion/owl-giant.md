@@ -44,3 +44,6 @@ Ability Scores: Str +8, Dex -2, Con +4
 Racial Skill Modifiers: +4 Stealth
 Special Attacks: [rend](ref/umr/rend) (2 talons, 1d6)
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).
