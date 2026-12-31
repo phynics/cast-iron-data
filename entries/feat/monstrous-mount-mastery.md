@@ -15,7 +15,7 @@ page = "14"
 kind = "feat"
 prerequisites = "Monstrous Mount, character level equal to or higher than that listed in your mount's Mastery entry."
 prerequisite_feats = ["ref/feat/monstrous-mount"]
-benefit = "Your monstrous mount gains the abilities and bonuses listed under **Mastery** in its stat block. You must be of at least the indicated level for the mount to use these abilities, so if you dismiss a mount and gain a new mount of a different type, you retain the feat but might not yet be of sufficient level for the new mount to gain its Mastery benefits."
+benefit = "Your monstrous mount gains the abilities and bonuses listed under Mastery in its stat block. You must be of at least the indicated level for the mount to use these abilities, so if you dismiss a mount and gain a new mount of a different type, you retain the feat but might not yet be of sufficient level for the new mount to gain its Mastery benefits."
 normal = "A monstrous mount is unable to use its Mastery abilities regardless of its advancement."
 +++
 

@@ -67,7 +67,7 @@ kind = "none"
 >
 > 1. **Push Toward Peace (Sp)** [know the enemy](ref/spell/know-the-enemy) 3/day,
 >   [enthrall](ref/spell/enthrall) 2/day, or [suggestion](ref/spell/suggestion) 1/day
-> 1. \*\*Restore Lost Learning (Su) \*\* The Keeper is an embodiment of a sacred text, and the
+> 1. **Restore Lost Learning (Su)** The Keeper is an embodiment of a sacred text, and the
 >   written word is of tremendous importance to you. You have a sacred connection to books and other
 >   written records that allows you to commune with them, even when they have been irreparably
 >   damaged. Given a fragment of a written or etched text, you can divine the missing portion of the
