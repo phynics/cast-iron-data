@@ -95,9 +95,11 @@ determining spells per day.
 powers gained from his bloodline. If the dragon disciple does not have levels of sorcerer, he
 instead gains bloodline powers of the draconic bloodline, using his dragon disciple level as his
 sorcerer level to determine the bonuses gained. He must choose a dragon type upon gaining his first
-level in this class and that type must be the same as his sorcerer type. This ability does not grant
-bonus spells to a sorcerer unless he possesses spell slots of an appropriate level. Such bonus
-spells are automatically granted if the sorcerer gains spell slots of the spell's level.
+level in this class and that type must be the same as his sorcerer type. He likewise adds his level
+to his bloodrager levels when determining the powers of a draconic bloodrager bloodline. This
+ability does not grant bonus spells to a sorcerer unless he possesses spell slots of an appropriate
+level. Such bonus spells are automatically granted if the sorcerer gains spell slots of the spell's
+level.
 
 **Natural Armor Increase (Ex):** As his skin thickens, a dragon disciple takes on more and more of
 his progenitor's physical aspect. At 1st, 4th, and 7th level, a dragon disciple gains an increase to

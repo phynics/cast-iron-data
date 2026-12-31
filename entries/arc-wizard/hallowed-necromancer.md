@@ -61,7 +61,7 @@ spell rather than a conjuration spell. This cure spell harms only undead; it doe
 living. If the spell requires an attack roll, it as has a critical threat [range](ref/rule/range) of
 19–20. A number of times per day equal to 3 + her Intelligence modifier, when she spontaneously
 casts a cure spell, she can either turn the effect into a ray and increase the range to close or
-remove the Will save but deal half the normal amount of damage.
+remove the Will save and deal full damage.
 
 This ability replaces grave touch and Scribe Scroll.
 

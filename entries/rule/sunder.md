@@ -14,10 +14,9 @@ page = "201"
 kind = "none"
 +++
 
-You can attempt to sunder an item held or worn by your opponent as part of an attack action in place
-of a melee attack. If you do not have the [Improved Sunder](ref/feat/improved-sunder) feat, or a
-similar ability, attempting to sunder an item provokes an attack of opportunity from the target of
-your maneuver.
+You can attempt to sunder an item held or worn by your opponent in place of a melee attack. If you
+do not have the [Improved Sunder](ref/feat/improved-sunder) feat, or a similar ability, attempting
+to sunder an item provokes an attack of opportunity from the target of your maneuver.
 
 If your attack is successful, you deal damage to the item normally. Damage that exceeds the object's
 [Hardness](ref/rule/breaking-things#sec-smashing-an-object) is subtracted from its hit points. If an

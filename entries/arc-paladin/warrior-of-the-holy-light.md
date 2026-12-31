@@ -44,7 +44,9 @@ day. She gains one additional use of lay on hands per day for every four levels 
 standard action. This causes a nimbus of _light_ to emanate from the warrior of the holy light in a
 30-foot radius. All allies in this area (including the warrior of the holy light) receive a +1
 morale bonus to AC and on attack rolls, damage rolls, and saving throws against fear as long as they
-remain in the area of light. This power lasts for 1 minute.
+remain in the area of light. This power lasts for 1 minute. For the purpose of overcoming
+_[darkness](ref/spell/darkness)_ effects, the nimbus counts as _[light](ref/spell/light)_ until 8th
+level, at which point it counts as _[daylight](ref/spell/daylight)_.
 
 At 8th level, the nimbus of light heals the paladin and her allies, curing of them of 1d4 points of
 ability damage, as per the spell _[lesser restoration](ref/spell/restoration-lesser)_. A creature

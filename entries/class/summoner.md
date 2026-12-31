@@ -179,8 +179,8 @@ _[protection from evil](ref/spell/protection-from-evil)_ and similar effects tha
 with summoned creatures.
 
 A summoner can summon his eidolon in a ritual that takes 1 minute to perform. When summoned in this
-way, the eidolon hit points are unchanged from the last time it was summoned. The only exception to
-this is if the eidolon was slain, in which case it returns with
+way, the eidolon hit points are unchanged from the last time it was dismissed or banished. The only
+exception to this is if the eidolon was slain, in which case it returns with
 [half](ref/misc/fractions-and-rounding) its normal hit points. The eidolon does not heal naturally.
 The eidolon remains until dismissed by the summoner (a standard action). If the eidolon is sent back
 to its home plane due to death, it cannot be summoned again until the following day. The eidolon
@@ -206,9 +206,9 @@ _[invisibility](ref/spell/invisibility)_ does conceal it as long as the spell la
 #### Life Link (Su) {#life-link}
 
 Starting at 1st level, a summoner forms a close bond with his eidolon. Whenever the eidolon takes
-enough damage to send it back to its home plane, the summoner can, as a free action, sacrifice any
-number of hit points. Each hit point sacrificed in this way prevents 1 point of damage done to the
-eidolon. This can prevent the eidolon from being sent back to its home plane.
+enough damage to send it back to its home plane, the summoner can sacrifice any number of hit
+points. Each hit point sacrificed in this way prevents 1 point of damage done to the eidolon. This
+can prevent the eidolon from being sent back to its home plane.
 
 In addition, the eidolon and the summoner must remain within 100 feet of one another for the eidolon
 to remain at full strength. If the eidolon is beyond 100 feet but closer than 1,000 feet, its

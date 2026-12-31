@@ -38,3 +38,5 @@ times and use any one of the results.
 **Functions As:** _[Vermin Shape II](ref/spell/vermin-shape-2)_.
 
 **Alternate Natural Attacks:** Bite (B, P, S).
+
+Your base land speed in this form is 30 feet.

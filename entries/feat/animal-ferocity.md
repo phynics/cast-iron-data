@@ -15,10 +15,10 @@ page = "106"
 kind = "feat"
 feat_types = ["Combat"]
 prerequisites = "Base attack bonus +3, ferocity racial ability."
-benefit = "When your hit points are reduced below 0, you can make attacks, but you take a -5 penalty on each attack roll."
+benefit = "When your hit points are reduced below 0, you can take a full attack while disabled, but you take a -5 penalty on each attack roll. You can't take any other full-round actions."
 +++
 
 When cornered and wounded, you fight like a feral beast.\
 **Prerequisites:** Base attack bonus +3, ferocity racial ability.\
-**Benefit:** When your hit points are reduced below 0, you can make attacks, but you take a -5
-penalty on each attack roll.
+**Benefit:** When your hit points are reduced below 0, you can take a full attack while disabled,
+but you take a -5 penalty on each attack roll. You can't take any other full-round actions.

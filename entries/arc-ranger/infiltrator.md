@@ -42,7 +42,8 @@ permanent and cannot be changed.
 At 8th, 13th, and 15th-level, the ranger chooses another one of his favored enemy types and selects
 one adaptation from that type's list, as well as an additional adaptation from any one list of a
 creature type he's selected (including the one just chosen, if so desired). The infiltrator can only
-use one adaptation at a time. This class ability replaces favored terrain.
+use one adaptation at a time. This class ability replaces favored terrain. The ranger can use the
+camouflage and hide in plain sight class features whenever he is using adaptations.
 
 ### Aberration {#aberration}
 

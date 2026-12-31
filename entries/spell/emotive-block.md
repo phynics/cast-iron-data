@@ -15,7 +15,7 @@ page = "169"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["emotion", "mind-affecting"]
+descriptors = ["mind-affecting"]
 levels = [
   { class = "Mesmerist", level = 2 },
   { class = "Psychic", level = 3 },
@@ -46,7 +46,7 @@ Saving throw: Will negates
 Spell resistance: yes
 Target: one creature
 Subschool: compulsion
-Descriptors: emotion, mind-affecting
+Descriptors: mind-affecting
 :::
 
 You create an emotional block in the target's mind, adding an emotion component to each spell or
