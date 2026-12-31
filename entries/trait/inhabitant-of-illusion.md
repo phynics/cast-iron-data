@@ -13,7 +13,7 @@ page = "3"
 
 [fields]
 kind = "trait"
-category = "Faith"
+category = "Magic"
 +++
 
 **Prerequisite:** Associated with the court of Kyonin
