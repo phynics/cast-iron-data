@@ -52,3 +52,6 @@ of [cure light wounds](ref/spell/cure-light-wounds) (2), potion of
 [trail rations](ref/eq-misc/trail-rations) (5 days), [waterskin](ref/eq-misc/waterskin), 7 gp.
 
 **Total Weight:** 102 lbs. (57-1/4 lbs. for a Small character).
+
+The items in each equipment package are fixed, with substitutions permitted only at the GM's
+discretion.

@@ -50,3 +50,6 @@ remove the horse from the list below and replace the lance with a masterwork lan
 [saddlebags](ref/eq-misc/saddlebags).
 
 **Total Weight:** 127-1/2 lbs. (73-3/4 lbs. for a Small character).
+
+The items in each equipment package are fixed, with substitutions permitted only at the GM's
+discretion.
