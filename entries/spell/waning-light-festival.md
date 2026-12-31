@@ -19,7 +19,7 @@ list = "ritual"
 summary = { text = "Ritual: your touch grants bonuses on later saves. Rain doubles the number of saves.", written = true }
 +++
 
-**School** divination; **Level** 8\
+**School** divination; **Level** 9\
 **Casting Time** 9 hours\
 **Components** V, S, F (each caster must wear a ceremonial costume worth 500 gp), SC (up to 12)\
 **Skill Checks** Knowledge (religion) DC 29, 3 successes; Perform (dance) DC 29, 3 successes;
@@ -44,3 +44,5 @@ bonus on saving throws for the next 10 saves.
 Since the casters must touch a celebrant to bestow the boon, the 2-hour period after the ritual
 turns into a huge parade as the casters wind through the city to greet the populace. Segadans gather
 along the streets to reach out and touch one of the casters as they pass.
+
+_Sources differ on the level: Distant Shores prints 9, the Archives of Nethys 8._

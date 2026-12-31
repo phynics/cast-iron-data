@@ -79,7 +79,7 @@ Diminutive ×1/2, Tiny ×3/4, Small ×1, Medium ×1-1/2, Large ×3, Huge ×6, Ga
 |12|43 lbs. or less|44-86 lbs.|87-130 lbs.|
 |13|50 lbs. or less|51-100 lbs.|101-150 lbs.|
 |14|58 lbs. or less|59-116 lbs.|117-175 lbs.|
-|15|66 lbs. or less|67-134 lbs.|134-200 lbs.|
+|15|66 lbs. or less|67-133 lbs.|134-200 lbs.|
 |16|76 lbs. or less|77-153 lbs.|154-230 lbs.|
 |17|86 lbs. or less|87-173 lbs.|174-260 lbs.|
 |18|100 lbs. or less|101-200 lbs.|201-300 lbs.|

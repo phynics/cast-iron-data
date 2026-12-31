@@ -48,7 +48,7 @@ Experience points: 12,800
 Armor class: 25
 Touch: 18
 Flat-footed: 17
-AC modifiers: +8 Dex, +1 Dodge, +7 natural
+AC modifiers: +7 Dex, +1 Dodge, +7 natural
 Hit points: 147 (14d6+98)
 Fort: +11
 Ref: +16

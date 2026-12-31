@@ -109,6 +109,6 @@ Symbol of death can be made permanent with a [permanency](ref/spell/permanency) 
 symbol of death that is disabled or has affected its maximum number of hit points becomes inactive
 for 10 minutes, but then can be triggered again as normal.
 
-_Note:_ Magic traps such as symbol of death are hard to detect and disable. A rogue (only) can use
-the Perception skill to find a symbol of death and Disable Device to thwart it. The DC in each case
-is 25 + spell level, or 33 for symbol of death.
+_Note:_ Magic traps such as symbol of death are hard to detect and disable. While any character can
+use Perception to find a symbol, only a character with the trapfinding class feature can use Disable
+Device to disarm it. The DC in each case is 25 + spell level, or 33 for symbol of death.

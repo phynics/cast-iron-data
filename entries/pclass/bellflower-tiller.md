@@ -79,7 +79,7 @@ The Bellflower Tiller's class skills are [Acrobatics](ref/skill/acrobatics) (Dex
 |Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|Special|
 | --- | --- | --- | --- | --- | --- |
 |1st|+0|+0|+1|+0|Bellflower crop, swift sower +10 ft.|
-|2nd|+1|+1|+1|+1|Crop guardian, scarcrow +1, teamwork feat|
+|2nd|+1|+1|+1|+1|Crop guardian, scarecrow +1, teamwork feat|
 |3rd|+2|+1|+2|+1|Sneak attack +1d6|
 |4th|+3|+1|+2|+1|Scarecrow +2|
 |5th|+3|+2|+3|+2|1st favored barn|

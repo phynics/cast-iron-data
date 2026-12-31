@@ -58,6 +58,6 @@ Descriptors: mind-affecting
 This spell functions like [symbol of death](ref/spell/symbol-of-death), except that all creatures
 within 60 feet of a symbol of stunning instead become stunned for 1d6 rounds.
 
-_Note:_ Magic traps such as symbol of stunning are hard to detect and disable. A rogue (only) can
-use the Perception skill to find a symbol of stunning and Disable Device to thwart it. The DC in
-each case is 25 + spell level, or 32 for symbol of stunning.
+_Note:_ Magic traps such as symbol of stunning are hard to detect and disable. While any character
+can use Perception to find a symbol, only a character with the trapfinding class feature can use
+Disable Device to disarm it. The DC in each case is 25 + spell level, or 32 for symbol of stunning.

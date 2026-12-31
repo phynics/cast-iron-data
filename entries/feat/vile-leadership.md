@@ -59,7 +59,7 @@ following modifiers.
 |Has a stronghold, base of operations, guildhouse, etc.|+2|
 |Has punished or killed minions to set an example or assert dominance|+1^[2](ref/feat/vile-leadership#footnote-b)^|
 |Has a tendency toward long periods of inactivity|-1|
-|Restricts minions from looting, pillaging, or pursing other spoils of war|-1|
+|Restricts minions from looting, pillaging, or pursuing other spoils of war|-1|
 
 ###### ^1^ {#footnote-c}
 

@@ -58,5 +58,8 @@ bonus, [low-light vision](ref/rule/low-light-vision), and a +10 foot enhancement
 speed. If the form you assume has any of the following abilities, you gain the listed ability: swim
 60 feet, [darkvision](ref/rule/darkvision) 60 feet, rend (2d8 damage), regeneration 5, rock
 catching, and rock throwing (range 120 feet, 2d10 damage). If the creature has immunity or
-resistance to one element, you gain that immunity or resistance. If the creature has vulnerability
-to an element, you gain that vulnerability.
+resistance to any energy, you gain that immunity or resistance. If the creature has vulnerability to
+an energy, you gain that vulnerability.
+
+_Sources differ on what the form passes on: the Core Rulebook prints any energy, the Archives of
+Nethys one element._

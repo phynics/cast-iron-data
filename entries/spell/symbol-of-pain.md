@@ -63,6 +63,6 @@ moves farther than 60 feet from the symbol.
 Unlike symbol of death, symbol of pain has no hit point limit; once triggered, a symbol of pain
 simply remains active for 10 minutes per caster level.
 
-_Note:_ Magic traps such as symbol of pain are hard to detect and disable. A rogue (only) can use
-the Perception skill to find a symbol of pain and Disable Device to thwart it. The DC in each case
-is 25 + spell level, or 30 for symbol of pain.
+_Note:_ Magic traps such as symbol of pain are hard to detect and disable. While any character can
+use Perception to find a symbol, only a character with the trapfinding class feature can use Disable
+Device to disarm it. The DC in each case is 25 + spell level, or 30 for symbol of pain.

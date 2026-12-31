@@ -58,9 +58,9 @@ or fewer HD (no save). A living creature with 4 to 6 HD is slain unless it succe
 save (in which case it takes 1d4 points of Constitution damage on your turn each round while in the
 cloud).
 
-A living creature with 6 or more HD takes 1d4 points of Constitution damage on your turn each round
-while in the cloud (a successful Fortitude save halves this damage). Holding one's breath doesn't
-help, but creatures immune to poison are unaffected by the spell.
+A living creature with more than 6 HD takes 1d4 points of Constitution damage on your turn each
+round while in the cloud (a successful Fortitude save halves this damage). Holding one's breath
+doesn't help, but creatures immune to poison are unaffected by the spell.
 
 Unlike a [fog cloud](ref/spell/fog-cloud), the cloudkill moves away from you at 10 feet per round,
 rolling along the surface of the ground.
@@ -70,3 +70,6 @@ farther away from the point of origin where you cast the spell.
 
 Because the vapors are heavier than air, they sink to the lowest level of the land, even pouring
 down den or sinkhole openings. It cannot penetrate liquids, nor can it be cast underwater.
+
+_Sources differ on the Hit Dice: the Core Rulebook prints more than 6 HD, the Archives of Nethys 6
+or more._
