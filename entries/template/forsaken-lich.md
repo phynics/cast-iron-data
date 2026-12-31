@@ -11,6 +11,8 @@ page = "83"
 kind = "none"
 +++
 
+**Challenge rating:** +2
+
 **Template:** acquired
 
 "Forsaken lich" is an acquired template that can be added to any living creature (referred to
