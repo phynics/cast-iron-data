@@ -74,6 +74,8 @@ guild or the destruction of an evil temple).
 
 ### Oath against Corruption {#oath-against-corruption}
 
+**Deities:** Abadar, Sarenrae, Shelyn, Torag.
+
 More insidious than meddling devils and more destructive than rampaging hordes are the strange alien
 entities that bubble up from the deep earth and the strange places beyond the sky. When a paladin
 takes this oath, she becomes a hunter of aberrations, protecting the common people from these
@@ -133,6 +135,8 @@ banish them if you cannot.
 
 ### Oath against Fiends {#oath-against-fiends}
 
+**Deities:** Iomedae, Sarenrae, Torag.
+
 A paladin who takes an oath against demons, devils, daemons, and other evil outsiders is constantly
 on the lookout for malicious fiendish insurgence into the world, and faces it with swift and
 unwavering defiance. Often she works closely with inquisitors, searching for signs of outsider
@@ -187,6 +191,8 @@ kill. Purge the evil from those possessed by fiends
 
 ### Oath against Savagery {#oath-against-savagery}
 
+**Deities:** Abadar, Erastil, Iomedae, Torag.
+
 Some paladins are champions of order, pledging to battle the hordes of goblinoids, orcs, hostile
 barbarians, and similar savages that nip at the heels of civilization, as well as those who gnaw on
 society from within, such as thieves' and assassins' guilds. More so than other paladins, those who
@@ -226,6 +232,8 @@ settlement and the last to retreat.
 4th—_[divine power](ref/spell/divine-power)_.
 
 ### Oath against Undeath {#oath-against-undeath}
+
+**Deities:** Iomedae, Sarenrae, Torag.
 
 A paladin with this oath vows to restore the natural state of death to any animate corpse she
 encounters, and destroy the undead energy in the process. While a few paladins who take this oath
@@ -287,6 +295,8 @@ undeath from spreading to the newly dead, blessing or burning the corpses as nec
 
 ### Oath against the Wyrm {#oath-against-the-wyrm}
 
+**Deities:** Abadar, Iomedae, Torag.
+
 Few dragons see the smaller races of the world as their equals—to most, humanoids are either food or
 an annoyance. Some paladins swear to protect others against the predation of dragonkind. Some
 include dragon-blooded creatures (such as half-dragons or even sorcerers with the draconic
@@ -342,6 +352,8 @@ the predation of dragons.
 
 ### Oath of Charity {#oath-of-charity}
 
+**Deities:** Erastil, Iomedae, Sarenrae, Torag.
+
 Charity is more than just giving money to a temple or a cause—it is about the necessity of sacrifice
 to help others. Those who take this oath dedicate their lives to protecting those who can't protect
 themselves and giving to those who are in need. They are generous to a fault, the most steadfast of
@@ -383,6 +395,8 @@ than the paladin being required to dole out coppers to every beggar in the stree
 
 ### Oath of Chastity {#oath-of-chastity}
 
+**Deities:** Iomedae, Sarenrae, Torag.
+
 A chaste paladin proves her purity by way of her action and her abstinence from romantic activities.
 Many believe that this oath is only about sex, but it is really an oath about the romantic notion
 that a single person could be more important than all the evils facing the world—it is this
@@ -419,6 +433,8 @@ Never engage in a romantic relationship or a sexual act.
 3rd—_[heroism](ref/spell/heroism)_; 4th—_[freedom of movement](ref/spell/freedom-of-movement)_.
 
 ### Oath of Loyalty {#oath-of-loyalty}
+
+**Deities:** Abadar, Iomedae, Sarenrae, Shelyn, Torag.
 
 To most paladins, their word is everything. When they say something, it will be done. Those who take
 this oath put that ideal to the test every day. The oathbound paladin's word is a promise, a sacred
@@ -462,6 +478,8 @@ Keep all promises. Never make an oath or promise lightly. Never go back on an oa
 3rd—_[helping hand](ref/spell/helping-hand)_; 4th—_[sending](ref/spell/sending)_.
 
 ### Oath of Vengeance {#oath-of-vengeance}
+
+**Deities:** Iomedae, Torag.
 
 While all paladins uphold the principals of law and good, sometimes these ideas must have a ruthless
 and dangerous side. It often falls upon a paladin to bring justice in the form of vengeance upon
