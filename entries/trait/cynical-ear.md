@@ -19,4 +19,4 @@ category = "Social"
 **Flavor:** Neither honeyed tongues or righteous wrath move you much.
 
 **Benefit:** Add 2 when determining your Hit Dice for [Intimidate](ref/skill/intimidate) checks, and
-increase the DC or all [Diplomacy](ref/skill/diplomacy) checks against you by 2.
+increase the DC of all [Diplomacy](ref/skill/diplomacy) checks against you by 2.

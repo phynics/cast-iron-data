@@ -178,4 +178,7 @@ _[shield other](ref/spell/shield-other),_ creator must be caster level 11th; **S
 **CL** 9th; **Price** 22,000 gp\
 **Requirements** Craft Construct, animate objects, arcane eye, disguise self, locate creature, magic
 mouth, shield other, creator must be caster level 13th; **Skill** Craft (carpentry) and Craft
-(sculpture) DC 20; **Cost** 12,000 gp.
+(sculpture) DC 24; **Cost** 12,000 gp.
+
+_Sources differ on the Craft DC of the greater tribal totem: Pathfinder \#39 prints 24, the Archives
+of Nethys 20._

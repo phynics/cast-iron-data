@@ -20,5 +20,8 @@ category = "Race"
 
 **Flavor:** You still remember a few prayers from your past experience serving in a temple.
 
-**Benefit:** Once per day you may cast [cure light wounds](ref/spell/cure-light-wounds) as a
+**Benefit:** Once per day you may cast cure minor wounds as a
 [spell-like ability](ref/umr/spell-like-abilities) at caster level 1. The save DC is Wisdom-based.
+
+_The book was written for the 3.5 rules, where cure minor wounds heals 1 hit point. The closest
+Pathfinder spell is [stabilize](ref/spell/stabilize)._

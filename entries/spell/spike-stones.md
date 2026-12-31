@@ -59,6 +59,6 @@ hours or until the injured creature receives a cure spell (which also restores l
 Another character can remove the penalty by taking 10 minutes to dress the injuries and succeeding
 on a Heal check against the spell's save DC.
 
-Magic traps such as spike stones are hard to detect. A rogue (only) can use the Perception skill to
-find spike stones. The DC is 25 + spell level, or DC 29 for spike stones. Spike stones is a magic
-trap that can't be disabled with the Disable Device skill.
+Magic traps such as spike stones are hard to detect. A character with trapfinding can use the
+Perception skill to find spike stones. The DC is 25 + spell level, or DC 29 for spike stones. Spike
+stones is a magic trap that can't be disabled with the Disable Device skill.

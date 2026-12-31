@@ -71,7 +71,7 @@ Combat maneuver bonus: +13 (+15 disarm)
 Combat maneuver defense: 25 (27 disarm)
 Feats: Alertness, Combat Expertise, Improved Disarm
 Skills: Fly +11, Knowledge (geography) +11, Knowledge (history) +11, Knowledge (nature) +11, Perception +17, Sense Motive +15, Stealth +9
-Racial Modifiers: +4 Fly, +8 on all Knowledge skills, +8 Perception, +4 Sense Motive, +8 Stealth
+Racial Modifiers: +4 Fly, +8 on all Knowledge skills, +4 Perception, +4 Sense Motive, +8 Stealth
 Languages: Sylvan (can't speak); animal [telepathy](ref/umr/telepathy) (30 ft.)
 Special qualities: insightful senses, piercing stare
 :::
@@ -104,3 +104,5 @@ giant owl's notice in its home forest. What it doesn't observe directly, it lear
 network of animal informants. Giant owls view themselves more as watchers than participants, rarely
 interfering in the affairs of others barring a threat to their homes. Giant owls stand 18 feet tall
 and have 30-foot wingspans, yet they rarely weigh over 600 pounds.
+
+_Sources differ on the racial bonus on Perception: Bestiary 3 prints +4, the Archives of Nethys +8._

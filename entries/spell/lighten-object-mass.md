@@ -68,3 +68,6 @@ Some spells are more common among the worshipers of a god. Worshipers of a spell
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may
 proscribe the use of specific spells.
+
+_Sources differ on the duration: Inner Sea Gods prints 10 minutes per level, the Archives of Nethys
+1 minute per level._

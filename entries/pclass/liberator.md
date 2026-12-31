@@ -42,9 +42,12 @@ To qualify to become a liberator, a character must fulfill all the following cri
 
 **Alignment:** Any nonlawful.\
 **Base Attack Bonus:** +5.\
-**Skills:** Escape Artist 3 ranks, disable Device 3 ranks.\
+**Skills:** Escape Artist 3 ranks, Disable Device 3 ranks.\
 **Feats:** [Improved Sunder](ref/feat/improved-sunder), [Power Attack](ref/feat/power-attack),
 [Stealthy](ref/feat/stealthy).
+
+_The book was written for the 3.5 rules. Its rank requirements are 3 lower here, to fit the
+Pathfinder skill rules; the book prints 6 ranks in Escape Artist and 6 in Open Lock._
 
 ### Class Skills
 

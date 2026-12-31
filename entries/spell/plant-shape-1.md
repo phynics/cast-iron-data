@@ -59,4 +59,7 @@ _Small plant:_ If the form you take is that of a Small plant, you gain a +2 size
 Constitution and a +2 natural armor bonus.
 
 _Medium plant:_ If the form you take is that of a Medium plant, you gain a +2 size bonus to your
-Strength, a +2 enhancement bonus to your Constitution, and a +2 natural armor bonus.
+Strength, a +2 size bonus to your Constitution, and a +2 natural armor bonus.
+
+_Sources differ on the Medium plant's Constitution bonus: the Core Rulebook prints a size bonus, the
+Archives of Nethys an enhancement bonus._
