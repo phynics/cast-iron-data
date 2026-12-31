@@ -33,3 +33,8 @@ grants resistance. You gain immunity to the selected energy type.\
 **Four Damnation Feats:** Your creature type changes to [outsider](ref/type/outsider) (native).
 Additionally, choose one energy type to which your patron's outsider subtype grants immunity or
 resistance. You gain immunity to that energy type.
+
+As long as a character possesses a damnation feat, she experiences the effects of damnation. Only
+nonevil creatures can retrain damnation feats - they likely do so using the retraining rules. During
+this retraining, the character must follow all the usual rules associated with replacing a feat and
+must be the target of an [atonement](ref/spell/atonement) spell cast by a good character.
