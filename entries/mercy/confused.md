@@ -17,4 +17,7 @@ group = "paladin-mercy"
 
 The target is no longer confused.
 
+If a curse, disease, or poison caused the condition, the condition returns after 1 hour unless the
+mercy actually removes that affliction.
+
 This is a 9th-level mercy: a paladin can choose it at 9th level or later.

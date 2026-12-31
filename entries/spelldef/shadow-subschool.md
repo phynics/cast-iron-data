@@ -1,7 +1,7 @@
 +++
 id = "ref/spelldef/shadow-subschool"
 kind = "rule"
-title = "Shadow (subschoool)"
+title = "Shadow (subschool)"
 source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "shadow_subschool", path = "json/spell_definitions.json" },

@@ -126,7 +126,7 @@ or individual within range.
 #### Smite Evil (Su) {#smite-evil}
 
 Once per day, a paladin can call out to the powers of good to aid her in her struggle against
-[evil](ref/subtype/evil). As a swift action, the paladin chooses one target within sight to smite.
+evil. As a swift action, the paladin chooses one target within sight to smite.
 If this target is evil, the paladin adds her Charisma bonus (if any) to her attack rolls and adds
 her paladin level to all damage rolls made against the target of her smite. If the target of smite
 evil is an [outsider](ref/type/outsider) with the evil subtype, an evil-aligned
