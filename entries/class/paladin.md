@@ -125,14 +125,14 @@ or individual within range.
 
 #### Smite Evil (Su) {#smite-evil}
 
-Once per day, a paladin can call out to the powers of good to aid her in her struggle against
-evil. As a swift action, the paladin chooses one target within sight to smite.
-If this target is evil, the paladin adds her Charisma bonus (if any) to her attack rolls and adds
-her paladin level to all damage rolls made against the target of her smite. If the target of smite
-evil is an [outsider](ref/type/outsider) with the evil subtype, an evil-aligned
-[dragon](ref/type/dragon), or an [undead](ref/type/undead) creature, the bonus to damage on the
-first successful attack increases to 2 points of damage per level the paladin possesses. Regardless
-of the target, smite evil attacks automatically bypass any DR the creature might possess.
+Once per day, a paladin can call out to the powers of good to aid her in her struggle against evil.
+As a swift action, the paladin chooses one target within sight to smite. If this target is evil, the
+paladin adds her Charisma bonus (if any) to her attack rolls and adds her paladin level to all
+damage rolls made against the target of her smite. If the target of smite evil is an
+[outsider](ref/type/outsider) with the evil subtype, an evil-aligned [dragon](ref/type/dragon), or
+an [undead](ref/type/undead) creature, the bonus to damage on the first successful attack increases
+to 2 points of damage per level the paladin possesses. Regardless of the target, smite evil attacks
+automatically bypass any DR the creature might possess.
 
 In addition, while smite evil is in effect, the paladin gains a deflection bonus equal to her
 Charisma modifier (if any) to her AC against attacks made by the target of the smite. If the paladin
