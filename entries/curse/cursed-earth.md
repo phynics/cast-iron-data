@@ -17,6 +17,7 @@ kind = "none"
 
 ::: statblock
 Type: Curse (Regional curse)
+Area: 1-mile-radius emanation
 Save: Will DC 23
 Effect: The area is cursed with famine, living death, or plague, as described in cursed earth.
 :::

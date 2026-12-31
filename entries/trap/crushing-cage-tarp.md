@@ -1,7 +1,7 @@
 +++
 id = "ref/trap/crushing-cage-tarp"
 kind = "trap"
-title = "Crushing Cage Tarp"
+title = "Crushing Cage Trap"
 source_ids = ["horror-adventures"]
 tags = ["mechanical"]
 provenance = [
