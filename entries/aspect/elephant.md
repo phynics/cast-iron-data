@@ -36,10 +36,11 @@ but with a space of 10 feet). While in this form, you gain
 [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent), a
 [gore attack](ref/umr/natural-attacks) (1d6 damage), and a slam attack (1d8 damage) with a 5-foot
 reach. You also gain a +2 racial bonus to Strength and to natural armor. While in this form, you can
-carry a Medium bipedal creature on your back, allowing you to act as the creature's mount. Your base
-land speed is 30 feet. At 8th level, you gain [trample](ref/umr/trample), as the universal monster
-rule, dealing your shifter claw damage. At 15th level, you gain
-[Improved Bull Rush](ref/feat/improved-bull-rush) as a bonus feat, and your racial bonus to Strength
-and natural armor increases to +4.
+carry a Medium bipedal creature on your back, allowing you to act as the creature's mount. At 8th
+level, you gain [trample](ref/umr/trample), as the universal monster rule, dealing your shifter claw
+damage. At 15th level, you gain [Improved Bull Rush](ref/feat/improved-bull-rush) as a bonus feat,
+and your racial bonus to Strength and natural armor increases to +4.
 
 **Functions As:** _[Beast Shape II](ref/spell/beast-shape-2)_.
+
+Your base land speed in this form is 30 feet.
