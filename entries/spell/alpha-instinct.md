@@ -21,7 +21,7 @@ levels = [
   { class = "Druid", level = 2 },
   { class = "Hunter", level = 2 },
   { class = "Medium", level = 2 },
-  { class = "Mesmerist", level = 2 },
+  { class = "Mesmerist", level = 3 },
   { class = "Ranger", level = 2 },
   { class = "Shaman", level = 2 },
   { class = "Skald", level = 3 },
@@ -41,8 +41,8 @@ summary = { text = "Gain bonuses when you're interacting with animals.", publica
 ::: statblock
 title = "Spell statistics"
 School: enchantment
-Level: 2: Druid, Hunter, Medium, Mesmerist, Ranger, Shaman\
-3: Bard, Skald
+Level: 2: Druid, Hunter, Medium, Ranger, Shaman\
+3: Bard, Mesmerist, Skald
 Casting time: 10 minutes
 Components: V, S, M (a bit of musk from an alpha wolf or another socially dominant animal)
 Range: personal

@@ -27,7 +27,7 @@ levels = [
   { class = "Druid", level = 4 },
   { class = "Hunter", level = 4 },
   { class = "Oracle", level = 4 },
-  { class = "Paladin", level = 4 },
+  { class = "Paladin", level = 3 },
   { class = "Shaman", level = 4 },
   { class = "Warpriest", level = 4 },
   { class = "Witch", level = 4 },
@@ -47,8 +47,8 @@ summary = { text = "Conjure a fiery mount that smokes when attacked. Its smoke c
 ::: statblock
 title = "Spell statistics"
 School: conjuration
-Level: 3: Bloodrager\
-4: Cleric, Druid, Hunter, Oracle, Paladin, Shaman, Warpriest, Witch
+Level: 3: Bloodrager, Paladin\
+4: Cleric, Druid, Hunter, Oracle, Shaman, Warpriest, Witch
 Casting time: 10 minutes
 Components: V, S
 Range: 0 ft.
