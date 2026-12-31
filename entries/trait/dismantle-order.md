@@ -19,7 +19,7 @@ category = "Social"
 **Penance:** Knights who follow this code and violate one of its tenets must separate themselves
 from society in order to atone for their misdoing. The minimum amount of time spent wholly isolated
 from civilization is 1 week, though this time might be increased to up to 1 month, depending on the
-transgression. hl
+transgression.
 
 **Code of Revolution:** Knights who follow the code of revolution believe that strict laws are an
 unnecessary bulwark standing in the way of social progress. According to these knights, intelligent
@@ -36,7 +36,7 @@ unnatural strictures of organized society. Their vows are as follows.
   from those who would seek to rule them.
 - Those creatures who live free shall see no harm fall to them by myself or my sword.
 - I shall not place unnecessary value on material possessions, as such things are fleeting, whereas
-  deeds are immortal. hl
+  deeds are immortal.
 
 **Flavor:** If you follow this code, your appreciation for unfettered social freedom allows you to
 locate supporters of law with supernatural ease.

@@ -27,4 +27,5 @@ banish this unsettling emotion.
 **Benefit:** You gain a +1 trait bonus on saving throws against any spells or
 [spell-like abilities](ref/umr/spell-like-abilities) cast by evil creatures. In addition, once per
 day as a **swift action**, you can add your Charisma bonus to your attack rolls and deal 1
-additional point of damage for each class level you have against evil creatures for 1 round.
+additional point of damage for each class level you have against evil creatures for 1 round. You
+must have a good alignment to take this trait.

@@ -21,3 +21,4 @@ category = "Social"
 **Benefit:** Once per day, you can attempt a [Knowledge (local)](ref/skill/knowledge-local) check
 untrained to recall information about local laws, rulers, and popular locations. Additionally, you
 gain a +1 trait bonus on Knowledge (local) checks, and Knowledge (local) is a class skill for you.
+You must be of a lawful alignment to take this trait.

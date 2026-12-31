@@ -21,4 +21,5 @@ category = "Regional"
 **Flavor:** Your upbringing in Hwanggot has influenced you to be both peaceful and wise, and your
 arguments are consistently sound.
 
-**Benefit:** You gain a +2 trait bonus on [Diplomacy](ref/skill/diplomacy) checks.
+**Benefit:** You gain a +2 trait bonus on [Diplomacy](ref/skill/diplomacy) checks. You must be
+Lawful Good, Neutral Good, or Chaotic Good to take this trait.

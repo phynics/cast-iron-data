@@ -20,7 +20,7 @@ category = "Social"
 themselves in servitude to the individual who was wronged. If the exact individual cannot be found,
 a person of equivalent social class is sufficient. The length of servitude is dependent on the
 severity of the transgression. Minor transgressions require a day. If an entire family was enslaved
-as a result of the knight's actions (or inaction), up to a month of servitude might be required. hl
+as a result of the knight's actions (or inaction), up to a month of servitude might be required.
 
 **Code of Freedom:** Knights who follow the code of freedom believe that no man, woman, or child
 should be owned by another individual. They believe that all of the humanoid races, even those of
@@ -38,7 +38,7 @@ as follows.
   happiness and treatment. Those who are treated as no more than slaves will gain my strength to
   support them.
 - Shackles and bonds are forbidden unless used on an individual convicted of a crime. Placing
-  another person in chains is akin to being a slaver. hl
+  another person in chains is akin to being a slaver.
 
 **Benefit:** If you follow this code, you are known to be single-minded with regard to slavery, and
 this fervent belief is easily perceived by others. Those who deal in flesh have a greater desire to

@@ -22,7 +22,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** swamp or river
+**Region:** marsh or river
 
 **Flavor:** You learned to swim right after you learned to walk. When you were a youth, a gang of
 river pirates put you to work swimming in nighttime rivers and canals with a dagger between your
