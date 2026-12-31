@@ -2751,7 +2751,7 @@ print = '''
 
 **Rune Shift (Su):** At 6th level, as a swift action, you can change the location of one of your blast runes. The rune must be within 30 feet. You can place the blast rune in any square adjacent to you, including one occupied by another creature.
 
-**Replacement Domain Spells:** 1st—_comprehend languages_, 2nd—_share language_, 3rd—_tongues_, 5th_—telepathic bond_.'''
+**Replacement Domain Spells:** 1st—_comprehend languages_, 2nd—_share language_, 3rd—_tongues_, 5th—_telepathic bond_.'''
 
 [[entry]]
 id = "ref/domain/rune"

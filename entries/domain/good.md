@@ -59,9 +59,9 @@ spell only).
 
 **Associated Domain:** Good.
 
-**Replacement Power:** The following granted power replaces the [holy](ref/magic-enh/holy) lance
-power of the Good domain. [Agathions](ref/family/agathion) are a race of neutral good outsiders (see
-_Pathfinder RPG Bestiary 2_).
+**Replacement Power:** The following granted power replaces the
+[holy lance](ref/domain/good#holy-lance) power of the Good domain. [Agathions](ref/family/agathion)
+are a race of neutral good outsiders (see _Pathfinder RPG Bestiary 2_).
 
 **Protective Aura (Su):** At 8th level, you can emit a 30-foot protective aura as a standard action.
 Allies in this aura receive a +2 deflection bonus to AC and a +2 resistance bonus on all saving
@@ -77,9 +77,9 @@ rounds per day equal to your cleric level. These rounds do not have to be consec
 
 **Associated Domains:** Good, Law.
 
-**Replacement Power:** The following granted power replaces the [holy](ref/magic-enh/holy) lance
-power of the Good domain or the staff of order power of the Law domain. [Archons](ref/family/archon)
-are a race of lawful good outsiders (_Bestiary_, 18).
+**Replacement Power:** The following granted power replaces the
+[holy lance](ref/domain/good#holy-lance) power of the Good domain or the staff of order power of the
+Law domain. [Archons](ref/family/archon) are a race of lawful good outsiders (_Bestiary_, 18).
 
 **Aura of Menace (Su):** At 8th level, you can emit a 30-foot aura of menace as a standard action.
 Enemies in this aura take a –2 penalty to AC and on attacks and saves as long as they remain inside
@@ -133,8 +133,8 @@ day equal to 3 + your Wisdom modifier.
 
 **Associated Deities:** Iomedae, Sarenrae.
 
-**Replacement Power:** The following granted power replaces the [holy](ref/magic-enh/holy) lance
-ability of the Good domain.
+**Replacement Power:** The following granted power replaces the
+[holy lance](ref/domain/good#holy-lance) ability of the Good domain.
 
 **Aura of Sanctification (Su):** At 8th level, as an immediate action, you can emit a 30-foot-radius
 aura of sanctification for a number of rounds per day equal to your cleric level. These rounds do

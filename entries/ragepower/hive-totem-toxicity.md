@@ -16,6 +16,9 @@ group = "rage-power"
 ability_type = "Su"
 +++
 
+Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of
+totem rage powers.
+
 While raging, the barbarian increases her bite damage die type with the
 [animal fury](ref/ragepower/animal-fury) rage power
 [by one die type](ref/misc/damage-die-adjustments) and decreases the penalty on attack rolls with

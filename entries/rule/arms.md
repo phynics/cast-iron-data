@@ -25,7 +25,7 @@ somatic components, they offer the highest spell failure chance.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |Light|Lamellar, leather|15 gp|+0|+3|-1|20%|30 ft.|20 ft.|5 lbs.|
 |Light|Leather|2 gp|+0|+6|0|10%|30 ft.|20 ft.|2 lbs.|
-|Light|Padded|1 gp|+0|+6|0|5%|30 ft.|20 ft.|2 lbs.|
+|Light|Padded|1 gp|+0|+8|0|5%|30 ft.|20 ft.|2 lbs.|
 |Light|Quilted cloth|25 gp|+0|+8|0|10%|30 ft.|20 ft.|2 lbs.|
 |Light|Studded leather|5 gp|+0|+5|0|15%|30 ft.|20 ft.|2 lbs.|
 |Light|Wooden|5 gp|+0|+3|-1|15%|30 ft.|20 ft.|3 lbs.|
@@ -42,7 +42,7 @@ somatic components, they offer the highest spell failure chance.
 |Heavy|Lamellar, iron|50 gp|+1|+0|-4|40%|30 ft.|20 ft.|10 lbs.|
 |Heavy|O-yoroi|250 gp|+1|+2|-5|35%|30 ft.|20 ft.|5 lbs.|
 |Heavy|Plate|375 gp|+1|+1|-7|35%|30 ft.|20 ft.|10 lbs.|
-|Heavy|Splint|50 gp|+1|+0|-4|20%|30 ft.|20 ft.|5 lbs.|
+|Heavy|Splint|50 gp|+1|+0|-4|40%|30 ft.|20 ft.|5 lbs.|
 |Heavy|Tatami-do|100 gp|+1|+3|-5|35%|30 ft.|20 ft.|5 lbs.|
 
 **Agile Plate Arm Armor Piece:** This armor piece consists of pauldrons, gardbraces, rerebraces,

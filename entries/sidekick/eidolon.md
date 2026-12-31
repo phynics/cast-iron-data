@@ -50,6 +50,9 @@ eidolon's evolution pool (which causes it to lose these modifiers for being Smal
 > 16, Dex 12, Con 13, Int 7, Wis 10, Cha 11; **Free Evolutions:** bite, improved natural armor,
 > gills, swim (2)
 >
+> The aquatic base form follows all of the normal rules for base forms, and can select the mount
+> evolution.
+>
 > #### Avian
 >
 > **Sources:** Cohorts and Companions pg 9\
@@ -209,6 +212,23 @@ The following skills are class skills for eidolons: Bluff (Cha), Craft (Int), Kn
 summoner can choose 4 additional skills to be class skills for his eidolon. Note that eidolons with
 a fly speed receive Fly (Dex) as a free class skill, even if they do not gain a fly speed until a
 later level.
+
+### Evolutions
+
+Each eidolon receives a number of evolution points that can be spent to give the eidolon new
+abilities, powers, and other upgrades. These abilities, called evolutions, can be changed whenever
+the summoner gains a new level, but they are otherwise set. Some evolutions require that the eidolon
+have a specific base form or the summoner be of a specific level before they can be chosen. A number
+of evolutions grant the eidolon additional natural attacks. Natural attacks listed as primary are
+made using the eidolon's full base attack bonus and add the eidolon's Strength modifier on damage
+rolls. Natural attacks listed as secondary are made using the eidolon's base attack bonus - 5 and
+add 1/2 the eidolon's Strength modifier on damage rolls (if positive). If the eidolon only has a
+single natural attack, the attack is made using its full base attack bonus and it adds 1-1/2 times
+its Strength modifier on damage rolls made with that attack, regardless of the attack's type.
+
+Evolutions are grouped by their cost in evolution points. Evolution points cannot be saved. All of
+the points must be spent whenever the summoner gains a level. Unless otherwise noted, each evolution
+can only be selected once.
 
 ### Eidolon Models
 

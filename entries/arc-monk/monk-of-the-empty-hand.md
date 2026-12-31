@@ -29,6 +29,8 @@ trades = [
   { replaces = "Purity of body", feature = "purity-of-body", by = ["ki-weapons"] },
   { replaces = "diamond body", feature = "diamond-body", by = ["ki-weapons"] },
   { alters = "Flurry of blows", feature = "flurry-of-blows", by = ["flurry-of-blows"] },
+  { alters = "Ki pool", feature = "ki-pool", by = ["ki-pool"] },
+  { alters = "Bonus feats", feature = "bonus-feat", by = ["bonus-feat"] },
 ]
 +++
 

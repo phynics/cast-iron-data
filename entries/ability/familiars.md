@@ -150,7 +150,7 @@ Improved familiars [are listed here.](ref/ability/improved-familiars)
 |[Snowy owl](ref/monster/familiar-owl)|+3 bonus on sight-based and opposed Perception checks when in shadows or darkness (use owl statistics, +4 Stealth to blend into snow)|T||
 |[Spider, scarlet](ref/carried/ultimate-magic/monsters/new-familiars/small-and-vermin-familiars/familiar/spider/scarlet)|+3 bonus on Climb checks (if familiar is within 1 mile)|T|Vermin familiar|
 |[Spiny starfish](ref/monster/familiar-spiny-starfish)|Treats their effective character level as 4 higher when recovering hit points by [resting](ref/rule/healing)|T|Vermin familiar|
-|[Squirrel](ref/monster/familiar-squirrel)|+3 bonus on Escape Artist checks|D||
+|[Squirrel](ref/monster/familiar-squirrel)|+3 bonus on Sleight of Hand checks|D||
 |[Squirrel, flying](ref/monster/familiar-flying-squirrel)|+3 bonus on Fly checks|T||
 |[Suture vine](ref/monster/familiar-suture-vine)|+3 bonus on Heal checks|T|Plant familiar|
 |[Tardigrade, giant](ref/monster/familiar-giant-tardigrade)|+2 bonus on Fortitude saves|D|Vermin familiar|

@@ -31,7 +31,7 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Target", value = "one creature" },
 ]
-duration = "1 round/level"
+duration = "1 round/level; see text"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
 summary = { text = "Grieving target can take no actions and is denied its Dex bonus.", publication = "ultimate-magic", page = "197" }
@@ -45,7 +45,7 @@ Level: 3: Bard, Mesmerist, Skald\
 Casting time: 1 standard action
 Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)
-Duration: 1 round/level
+Duration: 1 round/level; see text
 Saving throw: Will negates (see text)
 Spell resistance: yes
 Target: one creature

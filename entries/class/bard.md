@@ -497,7 +497,7 @@ near-mystical trance that allows them to push their bodies beyond normal limits.
 **Class:** bard
 
 **Modifies or Replaces:** Inspire Courage; Inspire Greatness; Inspire Heroics; Bardic Knowledge;
-Well-Versed; Versatile Performance
+Well-Versed; Versatile Performance; Spellcasting
 
 **Description:** Piecing together clues and catching the guilty with sheer cleverness, the detective
 is skilled at divining the truth.
@@ -1021,7 +1021,7 @@ courts like a fish through water.
 |[Dawnflower Dervish](ref/arc-bard/dawnflower-dervish)||X|X||||X|X|||||||||||X||||||||X||
 |[Demagogue](ref/arc-bard/demagogue)||||||||||||||X|||||X||||X|X|||||
 |[Dervish Dancer](ref/arc-bard/dervish-dancer)||X|X|||X||X|||X||||||||X||X||X|X|X||X||
-|[Detective](ref/arc-bard/detective)||X|||||||||||X||X|X|||||||||X|||X|
+|[Detective](ref/arc-bard/detective)||X|||||||||||X||X|X||||||X|||X|||X|
 |[Dirge Bard](ref/arc-bard/dirge-bard)|||||||||||||||||X||X||||||X|||X|
 |[Disciple of the Forked Tongue](ref/arc-bard/disciple-of-the-forked-tongue)|||||||||||||X||X||||||||||X||||
 |[Dragon Herald](ref/arc-bard/dragon-herald)||X|||X|||||X||X||||X|X||X||X||||||X||

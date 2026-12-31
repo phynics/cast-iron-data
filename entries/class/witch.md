@@ -310,7 +310,7 @@ archetype. Clerics and wizards can receive a capstone at 20th level, despite not
 with. A character that gains certain abilities may be eligible for capstones other than those listed
 below.
 
-**Witch's Dance**
+**Witch's Dance (Ex)**
 
 _Rather than gaining a capstone, a witch can select the following grand hex:_ Once per day as a
 **standard action**, the witch can proclaim a celebration, leading her friends in a riotous and

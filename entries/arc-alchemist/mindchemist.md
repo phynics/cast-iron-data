@@ -35,8 +35,8 @@ physique. A mindchemist has the following class features.
 ## Cognatogen {#cognatogen}
 
 At 1st level, a mindchemist learns how to create a [cognatogen](ref/discovery/cognatogen), as per
-the cognatogen discovery. This ability replaces the [mutagen](ref/discovery/mutagen) class ability
-(a mindchemist cannot create mutagens unless he selects mutagen as a discovery).
+the cognatogen discovery. This ability replaces the [mutagen](ref/class/alchemist#mutagen) class
+ability (a mindchemist cannot create mutagens unless he selects mutagen as a discovery).
 
 ## Perfect Recall {#perfect-recall}
 

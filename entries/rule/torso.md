@@ -37,17 +37,17 @@ the wearer.
 |Medium|Scale|30 gp|+2|+3|-2|25%|30 ft.|20 ft.|15 lbs.|
 |Medium|Mountain pattern|150 gp|+3|+3|-4|30%|20 ft.|15 ft.|20 lbs.|
 |Medium|Armored coat|50 gp|+4|+3|-2|20%|20 ft.|15 ft.|20 lbs.|
-|Medium|Chain|100 gp|+4|+4|-2|30%|30 ft.|20 ft.|25 lbs.|
+|Medium|Chain^[3](ref/rule/torso#footnote-3)^|100 gp|+4|+4|-2|30%|30 ft.|20 ft.|25 lbs.|
 |Medium|Do-maru|200 gp|+5|+4|-4|25%|20 ft.|15 ft.|30 lbs.|
-|Medium|Four-mirrored armor|20 gp|+5|+4|-5|30%|20 ft.|15 ft.|40 lbs.|
+|Medium|Four-mirror armor|20 gp|+5|+4|-5|30%|20 ft.|15 ft.|40 lbs.|
 |Heavy|Banded|150 gp|+4|+1|-2|35%|20 ft.^[2](ref/rule/torso#footnote-2)^|15 ft.^[2](ref/rule/torso#footnote-2)^|20 lbs.|
 |Heavy|Kusari gusoku|200 gp|+4|+1|-7|35%|20 ft.^[2](ref/rule/torso#footnote-2)^|15 ft.^[2](ref/rule/torso#footnote-2)^|20 lbs.|
-|Heavy|Lamellar, iron|100 gp|+5|+0|-7|30%|20 ft.^[2](ref/rule/torso#footnote-2)^|15 ft.^[2](ref/rule/torso#footnote-2)^|15 lbs.|
-|Heavy|Splint|100 gp|+4|+0|-3|30%|20 ft.^[2](ref/rule/torso#footnote-2)^|15 ft.^[2](ref/rule/torso#footnote-2)^|25 lbs.|
+|Heavy|Lamellar, iron|100 gp|+4|+0|-7|40%|20 ft.^[2](ref/rule/torso#footnote-2)^|15 ft.^[2](ref/rule/torso#footnote-2)^|15 lbs.|
+|Heavy|Splint|100 gp|+4|+0|-3|40%|20 ft.^[2](ref/rule/torso#footnote-2)^|15 ft.^[2](ref/rule/torso#footnote-2)^|25 lbs.|
 |Heavy|Tatami-do|500 gp|+4|+4|-6|35%|20 ft.^[2](ref/rule/torso#footnote-2)^|15 ft.^[2](ref/rule/torso#footnote-2)^|30 lbs.|
 |Heavy|O-yoroi|750 gp|+5|+2|-6|35%|20 ft.^[2](ref/rule/torso#footnote-2)^|15 ft.^[2](ref/rule/torso#footnote-2)^|30 lbs.|
-|Heavy|Agile Plate|400 gp|+6|+3|-4|25%|20 ft.^[2](ref/rule/torso#footnote-2)^|15 ft.^[2](ref/rule/torso#footnote-2)^|25 lbs.|
-|Heavy|Plate|200 gp|+6|+3|-4|35%|20 ft.^[2](ref/rule/torso#footnote-2)^|15 ft.^[2](ref/rule/torso#footnote-2)^|30 lbs.|
+|Heavy|Agile Plate^[3](ref/rule/torso#footnote-3)^|400 gp|+6|+3|-4|25%|20 ft.|15 ft.|25 lbs.|
+|Heavy|Plate^[3](ref/rule/torso#footnote-3)^|200 gp|+6|+3|-4|35%|20 ft.^[2](ref/rule/torso#footnote-2)^|15 ft.^[2](ref/rule/torso#footnote-2)^|30 lbs.|
 |Heavy|Stone coat|500 gp|+8|+0|-7|40%|20 ft.^[2](ref/rule/torso#footnote-2)^|15 ft.^[2](ref/rule/torso#footnote-2)^|45 lbs.|
 
 **Agile Plate Torso Armor Piece:** This breastplate is designed to allow its wearer extra

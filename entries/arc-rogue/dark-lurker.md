@@ -70,8 +70,10 @@ ability replaces the rogue talent gained at 20th level.
 
 ## Rogue Talents {#rogue-talents}
 
-The following rogue talents complement the dark lurker archetype: befuddling strike, fast getaway,
-fast stealth, [opportunist](ref/talent/opportunist), sniper's eye, and surprise attack.
+The following rogue talents complement the dark lurker archetype:
+[befuddling strike](ref/talent/befuddling-strike), [fast getaway](ref/talent/fast-getaway),
+[fast stealth](ref/talent/fast-stealth), [opportunist](ref/talent/opportunist),
+[sniper's eye](ref/talent/snipers-eye), and [surprise attack](ref/talent/surprise-attack).
 
 ## Rogue Talents {#instinctual-sense-rogue-talents}
 

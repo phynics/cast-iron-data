@@ -57,8 +57,8 @@ charge.
 
 ## Blurring Movement (Su) {#blurring-movement}
 
-At 8th level, you become a [blur](ref/spell/blur) of motion when you move. As long as you move at
-least 10 feet, you gain the effects of _blur_ for 1 round.
+At 8th level, you become a blur of motion when you move. As long as you move at least 10 feet, you
+gain the effects of _[blur](ref/spell/blur)_ for 1 round.
 
 ## Quickling Bloodrage (Sp) {#quickling-bloodrage}
 
@@ -77,5 +77,5 @@ bloodraging.
 
 At 20th level, when entering a bloodrage you can choose one type of creature (and subtype for
 humanoids or outsiders) that can be affected by the _[bane](ref/magic-enh/bane)_ weapon special
-ability. All of your melee attacks are considered to have _[bane](ref/spell/bane)_ against that
-type. This ability doesn't stack with other forms of _[bane](ref/spell/bane)_.
+ability. All of your melee attacks are considered to have _[bane](ref/magic-enh/bane)_ against that
+type. This ability doesn't stack with other forms of _[bane](ref/magic-enh/bane)_.

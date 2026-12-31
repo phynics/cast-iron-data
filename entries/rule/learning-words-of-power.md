@@ -29,7 +29,7 @@ familiar, these words do not have a cost to scribe and take up one page each.
 In addition to the basic allotment, each wordcaster also begins play knowing a number of effect and
 meta words equal to the number of spells they would normally be allowed to know at 1st level, and
 gain additional words at the normal rate. Wordcasters select effect words from the word lists
-[associated with their class](ref/rule/class-specific-rules). For each class, use the following
+[associated with their class](ref/rule/class-word-lists). For each class, use the following
 guidelines.
 
 **Alchemist:** An alchemist begins play knowing a number of 1st-level effect or meta words equal to

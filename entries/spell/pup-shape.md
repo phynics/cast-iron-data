@@ -33,7 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (and Will special, see text)"
 spell_resistance = "yes"
-summary = { text = "Transforms a single animal or magical beast into a younger and cuter version of itself for a short time.", publication = "ultimate-combat", page = "213" }
+summary = { text = "Transforms a single animal into a younger and cuter version of itself for a short time.", written = true }
 +++
 
 ::: statblock
@@ -54,7 +54,7 @@ You transform the subject animal into a Small magical beast (or a magical beast 
 smaller than the original creature, whichever is smaller), creating a young magical version of
 itself for a short period of time. While in this form, the target has only 1 HD (maximum hit
 points), and the target takes a -4 penalty to Strength, Constitution, Intelligence and Wisdom
-(minimum 1). The creature also gains a +4 size bonus to Dexterity and a +2 natural bonus.
+(minimum 1). The creature also gains a +4 size bonus to Dexterity and a +2 natural armor bonus.
 
 Any nonevil creature that attempts to attack a creature in this form must succeed at a Will saving
 throw (using the DC of the spell) to overcome feelings of guilt and protectiveness toward the young

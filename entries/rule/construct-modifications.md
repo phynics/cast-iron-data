@@ -36,8 +36,8 @@ title = "Complex Construct Modifications"
 
 ### Modifications
 
-**Basic:** These modifications are used to alter a construct's basic properties, and generally cost
-the same as an equivalent magic item.
+**Basic:** These modifications are used to alter a construct's basic properties: Armor Class, Hit
+Dice, and weaponry.
 
 **Complex:** These modifications represent more complex changes to the structure and function of the
 construct. The cost is equivalent to the minimum level to cast the spell × the spell level × 250 gp.

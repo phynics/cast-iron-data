@@ -16,6 +16,9 @@ group = "rage-power"
 ability_type = "Su"
 +++
 
+Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of
+totem rage powers.
+
 While raging, the barbarian takes half damage from attacks by swarms of vermin, including spells and
 effects that act like a swarm of vermin (like _[summon swarm](ref/spell/summon-swarm)_ used to
 summon spiders or _[insect plague](ref/spell/insect-plague)_). She also gains a +1 bonus on Strength

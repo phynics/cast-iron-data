@@ -60,7 +60,7 @@ whichever is highest. This bull rush does not provoke an attack of opportunity.
 Against immovable objects this stream instead allows you to make a Strength check to destroy the
 target. When attempting to break an object, the stream has an effective Strength equal to your
 caster level plus the ability score modifier as above. The Break DC depends on the object you're
-trying to break-see Breaking Items.
+trying to break-see [Breaking Items](ref/rule/breaking-things).
 
 Hydraulic torrent extinguishes any normal fires it encounters along its path. Magical fires are
 unaffected.

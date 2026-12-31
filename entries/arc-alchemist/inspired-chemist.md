@@ -34,8 +34,9 @@ inspired chemist amazing powers to avoid danger, but takes a toll on both physic
 
 At 1st level, an inspired chemist learns how to create an
 [inspiring cognatogen](ref/discovery/inspiring-cognatogen), as the inspiring cognatogen discovery.
-This ability replaces the [mutagen](ref/discovery/mutagen) class ability. (This means that an
-inspired chemist cannot create mutagens unless he selects the mutagen discovery).
+This ability replaces the [mutagen](ref/class/alchemist#mutagen) class ability. (This means that an
+inspired chemist cannot create mutagens unless he selects the [mutagen](ref/discovery/mutagen)
+discovery).
 
 ## Bonus Feats {#bonus-feats}
 

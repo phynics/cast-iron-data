@@ -13,7 +13,6 @@ page = "143"
 
 [fields]
 kind = "feat"
-feat_types = ["Critical"]
 prerequisites = "Blighted Critical, caster level 9th."
 prerequisite_feats = ["ref/feat/blighted-critical"]
 benefit = "Whenever you apply a spellblight by way of the Blighted Critical or Greater Blighted Critical feat, you can choose the spellblight you apply rather than determining it randomly."

@@ -54,9 +54,9 @@ prerequisites. You can exchange only one feat in this way each time you gain a l
 **Sources:** Faiths and Philosophies pg 19\
 Meditation provides some of the advantages of a monastic refuge anywhere. While meditation can help
 any character center herself or calm a troubled mind, those specially trained in the art can use it
-to unlock fantastic abilities within themselves, reflected in the following feats. These feats (42
-feats) can be taken by any character who meets the prerequisites, but are most commonly encountered
-among those who have trained in a monastery.
+to unlock fantastic abilities within themselves, reflected in the following feats. These feats can
+be taken by any character who meets the prerequisites, but are most commonly encountered among those
+who have trained in a monastery.
 
 **Monks and Meditation Feats:** A monk may take a meditation feat in place of a bonus feat. She must
 meet all of the prerequisites to take the feat as normal.
@@ -69,13 +69,13 @@ based on the deadliness and grace of natural and supernatural creatures. Althoug
 techniques were created by secretive orders, they have since spread to practitioners the world over.
 
 As a swift action, you can enter the stance employed by the fighting style a style feat embodies.
-Although you cannot use a style feat before combat begins, the style you are in persists until you
-spend a swift action to switch to a different combat style. You can use a feat that has a style feat
-as a prerequisite only while in the stance of the associated style. For example, if you have feats
-associated with Mantis Style and Tiger Style, you can use a swift action to adopt Tiger Style at the
-start of one turn, and then can use other feats that have Tiger Style as a prerequisite. By using
-another swift action at the start of your next turn, you could adopt Mantis Style and use other
-feats that have Mantis Style as a prerequisite.
+Although you cannot use a style feat before combat begins, the style you are in persists until
+either you use a swift action to switch styles or the end of the combat encounter, whichever occurs
+first. You can use a feat that has a style feat as a prerequisite only while in the stance of the
+associated style. For example, if you have feats associated with Mantis Style and Tiger Style, you
+can use a swift action to adopt Tiger Style at the start of one turn, and then can use other feats
+that have Tiger Style as a prerequisite. By using another swift action at the start of your next
+turn, you could adopt Mantis Style and use other feats that have Mantis Style as a prerequisite.
 
 ### Grit Feats
 

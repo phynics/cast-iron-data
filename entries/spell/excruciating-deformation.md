@@ -32,7 +32,7 @@ effects = [
   { label = "Target", value = "creature touched" },
 ]
 duration = "1 round/level"
-saving_throw = "Fortitude partial"
+saving_throw = "Fortitude partial (see text)"
 spell_resistance = "yes"
 summary = { text = "Target takes Dex and Con damage.", publication = "ultimate-magic", page = "201" }
 +++
@@ -45,7 +45,7 @@ Casting time: 1 standard action
 Components: V, S
 Range: touch
 Duration: 1 round/level
-Saving throw: Fortitude partial
+Saving throw: Fortitude partial (see text)
 Spell resistance: yes
 Target: creature touched
 Subschool: polymorph

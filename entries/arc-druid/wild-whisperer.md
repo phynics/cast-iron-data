@@ -44,7 +44,7 @@ level as her investigator level when determining the effects of this ability. In
 of inspiration on Knowledge, Linguistics, or Spellcraft skill checks, the wild whisperer can use
 inspiration on Handle Animal, Heal, Knowledge (geography), Knowledge (nature), Ride, Sense Motive,
 and Survival skill checks without expending a use of inspiration, provided she's trained in the
-relevant skill. She can also use inspiration on any wild [empathy](ref/invtalent/empathy) check
+relevant skill. She can also use inspiration on any [wild empathy](ref/ability/wild-empathy) check
 without expending a use of inspiration. A wild whisperer's inspiration pool refreshes each day when
 she prepares spells. This ability replaces woodland stride, trackless step, and resist nature's
 lure.
@@ -73,7 +73,7 @@ additional use of wild shape at 8th level.
 The following investigator talents complement the wild whisperer archetype:
 [amazing inspiration](ref/invtalent/amazing-inspiration),
 [effortless aid](ref/invtalent/effortless-aid),
-[eidetic recollection](ref/invtalent/eidetic-recollection), empathy,
+[eidetic recollection](ref/invtalent/eidetic-recollection), [empathy](ref/invtalent/empathy),
 [inspirational expertise](ref/invtalent/inspirational-expertise),
 [inspired alertness](ref/invtalent/inspired-alertness),
 [inspired intimidator](ref/invtalent/inspired-intimidator),

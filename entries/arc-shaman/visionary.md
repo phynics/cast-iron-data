@@ -63,10 +63,10 @@ shaman's wandering spirit.
 
 ## Improved Divination (Su) {#improved-divination}
 
-At 6th level, the visionary becomes more adept at [divination](ref/spell/divination) magic. When she
-casts the _[augury](ref/spell/augury)_ spell, her chance for an accurate answer is automatically the
-maximum of 90%. Likewise, when she casts _divination_, she has the maximum 90% chance of an accurate
-answer.
+At 6th level, the visionary becomes more adept at divination magic. When she casts the
+_[augury](ref/spell/augury)_ spell, her chance for an accurate answer is automatically the maximum
+of 90%. Likewise, when she casts _[divination](ref/spell/divination)_, she has the maximum 90%
+chance of an accurate answer.
 
 Finally, the visionary can prepare _[scrying](ref/spell/scrying)_ as a 4th-level spell, and it
 requires only 1 minute to cast. The visionary also has a 10% chance per caster level to cast the

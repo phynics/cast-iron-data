@@ -16,6 +16,10 @@ group = "rage-power"
 ability_type = "Su"
 +++
 
+Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of
+totem rage powers. For example, a barbarian that selects a beast totem rage power cannot later chose
+to gain any of the spirit totem rage powers.
+
 While raging, the barbarian gains a +1 deflection bonus to AC against the attacks of lawful
 creatures and a +1 resistance bonus on saving throws against confusion, insanity, polymorph, and
 effects with the lawful descriptor. This bonus increases by +1 for each chaos totem rage power she

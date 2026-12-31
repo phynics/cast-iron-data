@@ -21,7 +21,7 @@ Your acting conjures hellfire and salt to destroy plants.
 
 **Prerequisites:** Perform (act) or Perform (comedy) 6 ranks
 
-**Cost:** Feat or 2nd-level spell known.
+**Cost:** Feat or 2nd-level bard spell known.
 
 **Effect:** This pantomime tells the tale of Gorroc, a foolish farmer who failed to control the
 weeds that grew so quickly upon his land. In desperation, Gorroc bargained with a devil, who blasted

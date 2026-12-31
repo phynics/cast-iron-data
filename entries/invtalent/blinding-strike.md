@@ -26,5 +26,5 @@ to [dazzled](ref/misc/dazzled) for 1d4 rounds. The DC for this Fortitude save is
 the investigator's level + his Intelligence modifier. This talent has no effect on creatures that do
 not rely on eyes for sight or creatures with more than two eyes (although multiple critical hits
 might cause blindness, at the GM's discretion). Blindness can be cured by _[heal](ref/spell/heal)_,
-_[regeneration](ref/umr/regeneration)_, _[remove blindness](ref/spell/remove-blindness-deafness)_,
-__ or similar abilities. An investigator must be at least 17th level to select this talent.
+_[regeneration](ref/spell/regenerate)_, _[remove blindness](ref/spell/remove-blindness-deafness)_,
+or similar abilities. An investigator must be at least 17th level to select this talent.

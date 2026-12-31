@@ -33,7 +33,7 @@ range = "0 ft."
 effects = [
   { label = "Effect", value = "whip-like swarm" },
 ]
-duration = "1 round/level (d (see text)"
+duration = "1 round/level (D) (see text)"
 saving_throw = "none"
 spell_resistance = "yes"
 summary = { text = "Create a whip made of poisonous spiders.", publication = "advanced-class-guide", page = "163" }
@@ -46,7 +46,7 @@ Level: 2: Arcanist, Bard, Druid, Hunter, Skald, Sorcerer, Summoner, Unchained Su
 Casting time: 1 standard action
 Components: V, S, M/DF (a square of red cloth)
 Range: 0 ft.
-Duration: 1 round/level (d (see text)
+Duration: 1 round/level (D) (see text)
 Saving throw: none
 Spell resistance: yes
 Effect: whip-like swarm

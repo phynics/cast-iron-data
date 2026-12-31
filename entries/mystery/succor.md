@@ -24,7 +24,7 @@ features = [
   { anchor = "soul-siphon" },
   { anchor = "spirit-boost" },
   { anchor = "teamwork-mastery" },
-  { anchor = "sec-final-revelation" },
+  { anchor = "sec-final-revelation", level = 20 },
 ]
 +++
 

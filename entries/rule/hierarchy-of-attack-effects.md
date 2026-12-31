@@ -81,7 +81,7 @@ than [speak with dead](ref/spell/speak-with-dead)).
 Spells with variable effects may be more than one type of spell in the hierarchy depending on the
 results - a [confusion](ref/spell/confusion) spell that causes a monster to babble incoherently is
 an incapacitate spell, but if the spell causes it to attack one of its allies, it's a control spell.
-Likewise, a [summon monster](ref/spell/summon-monster) spell that summons a fiendish constrictor
-snake is an incapacitate spell if the snake grapples an enemy, but it's just a damage spell if it
-summons a fiendish boar, which only deals damage and has no special attacks. Balancing these spells
-is tricky, as you have to consider their optimal usage.
+Likewise, a [summon monster III](ref/spell/summon-monster-3) spell that summons a fiendish
+constrictor snake is an incapacitate spell if the snake grapples an enemy, but it's just a damage
+spell if it summons a fiendish boar, which only deals damage and has no special attacks. Balancing
+these spells is tricky, as you have to consider their optimal usage.

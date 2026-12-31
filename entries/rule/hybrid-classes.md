@@ -19,11 +19,15 @@ mighty wizard - but some are drawn to many roads. For them, it can be hard to fi
 abilities offered by disparate classes. Hybrid classes solve this dilemma by blending features from
 two classes, adding rules to make them work seamlessly together.
 
-**Parent Classes:** Each of the following classes draws upon two classes to form the basis of its
-theme. While a character can multiclass with these parent classes, doing so usually results in
-redundant abilities. Such abilities don't stack unless specified. If a class feature allows the
-character to make a one-time choice (such as a bloodline), that choice must match similar choices
-made by the parent classes and vice-versa (such as selecting the same bloodline).
+**Parent Classes:** Each one of the following classes lists two classes that it draws upon to form
+the basis of its theme. While a character can multiclass with these parent classes, this usually
+results in redundant abilities. Such abilities don't stack unless specified. If a class feature
+allows the character to make a one-time choice (such as a bloodline), that choice must match similar
+choices made by the parent classes and vice-versa (such as selecting the same bloodline).
+
+**Classes:** The ten new classes presented in this book are all hybrids of two existing classes from
+the _Core Rulebook_, the _Advanced Player's Guide_ and _Ultimate Combat_. The new classes are as
+follows.
 
 > **Arcanist:** Blending the power of the sorcerer with the versatility of the wizard, the
 > [arcanist](ref/class/arcanist) draws upon a reservoir of power to bend magic to her will.

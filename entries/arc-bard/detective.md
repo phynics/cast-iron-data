@@ -31,6 +31,7 @@ trades = [
   { replaces = "Bardic knowledge", feature = "bardic-knowledge", by = ["eye-for-detail"] },
   { replaces = "Well-versed", feature = "well-versed", by = ["arcane-insight"] },
   { replaces = "Versatile performance", feature = "versatile-performance", by = ["arcane-investigation"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["arcane-investigation"] },
 ]
 +++
 

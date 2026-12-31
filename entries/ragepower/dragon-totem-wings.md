@@ -16,6 +16,9 @@ group = "rage-power"
 ability_type = "Su"
 +++
 
+Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of
+totem rage powers.
+
 When a barbarian selects this rage power, the [Fly](ref/skill/fly) (Dex) skill becomes a class skill
 for her. While raging and wearing medium or lighter armor, the barbarian can spend a standard action
 to manifest a pair of spiritual dragon wings that grant her a fly speed equal to her base speed

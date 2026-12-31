@@ -102,6 +102,6 @@ replaces trap sense +4.
 The following rage powers complement the feral gnasher archetype:
 [increased damage reduction](ref/ragepower/increased-damage-reduction),
 [scent](ref/ragepower/scent), [superstition](ref/ragepower/superstition) (_Core Rulebook_);
-[beast totem](ref/ragepower/beast-totem), beast totem (greater), beast totem (lesser) (_Advanced
-Player's Guide_); [eater of magic](ref/ragepower/eater-of-magic),
+[beast totem](ref/ragepower/beast-totem), [beast totem](ref/ragepower/beast-totem) (greater), beast
+totem (lesser) (_Advanced Player's Guide_); [eater of magic](ref/ragepower/eater-of-magic),
 [ghost rager](ref/ragepower/ghost-rager) (_Ultimate Combat_).

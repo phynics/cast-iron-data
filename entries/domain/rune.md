@@ -64,7 +64,7 @@ blast runes. The rune must be within 30 feet. You can place the blast rune in an
 you, including one occupied by another creature.
 
 **Replacement Domain Spells:** 1st—_comprehend languages_, 2nd—_share language_, 3rd—_tongues_,
-5th_—telepathic bond_.
+5th—_telepathic bond_.
 
 ## Wards Subdomain {#sec-wards-subdomain}
 

@@ -19,7 +19,7 @@ kind = "archetype"
 features = [
   { anchor = "have-gun", level = 1 },
   { anchor = "divine-deed", level = 2 },
-  { anchor = "smiting-shot", level = 1 },
+  { anchor = "smiting-shot", level = 2 },
   { anchor = "divine-bond", level = 5 },
   { anchor = "holy-grit", level = 11 },
   { anchor = "holy-slinger", level = 20 },

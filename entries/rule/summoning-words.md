@@ -16,7 +16,7 @@ kind = "none"
 
 These words summon creatures from other planes of existence to do the caster's bidding.
 
-### Servitor (Summoning)
+### Servitor I (Summoning)
 
 **School** conjuration (summoning); **Level** bard 1, cleric 1, druid 1, ranger 1, sorcerer/wizard
 1, summoner 1, witch 1\

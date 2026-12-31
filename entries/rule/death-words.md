@@ -31,7 +31,7 @@ effect word. The caster can control no more than 4 HD per caster level of undead
 additional undead are created, the caster chooses which undead to lose control of to get back under
 the limit.
 
-### \#\# Grave Bane (Death)
+### Grave Bane (Death)
 
 **School** necromancy; **Level** cleric 4, druid 5, inquisitor 5, paladin 4\
 **Duration** 1 minute/level\

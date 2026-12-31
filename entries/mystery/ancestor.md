@@ -129,8 +129,8 @@ trance lasts for 10 minutes, which must be uninterrupted and during which you ca
 actions. When you come out of this trance, you have gained mystical insight into the future. At 1st
 level, this insight acts as an _[augury](ref/spell/augury)_ spell with 80% effectiveness. At 5th
 level, the insight takes the form of a _[divination](ref/spell/divination)_ with 90% effectiveness.
-At 8th level, the [knowledge](ref/skill/knowledge-all) you gain is equivalent to a
-_[commune](ref/spell/commune)_ spell. None of these spell effects require material components.
+At 8th level, the knowledge you gain is equivalent to a _[commune](ref/spell/commune)_ spell. None
+of these spell effects require material components.
 
 ## Final Revelation {#sec-final-revelation}
 

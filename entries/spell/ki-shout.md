@@ -30,7 +30,7 @@ effects = [
   { label = "Target", value = "one living creature" },
 ]
 duration = "instantaneous"
-saving_throw = "Fortitude partial"
+saving_throw = "Fortitude partial (see text)"
 spell_resistance = "yes"
 summary = { text = "Target takes 1d6 sonic/level and is stunned.", publication = "ultimate-magic", page = "197" }
 +++
@@ -44,7 +44,7 @@ Casting time: 1 standard action
 Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: instantaneous
-Saving throw: Fortitude partial
+Saving throw: Fortitude partial (see text)
 Spell resistance: yes
 Target: one living creature
 Descriptors: sonic

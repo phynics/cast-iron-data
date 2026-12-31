@@ -21,7 +21,7 @@ kind = "none"
 |01-05|[Poisoned dart trap](ref/trap/poisoned-dart-trap)|1|
 |06-10|1 [dire bat](ref/monster/bat-dire-bat)|2|
 |11-13|1 [assassin vine](ref/monster/assassin-vine)|3|
-|14-19|[Pit trap](ref/trap/pit-trap)|30|
+|14-19|[Pit trap](ref/trap/pit-trap)|3|
 |20-25|[Camouflaged pit trap](ref/trap/camouflaged-pit-trap)|3|
 |26-33|1d4 [gorillas](ref/monster/ape-gorilla)|4|
 |34-36|1 [minotaur](ref/monster/minotaur)|4|

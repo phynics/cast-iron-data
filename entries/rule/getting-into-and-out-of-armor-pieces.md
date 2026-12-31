@@ -34,8 +34,8 @@ than normal (minimum 0 in the case of armor bonus).
 |Medium arm armor piece|1 minute^[1](ref/rule/getting-into-and-out-of-armor-pieces#footnote-1)^|2 rounds|2 rounds^[1](ref/rule/getting-into-and-out-of-armor-pieces#footnote-1)^|
 |Medium leg armor piece|1 minute^[1](ref/rule/getting-into-and-out-of-armor-pieces#footnote-1)^|3 rounds|2 rounds^[1](ref/rule/getting-into-and-out-of-armor-pieces#footnote-1)^|
 |Medium torso armor piece|1 minute^[1](ref/rule/getting-into-and-out-of-armor-pieces#footnote-1)^|5 rounds|3 rounds^[1](ref/rule/getting-into-and-out-of-armor-pieces#footnote-1)^|
-|Heavy arm armor piece|1 minute^[1](ref/rule/getting-into-and-out-of-armor-pieces#footnote-1)^|1 minute^[1](ref/rule/getting-into-and-out-of-armor-pieces#footnote-1)^|1 minute^[1](ref/rule/getting-into-and-out-of-armor-pieces#footnote-1)^|
-|Heavy leg armor piece|1 minute^[1](ref/rule/getting-into-and-out-of-armor-pieces#footnote-1)^|1 minute^[1](ref/rule/getting-into-and-out-of-armor-pieces#footnote-1)^|1 minute^[1](ref/rule/getting-into-and-out-of-armor-pieces#footnote-1)^|
+|Heavy arm armor piece|1 minute^[2](ref/rule/getting-into-and-out-of-armor-pieces#footnote-2)^|1 minute^[1](ref/rule/getting-into-and-out-of-armor-pieces#footnote-1)^|1 minute^[1](ref/rule/getting-into-and-out-of-armor-pieces#footnote-1)^|
+|Heavy leg armor piece|1 minute^[2](ref/rule/getting-into-and-out-of-armor-pieces#footnote-2)^|1 minute^[1](ref/rule/getting-into-and-out-of-armor-pieces#footnote-1)^|1 minute^[1](ref/rule/getting-into-and-out-of-armor-pieces#footnote-1)^|
 |Heavy torso armor piece|2 minutes^[2](ref/rule/getting-into-and-out-of-armor-pieces#footnote-2)^|1 minute^[1](ref/rule/getting-into-and-out-of-armor-pieces#footnote-1)^|2 minutes^[1](ref/rule/getting-into-and-out-of-armor-pieces#footnote-1)^|
 
 ###### ^1^ {#footnote-1}

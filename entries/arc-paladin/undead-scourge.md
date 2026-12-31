@@ -24,6 +24,7 @@ features = [
 trades = [
   { replaces = "Aura of resolve", feature = "aura-of-resolve", by = ["aura-of-life"] },
   { replaces = "Aura of justice", feature = "aura-of-justice", by = ["undead-annihilation"] },
+  { alters = "Smite evil", feature = "smite-evil", by = ["smite-evil"] },
 ]
 +++
 

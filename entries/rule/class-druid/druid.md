@@ -2,7 +2,7 @@
 id = "ref/rule/class-druid/druid"
 kind = "rule"
 title = "Druid"
-source_ids = ["core-rulebook", "chronicle-of-legends", "advanced-players-guide"]
+source_ids = ["core-rulebook", "chronicle-of-legends", "advanced-players-guide", "healers-handbook"]
 section = ["Druid"]
 parent = "ref/class/druid"
 provenance = [
@@ -17,6 +17,9 @@ page = "28"
 [[sources]]
 publication = "advanced-players-guide"
 page = "72"
+[[sources]]
+publication = "healers-handbook"
+page = "22"
 
 [fields]
 kind = "none"
@@ -428,8 +431,7 @@ through even the most convoluted mazes.
 
 **Class:** druid
 
-**Modifies or Replaces:** Nature Bond; Wild Empathy; Woodland Stride; Wild Shape; A Thousand Faces;
-Venom Immunity
+**Modifies or Replaces:** Nature Bond; Wild Empathy; Wild Shape; A Thousand Faces; Venom Immunity
 
 **Description:** A shaman with this focus calls upon the mighty bear, titan of the woodlands and
 mountains, a paragon of strength and ferocity, and yet also a quiet protector rich in wisdom.
@@ -545,8 +547,7 @@ protected and directed.
 
 **Class:** druid
 
-**Modifies or Replaces:** Nature Bond; Wild Empathy; Woodland Stride; Wild Shape; A Thousand Faces;
-Venom Immunity
+**Modifies or Replaces:** Nature Bond; Wild Empathy; Wild Shape; A Thousand Faces; Venom Immunity
 
 **Description:** A shaman with this totem calls upon the noble eagle, stern and proud, soaring high
 above the world with keen and pitiless eyes that miss nothing.
@@ -683,8 +684,7 @@ that guarantees fertility and prosperity for lower creatures like plants and ani
 
 **Class:** druid
 
-**Modifies or Replaces:** Nature Bond; Wild Empathy; Woodland Stride; Wild Shape; A Thousand Faces;
-Venom Immunity
+**Modifies or Replaces:** Nature Bond; Wild Empathy; Wild Shape; A Thousand Faces; Venom Immunity
 
 **Description:** A shaman with this totem calls upon the proud lion, imposing and majestic, the
 mighty leader of deadly hunters.
@@ -887,8 +887,7 @@ transforming nature as they pass and taking pleasure in the transition between s
 
 **Class:** druid
 
-**Modifies or Replaces:** Nature Bond; Wild Empathy; Woodland Stride; Wild Shape; A Thousand Faces;
-Venom Immunity
+**Modifies or Replaces:** Nature Bond; Wild Empathy; Wild Shape; A Thousand Faces; Venom Immunity
 
 **Description:** A shaman with this totem calls upon the cunning serpent, the stealthy deceiver who
 draws the weak minded in and strikes while they are unaware.
@@ -1047,7 +1046,7 @@ first undines and ensuring her people's ancient connections to the natural world
 **Class:** druid
 
 **Modifies or Replaces:** Class Skills; Spontaneous Casting; Nature Bond; Woodland Stride; Trackless
-Step; Resist Nature's Lure; Wild Shape; Venom Immunity
+Step; Resist Nature's Lure; Wild Shape; Venom Immunity; A Thousand Faces
 
 **Description:** While many druids keep to the wilderness, some make their way within settlements,
 communing with the animals and vermin who live there and speaking for the nature that runs rampant
@@ -1076,8 +1075,7 @@ behavior.
 
 **Class:** druid
 
-**Modifies or Replaces:** Nature Bond; Wild Empathy; Woodland Stride; Wild Shape; A Thousand Faces;
-Venom Immunity
+**Modifies or Replaces:** Nature Bond; Wild Empathy; Wild Shape; A Thousand Faces; Venom Immunity
 
 **Description:** A shaman with this totem calls upon the clever wolf, capable of roaming alone yet
 wise enough to run with a pack when facing dangers too great for one alone.
@@ -1102,7 +1100,7 @@ themselves to travel the entire world.
 |[Arctic Druid](ref/arc-druid/arctic-druid)|X||||||||||X|||||X|X|||X|||||X|
 |[Ashvawg Tamer](ref/arc-druid/ashvawg-tamer)||||||X|||||X||||||X|||X||||||
 |[Bat Shaman](ref/arc-druid/bat-shaman)|X||||||||X||||||||X||X|X|||||X|
-|[Bear Shaman](ref/arc-druid/bear-shaman)|X||||||||X||||||||X||X|X|||||X|
+|[Bear Shaman](ref/arc-druid/bear-shaman)|X||||||||X||||||||X||X|X||||||
 |[Blight Druid](ref/arc-druid/blight-druid)|X||||||||X||X|||||X|X||X|||||||
 |[Boar Shaman](ref/arc-druid/boar-shaman)|X||||||||X||||||||X||X|X|||||X|
 |[Cave Druid](ref/arc-druid/cave-druid)||||||X|||X|X|X|||||X|||X|X|||||X|
@@ -1114,7 +1112,7 @@ themselves to travel the entire world.
 |[Draconic Druid](ref/arc-druid/draconic-druid)|X||||||||X|X|X||||X||X||X||||||X|
 |[Dragon Shaman](ref/arc-druid/dragon-shaman)|X||||||||X||||||||X||X|||X||||
 |[Drovier](ref/arc-druid/drovier)|||||||||X|||||||||||X||||||
-|[Eagle Shaman](ref/arc-druid/eagle-shaman)|X||||||||X||||||||X||X|X|||||X|
+|[Eagle Shaman](ref/arc-druid/eagle-shaman)|X||||||||X||||||||X||X|X||||||
 |[Elemental Ally](ref/arc-druid/elemental-ally)|||||||||X||X||||||||X|X||||||
 |[Feral Child](ref/arc-druid/feral-child)|X||X|||X|||X||X||||X|X|X|X||X||||||
 |[Feral Shifter](ref/arc-druid/feral-shifter)|X||||||||X||||||X||X|||||||||
@@ -1128,7 +1126,7 @@ themselves to travel the entire world.
 |[Kraken Caller](ref/arc-druid/kraken-caller)|X||||X||||||X|||||X||||X|||||X|
 |[Leshy Warden](ref/arc-druid/leshy-warden)|X||||||||X||X|||X|||||X|X||||||
 |[Life Channeler](ref/arc-druid/life-channeler)||X|||||||X||||||||X|||X||||||
-|[Lion Shaman](ref/arc-druid/lion-shaman)|X||||||||X||||||||X||X|X|||||X|
+|[Lion Shaman](ref/arc-druid/lion-shaman)|X||||||||X||||||||X||X|X||||||
 |[Mantella](ref/arc-druid/mantella)||||||||||||||X|||X|||X||||||
 |[Menhir Savant](ref/arc-druid/menhir-savant)|X|||||||||X||||||X|||X||||||X|
 |[Mooncaller](ref/arc-druid/mooncaller)|X||||||||||X||||||X||||||||X|
@@ -1149,7 +1147,7 @@ themselves to travel the entire world.
 |[Saurian Shaman](ref/arc-druid/saurian-shaman)|X||||||||X||||||||X||X|X||||||
 |[Season Keeper](ref/arc-druid/season-keeper)|||||||||X||||||X|X|X|||X||||||
 |[Season Sage](ref/arc-druid/season-sage)||||||||||||||||||||X||||||
-|[Serpent Shaman](ref/arc-druid/serpent-shaman)|X||||||||X||||||||X||X|X|||||X|
+|[Serpent Shaman](ref/arc-druid/serpent-shaman)|X||||||||X||||||||X||X|X||||||
 |[Shark Shaman](ref/arc-druid/shark-shaman)|X||||||||X||||||||X||X|X||||||
 |[Skinshaper](ref/arc-druid/skinshaper)|X|||||X||||||||||||||X||||||
 |[Sky Druid](ref/arc-druid/sky-druid)|X||X||||||X||X|||||X|X|X||X|||||X|
@@ -1165,10 +1163,10 @@ themselves to travel the entire world.
 |Treesinger|||||||||X||||||||||X|X||||||
 |[Troll Fury](ref/arc-druid/troll-fury)|||||||||||X||||||X||X|||||||
 |[Undine Adept](ref/arc-druid/undine-adept)||||||||X|X||X|||||X|X|||X|||||X|
-|[Urban Druid](ref/arc-druid/urban-druid)||||||X|||X||X|||X||X|X|||X|||||X|
+|[Urban Druid](ref/arc-druid/urban-druid)|X|||||X|||X||X|||X||X|X|||X|||||X|
 |[Urushiol](ref/arc-druid/urushiol)|||||||||X||X||||||X|||||||||
 |[Wild Whisperer](ref/arc-druid/wild-whisperer)|||||||||||X|||||X||||X|||||X|
-|[Wolf Shaman](ref/arc-druid/wolf-shaman)|X||||||||X||||||||X||X|X|||||X|
+|[Wolf Shaman](ref/arc-druid/wolf-shaman)|X||||||||X||||||||X||X|X||||||
 |[World Walker](ref/arc-druid/world-walker)|||||||||||X||||X|X|X|||||||||
 
 ### Favored Class Bonuses

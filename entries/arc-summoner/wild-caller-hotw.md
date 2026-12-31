@@ -41,8 +41,7 @@ changed from a standard eidolon as follows.
 
 The eidolon has the [plant](ref/type/plant) creature type and [extraplanar](ref/subtype/extraplanar)
 subtype. Unlike other plant creatures, the eidolon is not immune to mind-affecting or polymorph
-effects, though it does gain immunity to paralysis, [poison](ref/evolution/poison), sleep effects,
-and stunning.
+effects, though it does gain immunity to paralysis, poison, sleep effects, and stunning.
 
 ### Base Form {#base-form}
 

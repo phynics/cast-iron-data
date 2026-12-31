@@ -34,7 +34,7 @@ range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Targets", value = "one creature/level, no two of which can be more than 30 ft. apart" },
 ]
-duration = "1 round/level"
+duration = "1 round/level; see text"
 saving_throw = "Will negates, see text"
 spell_resistance = "yes"
 summary = { text = "Creatures bow before you as if you were divine.", publication = "ultimate-magic", page = "197" }
@@ -48,7 +48,7 @@ Level: 6: Bard, Inquisitor, Mesmerist, Skald\
 Casting time: 1 standard action
 Components: V, S, M (a swan feather)
 Range: medium (100 ft. + 10 ft./level)
-Duration: 1 round/level
+Duration: 1 round/level; see text
 Saving throw: Will negates, see text
 Spell resistance: yes
 Targets: one creature/level, no two of which can be more than 30 ft. apart

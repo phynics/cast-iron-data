@@ -23,6 +23,7 @@ features = [
 trades = [
   { replaces = "Trapfinding", feature = "trapfinding", by = ["martial-training"] },
   { replaces = "Trap sense", feature = "trap-sense", by = ["daring"] },
+  { alters = "Weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons", by = ["martial-training"] },
 ]
 +++
 

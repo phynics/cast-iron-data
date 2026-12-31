@@ -130,7 +130,8 @@ As a barbarian gains levels, she learns to use her rage in new ways. Starting at
 barbarian gains a rage power. She gains another rage power for every two levels of barbarian
 attained after 2nd level. A barbarian gains the benefits of rage powers only while raging, and some
 of these powers require the barbarian to take an action first. Unless otherwise noted, a barbarian
-cannot select an individual power more than once.
+cannot select an individual power more than once. Totem rage powers grant powers in a theme. A
+barbarian cannot select from more than one group of totem rage powers.
 
 - [Animal Fury (Ex)](ref/ragepower/animal-fury)
 - [Clear Mind (Ex)](ref/ragepower/clear-mind)

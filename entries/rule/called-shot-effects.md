@@ -90,3 +90,18 @@ title = "Neck"
 target = "ref/rule/vitals"
 title = "Vitals"
 :::
+
+### Table 5-4: Called Shot Locations
+
+|Location|Type|Penalty|
+| --- | --- | --- |
+|[Head](ref/rule/head)|Tricky|-5|
+|[Ear](ref/rule/ear)|Challenging|-10|
+|[Eye](ref/rule/eye)|Challenging|-10|
+|[Neck](ref/rule/neck)|Challenging|-10|
+|[Chest](ref/rule/chest)|Easy|-2|
+|[Heart](ref/rule/heart)|Challenging|-10|
+|[Vitals](ref/rule/vitals)|Tricky|-5|
+|[Arm](ref/rule/arm)|Easy|-2|
+|[Hand](ref/rule/hand)|Tricky|-5|
+|[Leg](ref/rule/leg)|Easy|-2|

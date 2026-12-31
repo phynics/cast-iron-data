@@ -62,9 +62,9 @@ force first. Once triggered, the wall remains for 10 minutes per caster level.
 When scribing a symbol of sealing, you can specify a password or phrase that allows a creature
 speaking it to bypass the seal and pass through the opening. You can also attune any number of
 creatures to the symbol of sealing, but doing this extends the casting time as described under
-symbol of death. However, the force wall created by the symbol blocks attacks and line of effect
-even for creatures that know the password or are attuned - the password only prevents them from
-triggering the symbol, not from ignoring its effects if triggered.
+[symbol of death](ref/spell/symbol-of-death). However, the force wall created by the symbol blocks
+attacks and line of effect even for creatures that know the password or are attuned - the password
+only prevents them from triggering the symbol, not from ignoring its effects if triggered.
 
 A [disintegrate](ref/spell/disintegrate) spell or similar effect can destroy the wall of force
 created by the symbol if the caster makes a caster level check against a DC of 11 + your caster

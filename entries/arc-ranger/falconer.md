@@ -81,4 +81,5 @@ when making the attack. If the bird hits, the target is [staggered](ref/misc/sta
 
 This ability replaces the combat style feat the ranger gains at 6th level.
 
-A falconer ranger can select a [falcon](ref/companion/falcon) companion instead of a bird companion.
+A falconer ranger can select a [falcon](ref/companion/falcon) companion instead of a bird companion
+(_Ultimate Wilderness_ 178).

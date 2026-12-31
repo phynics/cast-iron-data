@@ -47,8 +47,10 @@ This effect word deals 1d6 points of electricity damage per caster level (maximu
 **School** evocation \[electricity\]; **Level** druid 5, magus 5, sorcerer/wizard 5, witch 6\
 **Duration** instantaneous\
 **Saving Throw** Reflex half; **Spell Resistance** yes\
-**Target Restrictions** selected This effect word deals 1d8 points of electricity damage per caster
-level (maximum 15d8 to one target + 1/2 that damage to any other targets included in the effect).
+**Target Restrictions** selected
+
+This effect word deals 1d8 points of electricity damage per caster level (maximum 15d8 to one
+target + 1/2 that damage to any other targets included in the effect).
 
 ### Thunder Strike (Electricity)
 

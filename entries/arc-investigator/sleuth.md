@@ -22,13 +22,13 @@ features = [
   { anchor = "daring", level = 1 },
   { anchor = "opportunistic-evasion", level = 1 },
   { anchor = "sleuth-s-initiative", level = 1 },
-  { anchor = "make-it-count" },
+  { anchor = "make-it-count", level = 4 },
   { anchor = "run-like-hell", level = 4 },
   { anchor = "second-chance", level = 4 },
 ]
 trades = [
   { replaces = "Alchemy", feature = "alchemy", by = ["sleuth-s-luck"] },
-  { replaces = "Swift alchemy", feature = "swift-alchemy", by = ["sleuth-s-initiative"] },
+  { replaces = "Swift alchemy", feature = "swift-alchemy", by = ["make-it-count"] },
 ]
 +++
 
@@ -106,9 +106,9 @@ unrestrained, and the weapon is not hidden, he can draw a single light or one-ha
 part of the initiative check. (Unlike with swashbuckler deeds, this does not have to be a piercing
 weapon.)
 
-At 4th level, a sleuth gains the following deeds. These abilities replace swift alchemy.
-
 ## Make It Count (Ex) {#make-it-count}
+
+At 4th level, a sleuth gains the following deeds. These abilities replace swift alchemy.
 
 When a sleuth uses studied strike, he can spend 1 luck point to apply an investigator talent that he
 doesn't already know and which affects studied strike to his studied strike. He must be able to

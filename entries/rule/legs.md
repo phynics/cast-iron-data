@@ -33,7 +33,7 @@ less restrictive to spellcasters than heavier arm armor pieces.
 |Medium|Lamellar, horn|25 gp|+1|+3|-2|10%|20 ft.|15 ft.|5 lbs.|
 |Medium|Lamellar, steel|25 gp|+1|+3|-2|15%|30 ft.|20 ft.|5 lbs.|
 |Medium|Mountain pattern|50 gp|+1|+3|-2|15%|20 ft.|15 ft.|10 lbs.|
-|Medium|Scale|10 gp|+1|+3|-2|15%|30 ft.^[2](ref/rule/legs#footnote-2)^|20 ft.^[2](ref/rule/legs#footnote-2)^|10 lbs.|
+|Medium|Scale|10 gp|+1|+3|-2|15%|30 ft.|20 ft.|10 lbs.|
 |Heavy|Banded|50 gp|+1|+1|-3|15%|20 ft.^[2](ref/rule/legs#footnote-2)^|15 ft.^[2](ref/rule/legs#footnote-2)^|10 lbs.|
 |Heavy|Kusari gusoku|100 gp|+1|+1|-3|20%|20 ft.^[2](ref/rule/legs#footnote-2)^|15 ft.^[2](ref/rule/legs#footnote-2)^|10 lbs.|
 |Heavy|Lamellar, iron|50 gp|+1|+1|-4|20%|20 ft.^[2](ref/rule/legs#footnote-2)^|15 ft.^[2](ref/rule/legs#footnote-2)^|10 lbs.|

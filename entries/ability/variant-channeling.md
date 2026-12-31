@@ -2,13 +2,16 @@
 id = "ref/ability/variant-channeling"
 kind = "rule"
 title = "Variant Channeling"
-source_ids = ["ultimate-magic"]
+source_ids = ["ultimate-magic", "disciples-doctrine"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "variant_channeling", path = "json/class_abilities5.json" },
 ]
 [[sources]]
 publication = "ultimate-magic"
 page = "28"
+[[sources]]
+publication = "disciples-doctrine"
+page = "15"
 
 [fields]
 kind = "none"
@@ -48,9 +51,10 @@ channeling, but heals animals and fey an additional +50% over the unhalved value
 
 Unless otherwise stated, bonuses granted by a variant channeling are sacred bonuses if you channel
 positive energy or profane bonuses if you channel negative energy. If an alternative channeled
-energy provides a "channel bonus" on rolls or statistics, the bonus is +1 +
-[one-fifth](ref/misc/fractions-and-rounding) of your cleric level. Likewise, a "channel penalty"
-starts at -1 and increases at the same rate, based on your cleric level.
+energy provides a "channel bonus" on rolls or statistics, the bonus is +1, increasing to +2 at
+cleric level 5 and for every 5 cleric levels thereafter (to a maximum of +5). Likewise, a "channel
+penalty" is initially -1, increasing to -2 at cleric level 5 and every 5 cleric levels thereafter
+(to a maximum of -5).
 
 A character who has the channel energy ability from a class other than cleric may use these variant
 channeling rules if the class's abilities are tied to serving a deity. For example,

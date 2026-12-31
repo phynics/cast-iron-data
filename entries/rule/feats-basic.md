@@ -21,9 +21,10 @@ spell level than it actually is.
 
 ### Combat Feats
 
-Any feat designated as a combat feat can be selected as a fighter's bonus feat. This designation
-does not restrict characters of other classes from selecting these feats, assuming that they meet
-the prerequisites.
+Any feat designated as a combat feat can be selected as a fighter's bonus feat. Brawlers,
+gunslingers, swashbucklers, and warpriests can also select combat feats as bonus feats (_Advanced
+Class Guide_ 136). This designation does not restrict characters of other classes from selecting
+these feats, assuming that they meet the prerequisites.
 
 ### Critical Feats
 

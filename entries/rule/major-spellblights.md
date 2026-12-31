@@ -40,7 +40,7 @@ effect, whichever is greater. If she is already frightened, she becomes panicked
 for the duration of the current effect or the duration of the new effect, whichever is greater. Each
 time a spellcaster becomes panicked, there is a 5% chance she will become permanently insane (as the
 [insanity](ref/spell/insanity) spell, or the GM may choose
-[a form of insanity](ref/rule/sanity-and-madness).
+[a form of insanity](ref/rule/sanity-and-madness)).
 
 A spellcaster suffering from nameless dread is particularly adept at wielding spells with the fear
 or chaos descriptor. When she casts a spell with that descriptor, the save DC for that spell is

@@ -15,7 +15,7 @@ page = "15"
 kind = "feat"
 prerequisites = "Triton, summon nature's ally II spell-like ability, character level 3rd."
 benefit = "You gain two additional uses of *summon nature's ally II* per day."
-special = "You may take this feat multiple times. Each time you select it, you gain two additional uses of *summon nature's ally II."
+special = "You may take this feat multiple times. Each time you select it, you gain two additional uses of *summon nature's ally II*."
 +++
 
 You can draw upon aid from the ocean more frequently.\

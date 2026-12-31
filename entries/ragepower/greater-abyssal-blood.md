@@ -16,7 +16,8 @@ group = "rage-power"
 ability_type = "Su"
 +++
 
-A greater blood rage power can only be taken by a 10th level or higher barbarian that already has
-the middle blood rage power.
+Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of
+blood rage powers. A greater blood rage power can only be taken by a 10th level or higher barbarian
+that already has the middle blood rage power.
 
 While raging, the barbarian gains [resistance](ref/umr/resistance) 5 to acid, cold, and fire.

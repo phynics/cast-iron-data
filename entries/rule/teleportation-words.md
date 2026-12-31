@@ -22,8 +22,10 @@ Teleportation words transport the targets to other places, or even other planes 
 witch 3\
 **Duration** instantaneous\
 **Saving Throw** Will negates (harmless); **Spell Resistance** yes (harmless)\
-**Target Restrictions** selected A wordspell with this effect word teleports willing targets to
-another location within line of sight of the wordcaster and within range of the wordspell.
+**Target Restrictions** selected
+
+A wordspell with this effect word teleports willing targets to another location within line of sight
+of the wordcaster and within range of the wordspell.
 
 ### Dimensional Jump (Teleportation)
 

@@ -16,6 +16,9 @@ group = "rage-power"
 ability_type = "Su"
 +++
 
+Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of
+totem rage powers.
+
 While raging, the barbarian gains resistance to the energy type that is associated with her
 [dragon totem](ref/ragepower/dragon-totem)—acid (black, copper, green), cold (silver, white),
 electricity (blue, bronze), or fire (brass, gold, red). This resistance equals double her current

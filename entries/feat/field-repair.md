@@ -42,3 +42,4 @@ repair.
 |Siege firearm, light|Firearm|35|
 |Ranged siege engine, heavy|Siege Engine|20|
 |Ranged siege engine, medium|Siege Engine|25|
+|Ranged siege engine, light|Siege Engine|30|

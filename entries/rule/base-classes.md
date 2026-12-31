@@ -2,7 +2,7 @@
 id = "ref/rule/base-classes"
 kind = "rule"
 title = "Base Classes"
-source_ids = ["advanced-players-guide", "ultimate-combat", "ultimate-intrigue", "ultimate-magic"]
+source_ids = ["advanced-players-guide", "ultimate-combat", "ultimate-intrigue", "ultimate-magic", "ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "base_classes", path = "json/rules_basics01.json" },
 ]
@@ -18,6 +18,9 @@ page = "9"
 [[sources]]
 publication = "ultimate-magic"
 page = "9"
+[[sources]]
+publication = "ultimate-wilderness"
+page = "26"
 
 [fields]
 kind = "none"
@@ -54,13 +57,14 @@ nonplayer characters.
 > **Shifter:** Whether riding on the wind as a falcon or hiding in some fetid bog waiting to strike,
 > the [shifter](ref/class/shifter) is a true master of the wild. Both a devoted defender of druidic
 > circles and a fierce predator, the shifter can take on the forms of nature and even fuse them
-> together with devastating effect and unbridled savagery
+> together with devastating effect and unbridled savagery.
 >
 > **Summoner:** Bonded to a mysterious creature called an eidolon, the
 > [summoner](ref/class/summoner) focuses his power on strengthening that connection and enhancing
 > his strange, otherworldly companion.
 >
-> **Vigilante:** There are those who see injustice and do nothing. Then there are those who see
+> **Vigilante:** There are those who see these injustices and do nothing. There are those who are
+> willing to reap the rewards obtained through the suffering of others. Then there are those who see
 > inequality and find themselves driven to take action, outside the law if necessary. These
 > [vigilantes](ref/class/vigilante) operate in plain sight, hiding behind respectable personas by
 > day, but donning alternate guises by night to right the wrongs they see all around them.

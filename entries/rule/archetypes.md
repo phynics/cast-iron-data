@@ -2,13 +2,16 @@
 id = "ref/rule/archetypes"
 kind = "rule"
 title = "Archetypes"
-source_ids = ["advanced-players-guide"]
+source_ids = ["advanced-players-guide", "ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "archetypes", path = "json/rules_basics01.json" },
 ]
 [[sources]]
 publication = "advanced-players-guide"
 page = "72"
+[[sources]]
+publication = "ultimate-wilderness"
+page = "34"
 
 [fields]
 kind = "none"

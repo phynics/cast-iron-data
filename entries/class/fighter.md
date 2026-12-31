@@ -629,7 +629,7 @@ unit tactics.
 **Class:** fighter
 
 **Modifies or Replaces:** Class Skills; Weapon/Armor Proficiencies; Bravery; Armor Training 1-4;
-Weapon Training 1-4; Armor Mastery; Weapon Mastery
+Weapon Training 1-4; Armor Mastery; Weapon Mastery; Weapon Training 1
 
 **Description:** A sensate perceives battle through senses beyond mortal ken, anticipating his
 opponents' movements before they even begin to act.
@@ -761,7 +761,7 @@ so-called civilized lands do, he prefers to wear something he or his ancestors h
 
 **Class:** fighter
 
-**Modifies or Replaces:** Bravery; Armor Training 1-4; Armor Mastery
+**Modifies or Replaces:** Bravery; Armor Training 1-4; Armor Mastery; Weapon Training
 
 **Description:** Some fighters focus their efforts on finding the biggest, heaviest, most imposing
 weapon they can find and training to manage and harness the weight of their massive weapons for
@@ -911,7 +911,7 @@ his favored weapon border on the obsessive, but none can deny his consummate ski
 |[Savage Warrior](ref/arc-fighter/savage-warrior)||||||||||||||||||||||X|||X|||||X||
 |[Scrapper](ref/arc-fighter/scrapper)||X||||||||||||||||||||||||X||||||
 |[Seasoned Commander](ref/arc-fighter/seasoned-commander)|X||X||X|X|||X||||||||||||||X|X|X|||||||
-|[Sensate](ref/arc-fighter/sensate)|X|X|||||X|||||||||||||||X|X||||X|X|X|X|X|
+|[Sensate](ref/arc-fighter/sensate)|X|X|||||X|||||||||||||||X|X|||X|X|X|X|X|X|
 |[Shielded Fighter](ref/arc-fighter/shielded-fighter)||X|||||X||||||||||||||||||X|||||X||
 |[Siegebreaker](ref/arc-fighter/siegebreaker)|||||||||X|X||X|||X|||||||X||||||||X||
 |[Skirmisher](ref/arc-fighter/skirmisher)|X|X|||||X|||X||||||||||||X|X|X||||||||
@@ -925,7 +925,7 @@ his favored weapon border on the obsessive, but none can deny his consummate ski
 |[Tower Shield Specialist](ref/arc-fighter/tower-shield-specialist)||||||||||||||||||||||X|||X|||||X||
 |[Trench Fighter](ref/arc-fighter/trench-fighter)||X||||||||||||||||||||||||||||||
 |[Tribal Fighter](ref/arc-fighter/tribal-fighter)|X||||||||X||||||||||||||||X||||||X|
-|[Two-Handed Fighter](ref/arc-fighter/two-handed-fighter)||X|||||X|||||||||||||||X||||||||||
+|[Two-Handed Fighter](ref/arc-fighter/two-handed-fighter)||X|||||X|||||||||||||||X|||X|||||||
 |[Two-Weapon Warrior](ref/arc-fighter/two-weapon-warrior)||X|||||X||||||||||||||||||X|||||||
 |[Unarmed Fighter](ref/arc-fighter/unarmed-fighter)|X|X|||||X||X||||||X||X|||||X|||X|||||X|X|
 |[Unbreakable](ref/arc-fighter/unbreakable)|X||||X|X|||X|||||||||||||X|||X|||||X|X|

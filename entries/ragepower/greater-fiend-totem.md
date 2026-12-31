@@ -16,6 +16,10 @@ group = "rage-power"
 ability_type = "Su"
 +++
 
+Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of
+totem rage powers. For example, a barbarian that selects a beast totem rage power cannot later chose
+to gain any of the spirit totem rage powers.
+
 While raging, the barbarian is surrounded by an aura of menace. Good creatures adjacent to the
 barbarian are [shaken](ref/misc/shaken) and take 2d6 points of slashing damage at the beginning of
 the barbarian's turn as dozens of small cuts open across their flesh. Neutral creatures that are

@@ -26,8 +26,7 @@ features = [
 ## Celestial Bloodline
 
 By way of a celestial ancestor or divine intervention, the blood of angels fills your body with a
-[holy](ref/magic-enh/holy) potency, granting you a majestic visage and angelic powers when you enter
-your bloodrage.
+holy potency, granting you a majestic visage and angelic powers when you enter your bloodrage.
 
 **Bonus Feats:** [Dodge](ref/feat/dodge), [Improved Initiative](ref/feat/improved-initiative),
 [Iron Will](ref/feat/iron-will), [Mobility](ref/feat/mobility),
@@ -68,10 +67,10 @@ maneuverability. At 20th level, your fly speed increases to 80 feet.
 
 ## Angelic Protection (Su) {#angelic-protection}
 
-At 16th level, you gain a +4 deflection bonus to AC and a +4 [resistance](ref/umr/resistance) bonus
-on saving throws against attacks made or effects created by evil creatures. In addition, you are
-affected as if subject to a _[protection from evil](ref/spell/protection-from-evil)_ spell. This
-effect cannot be dispelled.
+At 16th level, you gain a +4 deflection bonus to AC and a +4 resistance bonus on saving throws
+against attacks made or effects created by evil creatures. In addition, you are affected as if
+subject to a _[protection from evil](ref/spell/protection-from-evil)_ spell. This effect cannot be
+dispelled.
 
 ## Ascension (Su) {#ascension}
 

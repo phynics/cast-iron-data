@@ -63,7 +63,7 @@ the adamantine armor provides the best of the two damage reductions.
 
 ### Table 5-2: Natural Armor Conversion to DR
 
-|Armor|Type|Size|
+|Natural Armor/DR|DR Provided|Attacker Size to Bypass DR|
 | --- | --- | --- |
 |Natural armor|DR/magic|Large|
 |Natural armor with DR/magic|DR/adamantine|Huge|

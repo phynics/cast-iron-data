@@ -21,7 +21,10 @@ These words specifically modify other word elements. Meta words use the followin
 **Level:** This line lists the minimum level of a wordspell that can contain this meta word. Spells
 of a lower level cannot use this meta word.
 
-### Wordspell Boost - Level 0
+**Description:** This paragraph describes what the meta word modifies and how it changes the
+wordspell.
+
+### Boost - Level 0
 
 This meta word allows an effect or target word to use its boosted description. Some boosted
 descriptions increase the level of the effect word or target word, and can only be used if the

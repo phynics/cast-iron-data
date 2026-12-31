@@ -29,8 +29,11 @@ ability_type = "Su"
 +++
 
 A witch can cackle madly as a move action. Any creature that is within 30 feet that is under the
-effects of an [agony](ref/hex/agony) hex, [charm](ref/hex/charm) hex, [discord](ref/hex/discord)
-hex, [disrupt connection](ref/hex/disrupt-connection) hex, [distraction](ref/hex/distraction) hex,
-[evil eye](ref/hex/evil-eye) hex, [fortune](ref/hex/fortune) hex, [misfortune](ref/hex/misfortune)
-hex, [protective luck](ref/hex/protective-luck) hex, or [sink](ref/hex/sink) hex caused by the witch
-has the duration of that hex extended by 1 round.
+effects of an [agony](ref/hex/agony) hex, [charm](ref/hex/charm) hex, [evil eye](ref/hex/evil-eye)
+hex, [fortune](ref/hex/fortune) hex, or [misfortune](ref/hex/misfortune) hex caused by the witch has
+the duration of that hex extended by 1 round. The creature must be able to hear the witch to be
+affected by the cackle. A witch can use cackle only once per round.
+
+**Later hexes.** The [discord](ref/hex/discord), [disrupt connection](ref/hex/disrupt-connection),
+[distraction](ref/hex/distraction), [protective luck](ref/hex/protective-luck) and
+[sink](ref/hex/sink) hexes of later books say that cackle also extends their duration.

@@ -23,7 +23,7 @@ Starting a raging song is a standard action, but it can be maintained each round
 raging song cannot be disrupted, but it ends immediately if the skald is killed, paralyzed, stunned,
 knocked unconscious, or otherwise prevented from taking a free action each round to maintain it. A
 raging song counts as the bard's bardic performance special ability for any effect that affects
-bardic performances.
+bardic performances. A skald may learn bard masterpieces (_Pathfinder RPG Ultimate Magic_ 21).
 
 A raging song has audible components, but not visual components. Affected allies must be able to
 hear the skald for the song to have any effect. A deaf skald has a 20% chance to fail when

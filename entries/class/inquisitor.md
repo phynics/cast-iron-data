@@ -824,7 +824,7 @@ devotion to a patron is often seen as suspect by many religions.
 |[Keeper of Construct](ref/arc-inquisitor/keeper-of-construct)||||||||X|X|||X|||||||X|||||||
 |[Keeper of the Current](ref/arc-inquisitor/keeper-of-the-current)|||||||X||||||||||X|||||||X||
 |[Kinslayer](ref/arc-inquisitor/kinslayer)||||||X|||||X|||||||||X||||||
-|[Living Grimoire](ref/arc-inquisitor/living-grimoire)||X||X||||||X|X|X|X|X|||X||||||X||X|
+|[Living Grimoire](ref/arc-inquisitor/living-grimoire)||X||X||||||X|X|X|X|X|X||X||||||X||X|
 |[Monster Tactician](ref/arc-inquisitor/monster-tactician)|||||||X||||X|||X|X||||||||X||X|
 |[Oathkeeper](ref/arc-inquisitor/oathkeeper)|X||X|||||||||X||||||||||||X||
 |[Preacher](ref/arc-inquisitor/preacher)||||||||||||||||X||||X||||||

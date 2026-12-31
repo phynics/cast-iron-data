@@ -34,6 +34,11 @@ trades = [
   { replaces = "Life link", feature = "life-link", by = ["brood-link"] },
   { replaces = "Life bond", feature = "life-bond", by = ["brood-bond"] },
   { replaces = "Merge forms", feature = "merge-forms", by = ["merge-forms"] },
+  { replaces = "Bond senses", feature = "bond-senses", by = ["bond-senses"] },
+  { replaces = "Shield ally", feature = "shield-ally", by = ["shield-ally"] },
+  { replaces = "Maker's call", feature = "maker-s-call", by = ["maker-s-call"] },
+  { replaces = "Transposition", feature = "transposition", by = ["transposition"] },
+  { replaces = "Greater shield ally", feature = "greater-shield-ally", by = ["greater-shield-ally"] },
 ]
 +++
 

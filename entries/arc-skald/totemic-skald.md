@@ -79,6 +79,9 @@ his class level as his druid level for the purpose of qualifying for feats that 
 
 ## Rage Powers {#rage-powers}
 
-The following rage powers complement the totemic skald archetype: animal fury, beast totem (lesser,
-normal, and greater), knockback, knockdown, [low-light vision](ref/rule/low-light-vision), primal
-scent, scent, sprint, and swift foot.
+The following rage powers complement the totemic skald archetype:
+[animal fury](ref/ragepower/animal-fury), [beast totem](ref/ragepower/beast-totem) (lesser, normal,
+and greater), [knockback](ref/ragepower/knockback), [knockdown](ref/ragepower/knockdown),
+[low-light vision](ref/ragepower/low-light-vision), [primal scent](ref/ragepower/primal-scent),
+[scent](ref/ragepower/scent), [sprint](ref/ragepower/sprint), and
+[swift foot](ref/ragepower/swift-foot).

@@ -16,6 +16,9 @@ group = "rage-power"
 ability_type = "Su"
 +++
 
+Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of
+totem rage powers.
+
 While raging, the barbarian takes no damage from attacks by swarms of vermin, preventing harmful
 secondary effects of such attacks like poison or bleed. She also gains a +1 bonus on combat maneuver
 checks and to CMD when grappling for every four barbarian levels she has (maximum +5). A barbarian

@@ -20,3 +20,5 @@ summary = { text = "Can apply poison to a weapon without risk of poisoning onese
 accidentally poison themselves when applying poison to a weapon.
 
 [Ninjas](ref/class/ninja) gain this ability at 1st level.
+
+[Assassins](ref/pclass/assassin) gain this ability at 1st level.

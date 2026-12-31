@@ -448,15 +448,15 @@ Minkai.
 
 ### Archetypes by Feature
 
-|Archetype|Alignment|Banner|Greater Banner|Bonus Combat Feats|Challenge|Demanding Challenge|Honorable Stand|Mount|Mounted Archer|Mounted Charge|Resolve|Greater Resolve|True Resolve|Weapon Expertise|Weapon/Armor Proficiency|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Brawling Blademaster](ref/arc-samurai/brawling-blademaster)||X|X|||||X|X|||||X|X|
-|[Ironbound Sword](ref/arc-samurai/ironbound-sword)||X|X|||||||||||X||
-|[Sovereign Blade](ref/arc-samurai/sovereign-blade)|X|||X||||X|X|||||||
-|[Sword Saint](ref/arc-samurai/sword-saint)||X|X|||||X||X||||||
-|[Ward Speaker](ref/arc-samurai/ward-speaker)|X||||||X||||X|X|X|||
-|[Warrior Poet](ref/arc-samurai/warrior-poet)||X|X|X|X|X||X|X|||||X|X|
-|[Yojimbo](ref/arc-samurai/yojimbo)||||||||X|X|||||X||
+|Archetype|Alignment|Banner|Greater Banner|Bonus Combat Feats|Challenge|Demanding Challenge|Honorable Stand|Mount|Mounted Archer|Resolve|Greater Resolve|True Resolve|Weapon Expertise|Weapon/Armor Proficiency|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Brawling Blademaster](ref/arc-samurai/brawling-blademaster)||X|X|||||X|X||||X|X|
+|[Ironbound Sword](ref/arc-samurai/ironbound-sword)||X|X||||||||||X||
+|[Sovereign Blade](ref/arc-samurai/sovereign-blade)|X|||X||||X|X||||||
+|[Sword Saint](ref/arc-samurai/sword-saint)||X|X|||||X|X||||X||
+|[Ward Speaker](ref/arc-samurai/ward-speaker)|X||||||X|||X|X|X|||
+|[Warrior Poet](ref/arc-samurai/warrior-poet)||X|X|X|X|X||X|X||||X|X|
+|[Yojimbo](ref/arc-samurai/yojimbo)||||||||X|X||||X||
 
 ### Favored Class Bonuses
 

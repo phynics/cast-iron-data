@@ -35,10 +35,10 @@ effectively breached, and can be moved through as if it were an opening one size
 
 |Material|Break DC|Hardness|Large|Huge|Gargantuan|Colossal|
 | --- | --- | --- | --- | --- | --- | --- |
-|Wood|35|5 hp|60 hp|135 hp|240 hp|540|
-|Stone|38|8 hp|100 hp|225 hp|400 hp|900|
-|Iron or steel|24|10 hp|200 hp|500 hp|800 hp|1,800|
-|Adamantine|40|20 hp|280 hp|630 hp|1,120 hp|2,520|
+|Wood|35|5|60 hp|135 hp|240 hp|540 hp|
+|Stone|38|8|100 hp|225 hp|400 hp|900 hp|
+|Iron or steel|24|10|200 hp|500 hp|800 hp|1,800 hp|
+|Adamantine|48|20|280 hp|630 hp|1,120 hp|2,520 hp|
 
 _Note:_ The Break DC assumes the gate is size Large and is barred and locked. Huge doors increase
 the break DC by 5, Gargantuan doors increase the DC by 10, and Colossal doors increase the DC by 15.

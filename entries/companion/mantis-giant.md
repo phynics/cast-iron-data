@@ -33,7 +33,7 @@ Attack: 2 claws (1d4 plus grab)
 Ability Scores: Str 10, Dex 15, Con 10, Int -, Wis 12, Cha 7
 Special Attacks: lunge
 Special Qualities: [darkvision](ref/rule/darkvision)
-CMD: +12 vs. trip
+CMD: +8 vs. trip
 :::
 
 ### 7th-Level Advancement

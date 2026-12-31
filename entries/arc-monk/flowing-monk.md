@@ -31,6 +31,7 @@ trades = [
   { replaces = "Purity of body", feature = "purity-of-body", by = ["elusive-target"] },
   { replaces = "diamond body", feature = "diamond-body", by = ["elusive-target"] },
   { replaces = "Quivering palm", feature = "quivering-palm", by = ["volley-spell"] },
+  { replaces = "Bonus feats", feature = "bonus-feat", by = ["bonus-feat"] },
 ]
 +++
 

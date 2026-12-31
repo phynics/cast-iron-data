@@ -16,6 +16,9 @@ group = "rage-power"
 ability_type = "Su"
 +++
 
+Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of
+blood rage powers. A barbarian of any level can take a lesser blood rage power.
+
 While raging, the barbarian gains two [claw attacks](ref/umr/natural-attacks). These attacks are
 considered primary attacks and are made at the barbarian's full base attack bonus. They deal 1d6
 points of slashing damage for Medium creatures (1d4 if Small) plus her Strength modifier.

@@ -23,7 +23,8 @@ treasure hoards, or they have to scavenge from the bodies of fallen foes in orde
 themselves.
 
 The following rules allow you to introduce piecemeal armor into your campaign. All of the armors
-presented are separated into three different and distinct sections or pieces: arms, legs, and torso.
+presented in this book, the _Core Rulebook_, and the _Advanced Player's Guide_ are separated into
+three different and distinct sections or pieces: arms, legs, and torso.
 
 ::: entry-link
 target = "ref/rule/armor-pieces-and-armor-suits"

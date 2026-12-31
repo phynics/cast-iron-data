@@ -34,7 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
-summary = { text = "You and an ally gain attack and AC bonuses.", publication = "ultimate-magic", page = "200" }
+summary = { text = "You and an ally share the better initiative and attack rolls; joint spells give -2 on saves.", written = true }
 +++
 
 ::: statblock

@@ -16,6 +16,9 @@ group = "rage-power"
 ability_type = "Su"
 +++
 
+Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of
+blood rage powers. A barbarian of any level can take a lesser blood rage power.
+
 While raging, each time the barbarian confirms a critical hit, the target must succeed at a Will
 saving throw (DC = 10 + 1/2 the barbarian's level + her Constitution modifier) or be
 [confused](ref/misc/confused) for one round. This is a mind-affecting compulsion effect.

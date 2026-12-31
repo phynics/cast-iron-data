@@ -25,9 +25,8 @@ features = [
   { anchor = "bonus-feat", level = 9 },
 ]
 trades = [
-  { replaces = "Woodland stride", feature = "woodland-stride", by = ["totem-transformation"] },
   { replaces = "A thousand faces", feature = "a-thousand-faces", by = ["totemic-summons"] },
-  { replaces = "Wild shape", feature = "wild-shape", by = ["wild-shape"] },
+  { alters = "Wild shape", feature = "wild-shape", by = ["wild-shape"] },
   { alters = "Nature bond", feature = "nature-bond", by = ["nature-bond"] },
   { alters = "Wild empathy", feature = "wild-empathy", by = ["wild-empathy"] },
   { replaces = "Venom immunity", feature = "venom-immunity", by = ["bonus-feat"] },
@@ -73,7 +72,7 @@ druid level + 2. She can use wild shape to take the form of a Medium eagle (as a
 [eagle](ref/monster/eagle) with the [giant](ref/template/giant) creature simple template) or a Huge
 roc (as a Gargantuan [roc](ref/monster/roc) with the [young](ref/template/young) creature simple
 template). The abilities of the assumed form are determined by the _beast shape_ spell that her wild
-shape functions as at her effective druid level. This ability replaces wild shape.
+shape functions as at her effective druid level.
 
 ## Bonus Feat {#bonus-feat}
 

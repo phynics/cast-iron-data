@@ -15,18 +15,20 @@ page = "168"
 kind = "feat"
 feat_types = ["Metamagic"]
 prerequisites = "Spellcraft 10 ranks."
-benefit = "When casting a selective spell with an area effect and a duration of instantaneous, you can choose a number of targets in the area equal to the ability score modifier used to determine bonus spells of the same type (Charisma for antipaladins, bards, bloodragers, mediums, mesmerists, oracles, paladins, skalds, sorcerers, and summoners; Intelligence for arcanists, occultists, psychics, witches, and wizards; Wisdom for adepts, clerics, druids, hunters, inquisitors, rangers, shamans, spiritualists, and warpriests). These targets are excluded from the effects of your spell. A selective spell uses up a spell slot one level higher than the spell's actual level."
+benefit = "When casting a selective spell with an area effect and a duration of instantaneous, you can choose a number of targets in the area equal to the ability score modifier used to determine bonus spells of the same type (Charisma for bards, oracles, paladins, sorcerers, and summoners; Intelligence for witches and wizards; Wisdom for clerics, druids, inquisitors, and rangers). These targets are excluded from the effects of your spell. A selective spell uses up a spell slot one level higher than the spell's actual level."
 +++
 
 Your allies need not fear friendly fire.\
 **Prerequisites:** Spellcraft 10 ranks.\
 **Benefit:** When casting a selective spell with an area effect and a duration of instantaneous, you
 can choose a number of targets in the area equal to the ability score modifier used to determine
-bonus spells of the same type (Charisma for antipaladins, bards, bloodragers, mediums, mesmerists,
-oracles, paladins, skalds, sorcerers, and summoners; Intelligence for arcanists, occultists,
-psychics, witches, and wizards; Wisdom for adepts, clerics, druids, hunters, inquisitors, rangers,
-shamans, spiritualists, and warpriests). These targets are excluded from the effects of your spell.
-A selective spell uses up a spell slot one level higher than the spell's actual level.
+bonus spells of the same type (Charisma for bards, oracles, paladins, sorcerers, and summoners;
+Intelligence for witches and wizards; Wisdom for clerics, druids, inquisitors, and rangers). These
+targets are excluded from the effects of your spell. A selective spell uses up a spell slot one
+level higher than the spell's actual level.
 
 Spells that do not have an area of effect or a duration of instantaneous do not benefit from this
 feat.
+
+**Later classes.** This list names the classes of the _Core Rulebook_ and the _Advanced Player's
+Guide_. A class of a later book uses the ability score that determines its bonus spells.

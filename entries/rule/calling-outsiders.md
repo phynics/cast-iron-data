@@ -22,7 +22,7 @@ controls without requiring binding). However, none of these necessarily bind the
 caster's needs, and a wise spellcaster augments the summoning with additional encouragement, usually
 in the form of gifts or bargains.
 
-### Divine Casters
+### Clerics and Oracles
 
 Clerics and oracles find the job of summoning and binding outsiders much easier than arcane
 spellcasters do. A cleric calls upon her deity to send a like-minded creature by way of one of the
@@ -36,7 +36,7 @@ a minimum of 100 gp worth of goods or services, sometimes extending into the tho
 sometimes the ally simply refuses the cleric's binding if the job is too dangerous or beneath its
 dignity.
 
-### Arcane Casters
+### Wizards, Sorcerers, and Summoners
 
 The arcane method for binding outsiders is more difficult. First, a binder must create a trap, a
 [magic circle](ref/spell/magic-circle) focused inward. Typically the circle is outlined in a

@@ -32,6 +32,7 @@ trades = [
   { replaces = "Armor training 3", feature = "armor-training", levels = [11], by = ["piledriver"] },
   { replaces = "Armor training 4", feature = "armor-training", levels = [15], by = ["greater-power-attack"] },
   { replaces = "Armor mastery", feature = "armor-mastery", by = ["devastating-blow"] },
+  { alters = "Weapon training", feature = "weapon-training", by = ["weapon-training"] },
 ]
 +++
 

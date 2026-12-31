@@ -84,7 +84,8 @@ choosing this talent.
 
 ## Rogue Talents {#rogue-talents}
 
-The following rogue talents complement the eldritch raider archetype: major magic, minor magic,
+The following rogue talents complement the eldritch raider archetype:
+[major magic](ref/talent/major-magic), [minor magic](ref/talent/minor-magic),
 [quick disable](ref/talent/quick-disable), [trap spotter](ref/talent/trap-spotter) (_Core
 Rulebook_); [fast picks](ref/talent/fast-picks) (_Advanced Player's Guide_);
 [black market connections](ref/talent/black-market-connections),
