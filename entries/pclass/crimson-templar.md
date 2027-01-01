@@ -62,6 +62,9 @@ The Crimson Templar's class skills are [Bluff](ref/skill/bluff) (Cha),
 
 The following are the class features of the crimson templar prestige class.
 
+**Weapon and Armor Proficiency:** A crimson templar gains no additional weapon or armor
+proficiencies.
+
 **Fiendish Studies (Ex):** As a move action, a crimson templar can study an outsider with the evil
 subtype he can see. The crimson templar then gains a +2 bonus on Bluff, Disguise, Intimidate,
 Knowledge, Perception, Sense Motive, Stealth, and Survival checks against that outsider, and a +2

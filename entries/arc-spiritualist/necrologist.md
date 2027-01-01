@@ -38,6 +38,7 @@ trades = [
   { alters = "Bonded manifestation", feature = "bonded-manifestation", by = ["bonded-manifestation"] },
   { alters = "Shared consciousness", feature = "shared-consciousness", by = ["shared-consciousness"] },
   { alters = "Share spells", feature = "phantom", power = "share spells", by = ["cling-of-the-grave"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["spells"] },
 ]
 +++
 

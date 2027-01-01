@@ -75,6 +75,9 @@ The Sacred Sentinel's class skills are [Acrobatics](ref/skill/acrobatics) (Dex),
 
 The following are the class features of the sacred sentinel prestige class.
 
+**Weapon and Armor Proficiency:** A sacred sentinel gains no additional weapon or armor
+proficiencies.
+
 **Code of Torag (Su):** A sacred sentinel has dedicated her life to serving as a protective shield
 of Torag, and this is her first and highest calling. Though not all sacred sentinels are paladins,
 they all must follow the paladin's code of [Torag](ref/faith/torag). Cavaliers who become sacred

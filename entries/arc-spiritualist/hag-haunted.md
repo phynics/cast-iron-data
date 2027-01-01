@@ -27,6 +27,7 @@ trades = [
   { replaces = "Spiritual interference", feature = "spiritual-interference", by = ["death-curse"] },
   { replaces = "greater spiritual interference", feature = "greater-spiritual-interference", by = ["death-curse"] },
   { alters = "Phantom", feature = "phantom", by = ["hag-phantom"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["death-curse"] },
 ]
 +++
 

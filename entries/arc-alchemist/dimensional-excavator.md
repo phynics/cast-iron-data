@@ -23,6 +23,7 @@ features = [
 trades = [
   { replaces = "Discovery gained at 4th level", feature = "discovery", levels = [4], by = ["extradimensional-extract"] },
   { alters = "Discovery", feature = "discovery", by = ["extradimensional-extract", "precipitous-discoveries"] },
+  { alters = "Extracts known", feature = "alchemy", power = "formulae", by = ["extradimensional-extract", "precipitous-discoveries"] },
 ]
 +++
 

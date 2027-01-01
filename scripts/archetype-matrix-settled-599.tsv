@@ -6,6 +6,7 @@ ref/arc-alchemist/chirurgeon	extra	Alchemy	Power over Death adds a formula; an a
 ref/arc-alchemist/clone-master	extra	Alchemy	Lesser Simulacrum adds a formula; an addition to a class feature counts as altering it (#786)
 ref/arc-alchemist/crypt-breaker	extra	Bombs	Alkahest Bombs replaces the standard bomb; the row words it differently
 ref/arc-alchemist/crypt-breaker	missing	Alchemist Bomb	same thing in other words: the trade Bombs
+ref/arc-alchemist/dimensional-excavator	extra	Extracts known	Extradimensional Extract adds an extract; an addition to a class feature counts as altering it (#786)
 ref/arc-alchemist/fire-bomber	extra	Alchemy	Fire Body adds a formula; an addition to a class feature counts as altering it (#786)
 ref/arc-alchemist/horticulturist	extra	Alchemy	Seed Extract adds a formula; an addition to a class feature counts as altering it (#786)
 ref/arc-alchemist/preservationist	extra	Alchemy	Bottled Ally adds a formula; an addition to a class feature counts as altering it (#786)
@@ -96,6 +97,7 @@ ref/arc-inquisitor/vampire-hunter	missing	Altered Judgments (Purity, Smiting)	sa
 ref/arc-investigator/dread-investigator	extra	Alchemy	Embalming Fluids adds a formula; an addition to a class feature counts as altering it (#786)
 ref/arc-investigator/dread-investigator	missing	Poison Immunity	same thing in other words: the trade immunity (of poison resistance and immunity)
 ref/arc-investigator/guardian-of-immortality	missing	Poison Immunity	same thing in other words: the trade Immunity to poison
+ref/arc-investigator/ruthless-agent	extra	Alchemy	Concoction of Truth adds a formula; an addition to a class feature counts as altering it (#786)
 ref/arc-kineticist/blightburner	extra	earth's elemental defense	Blightburn Aura replaces it; the row says Flesh of Stone
 ref/arc-kineticist/blightburner	missing	Flesh of Stone	same thing in other words: the trade earth's elemental defense
 ref/arc-kineticist/elemental-annihilator	extra	2nd-, 8th-, 10th-, 14th-, and 18th-level utility wild talents	Bonus Feats replaces these; the row says all utility talents
@@ -108,6 +110,8 @@ ref/arc-kineticist/kinetic-knight	extra	Medium and heavy armor	Elemental Bastion
 ref/arc-kineticist/kinetic-knight	extra	Shields	Elemental Bastion adds the proficiency; an addition to a class feature counts as altering it (#786)
 ref/arc-magus/armored-battlemage	extra	Heavy armor	Its Heavy Armor alters it; the row leaves it out
 ref/arc-magus/armored-battlemage	extra	Medium armor	Its Medium Armor alters it; the row leaves it out
+ref/arc-magus/magic-warrior	extra	Spellbook	Magaambya Spell Access adds spells; an addition to a class feature counts as altering it (#786)
+ref/arc-magus/nature-bonded-magus	extra	Spellbook	Natural Magic adds spells; an addition to a class feature counts as altering it (#786)
 ref/arc-magus/soul-forger	extra	Spell combat	Its Spell Combat section requires the bonded weapon; row omits it
 ref/arc-medium/voice-of-the-void	extra	Spirit surge	Surge of the Void modifies it; the row leaves it out
 ref/arc-monk/disciple-of-wholeness	extra	The ki power gained at 12th level for an unchained monk	Greater Hone Body replaces it; the row lists only chained features
@@ -180,6 +184,7 @@ ref/arc-witch/demon-sworn	extra	grand hex	Cruel Hex says it alters it; the row o
 ref/arc-witch/demon-sworn	extra	major hex	Cruel Hex says it alters it; the row omits it
 ref/arc-witch/havocker	extra	grand hex	Infusion replaces it; the row only says Hexes
 ref/arc-witch/havocker	extra	major hex	Infusion replaces it; the row only says Hexes
+ref/arc-witch/rhetorician	extra	All the spells the witch gains from her patron	Eldritch Glibness replaces the patron spells; the row says Spells
 ref/arc-wizard/scroll-scholar	extra	Diviner's fortune (if a diviner) or hand of the apprentice (if a universalist)	Diligent Student replaces it; the row names it in other words
 ref/arc-wizard/scroll-scholar	missing	Diviner's Fortune (diviner) or Hand of the Apprentice (universalist)	same thing in other words: the trade with the same two names
 ref/arc-wizard/undead-master	extra	Spellbook	Reanimator adds a spell; an addition to a class feature counts as altering it (#786)

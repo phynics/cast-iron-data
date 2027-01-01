@@ -41,6 +41,9 @@ extradimensional space is accessible, all other properties of the wayfinder ceas
 including any resonant ioun stone powers. While the extradimensional space is hidden, the smuggler's
 wayfinder emits an aura of faint evocation, as a standard wayfinder.
 
+Unless otherwise noted, a smuggler's wayfinder has the abilities of a basic
+[wayfinder](ref/magic-wondrous/wayfinder) in addition to the other powers and benefits it grants.
+
 ### Construction
 
 ::: statblock

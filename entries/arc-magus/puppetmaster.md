@@ -39,6 +39,7 @@ trades = [
   { alters = "Spell combat", feature = "spell-combat", by = ["puppet-combat"] },
   { alters = "improved spell combat", feature = "improved-spell-combat", by = ["puppet-combat"] },
   { alters = "greater spell combat", feature = "greater-spell-combat", by = ["puppet-combat"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["spells"] },
 ]
 +++
 

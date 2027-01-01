@@ -29,6 +29,7 @@ trades = [
   { replaces = "All increments of inspire competence", feature = "bardic-performance", power = "inspire competence", by = ["song-of-the-wild"] },
   { replaces = "dirge of doom", feature = "bardic-performance", power = "dirge of doom", by = ["song-of-the-wild"] },
   { replaces = "inspire heroics", feature = "bardic-performance", power = "inspire heroics", by = ["song-of-the-wild"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["nature-magic"] },
 ]
 +++
 

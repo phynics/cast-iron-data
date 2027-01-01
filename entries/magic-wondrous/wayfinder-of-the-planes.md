@@ -39,6 +39,9 @@ against the chosen alignment, centered on the wayfinder. Once selected, the alig
 _[magic circle](ref/spell/magic-circle)_ effect can't be changed until the effect recharges the next
 day.
 
+Unless otherwise noted, a wayfinder of the planes has the abilities of a basic
+[wayfinder](ref/magic-wondrous/wayfinder) in addition to the other powers and benefits it grants.
+
 ### Construction
 
 ::: statblock

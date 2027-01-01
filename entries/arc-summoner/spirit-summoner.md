@@ -28,6 +28,7 @@ trades = [
   { replaces = "merge forms", feature = "merge-forms", by = ["hex"] },
   { replaces = "transposition", feature = "transposition", by = ["hex"] },
   { alters = "Eidolon", feature = "eidolon", by = ["eidolon"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["spirit"] },
 ]
 +++
 

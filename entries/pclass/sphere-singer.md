@@ -72,6 +72,8 @@ The Sphere Singer's class skills are [Acrobatics](ref/skill/acrobatics) (Dex),
 
 The following are the class features of the sphere singer prestige class.
 
+**Weapon and Armor Proficiency:** A sphere singer gains no additional weapon or armor proficiencies.
+
 **Graceful Hand (Ex):** The sphere singer gains [Starry Grace](ref/feat/starry-grace) as a bonus
 feat, ignoring its prerequisites.
 

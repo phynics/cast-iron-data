@@ -29,6 +29,8 @@ trades = [
   { replaces = "Oracle's curse", feature = "oracle-s-curse", by = ["tree-bound-curse"] },
   { replaces = "Final revelation", feature = "final-revelation", by = ["tree-soul-revelation"] },
   { alters = "Revelations", feature = "revelation", levels = [1, 11], by = ["transform-wood", "living-steel-dolls"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["living-steel-dolls"] },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

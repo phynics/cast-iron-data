@@ -30,6 +30,7 @@ trades = [
   { replaces = "The phrenic amplifications gained at 1st and 11th levels", feature = "phrenic-amplifications", levels = [1, 11], by = ["nature-s-command"] },
   { replaces = "Telepathic bond", feature = "telepathic-bond", by = ["know-the-land"] },
   { alters = "Telepathy", feature = "telepathy", by = ["wild-mind"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["primal-spells"] },
 ]
 +++
 
