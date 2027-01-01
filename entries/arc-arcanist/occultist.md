@@ -26,6 +26,7 @@ trades = [
   { replaces = "The arcanist exploit gained at 1st level", feature = "arcanist-exploits", levels = [1], by = ["conjurer-s-focus"] },
   { replaces = "The arcanist exploit gained at 7th level", feature = "arcanist-exploits", levels = [7], by = ["planar-contact"] },
   { replaces = "Magical supremacy", feature = "magical-supremacy", by = ["perfect-summoner"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["planar-spells"] },
 ]
 +++
 

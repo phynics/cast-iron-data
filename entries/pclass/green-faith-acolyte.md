@@ -71,7 +71,7 @@ The Green Faith Acolyte's class skills are [Climb](ref/skill/climb) (Str), [Fly]
 |4th|+3|+1|+1|+2|Power over nature, wild link +2|+1 level of divine spellcasting class|
 |5th|+3|+2|+2|+3|Animal covenant, companion bond +3|+1 level of divine spellcasting class|
 |6th|+4|+2|+2|+3|Venom immunity, wild link +3|+1 level of divine spellcasting class|
-|7th|+5|+2|+2|+4|Blighter of abominations, companion link +4|+1 level of divine spellcasting class|
+|7th|+5|+2|+2|+4|Blighter of abominations, companion bond +4|+1 level of divine spellcasting class|
 |8th|+6|+3|+3|+4|Archdruid, wild link +4|+1 level of divine spellcasting class|
 |9th|+6|+3|+3|+5|Companion bond +5, Great Druid, wild link +5|+1 level of divine spellcasting class|
 |10th|+7|+3|+3|+5|Companion bond +6, Grand Druid, longevity, timeless body, wild link +6|+1 level of divine spellcasting class|

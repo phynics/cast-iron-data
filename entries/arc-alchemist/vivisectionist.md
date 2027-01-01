@@ -26,6 +26,7 @@ features = [
 ]
 trades = [
   { replaces = "Bomb", feature = "bomb", by = ["sneak-attack"] },
+  { alters = "Alchemy", feature = "alchemy", power = "formulae", by = ["torturer-s-eye", "torturous-transformation"] },
 ]
 +++
 

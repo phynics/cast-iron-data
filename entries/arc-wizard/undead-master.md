@@ -31,6 +31,7 @@ trades = [
   { alters = "Arcane school", feature = "arcane-school", by = ["necromantic-focus"] },
   { alters = "alignment", feature = "alignment", by = ["necromantic-focus"] },
   { alters = "Arcane bond", feature = "arcane-bond", by = ["corpse-bond"] },
+  { alters = "Spellbook", feature = "spellbooks", by = ["reanimator"] },
 ]
 +++
 

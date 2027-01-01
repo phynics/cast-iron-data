@@ -56,7 +56,7 @@ The Esoteric Knight's class skills are [Appraise](ref/skill/appraise) (Int),
 |1st|+1|+1|+0|+1|Martial esoterica|—|
 |2nd|+2|+1|+1|+1|Psychic esoterica|+1 level of existing class|
 |3rd|+3|+2|+1|+2|Martial esoterica|—|
-|4th|+4|+2|+1|+2|Physic esoterica|+1 level of existing class|
+|4th|+4|+2|+1|+2|Psychic esoterica|+1 level of existing class|
 |5th|+5|+3|+2|+3|Martial esoterica|—|
 |6th|+6|+3|+2|+3|Psychic esoterica|+1 level of existing class|
 |7th|+7|+4|+2|+4|Martial esoterica|—|

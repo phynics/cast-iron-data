@@ -32,6 +32,7 @@ trades = [
   { replaces = "Swift tracker", feature = "swift-tracker", by = ["shark-sense"] },
   { replaces = "Master hunter", feature = "master-hunter", by = ["killer-of-the-deep"] },
   { alters = "Weapon and armor proficiencies", feature = "weapon-and-armor-proficiencies" },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["ocean-s-blessing"] },
 ]
 +++
 

@@ -81,13 +81,13 @@ martial weapons, and light armor, but not with shields. A Red Mantis assassin ca
 assassin spells while wearing light armor without incurring the normal arcane spell failure.
 
 **Spells:** A Red Mantis assassin casts illusion and transmutation arcane spells drawn from the
-sorcerer and wizard spell lists and compiled here. She can cast any spell she knows without
-preparing it ahead of time. To cast a spell, she must have a Charisma score of at least 10 + the
-spell's level, and her bonus spells are based on Charisma. Saving throws against these spells have a
-DC of 10 + the spell's level + the caster's Charisma modifier (if any). At each Red Mantis assassin
-level, she gains one or more new spells as indicated on the table above. At 4th, 6th, 8th, and 10th
-level, she can learn a new spell in place of one she already knows, provided the new spell is of the
-same level as the one she is replacing.
+sorcerer and wizard spell lists. She can cast any spell she knows without preparing it ahead of
+time. To cast a spell, she must have a Charisma score of at least 10 + the spell's level, and her
+bonus spells are based on Charisma. Saving throws against these spells have a DC of 10 + the spell's
+level + the caster's Charisma modifier (if any). At each Red Mantis assassin level, she gains one or
+more new spells as indicated on the table above. At 4th, 6th, 8th, and 10th level, she can learn a
+new spell in place of one she already knows, provided the new spell is of the same level as the one
+she is replacing.
 
 As she gains levels, a small number of additional spells that are not otherwise available to her are
 added to her list. She does not automatically learn these spells when they become available - they

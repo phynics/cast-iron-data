@@ -43,6 +43,17 @@ vessel.
 This is an ex-class archetype and can be taken by a character immediately upon becoming an
 ex-cleric.
 
+An ex-cleric can take this archetype regardless of character level; it replaces some or all of the
+lost class abilities. If another archetype the character had before she became an ex-cleric replaces
+the same ability as this one, she loses the old archetype in favor of this one; otherwise, she can
+retain both archetypes as normal. A channeler of the unknown can gain further levels in the cleric
+class, even though becoming an ex-cleric normally prohibits further advancement in the class.
+
+To recant her failings, a channeler of the unknown must atone both for her initial fall and for
+further straying from the path. She must be the target of two _[atonement](ref/spell/atonement)_
+spells or a similar effect to regain her lost class features. Upon doing so, she immediately loses
+this archetype and regains her original class (and archetype, if she had one).
+
 ## Weapon and Armor Proficiency {#weapon-and-armor-proficiency}
 
 A channeler of the unknown loses proficiency with her deity's favored weapon. She instead gains

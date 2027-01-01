@@ -32,6 +32,7 @@ trades = [
   { alters = "Painful stare", feature = "painful-stare", by = ["dreams-of-pain"] },
   { alters = "Mesmerist tricks", feature = "mesmerist-tricks", by = ["somnomancer"] },
   { alters = "Touch treatment", feature = "touch-treatment", by = ["touch-of-night"] },
+  { alters = "Spells known", feature = "spells", power = "spell list", by = ["somnomancer"] },
 ]
 +++
 

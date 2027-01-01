@@ -32,6 +32,7 @@ trades = [
   { replaces = "Poison use", feature = "poison-use", by = ["precise-bombs"] },
   { replaces = "Swift poisoning", feature = "swift-poisoning", by = ["directed-blast"] },
   { replaces = "Poison immunity", feature = "poison-resistance", levels = [10], by = ["staggering-blast"] },
+  { alters = "Weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons", by = ["martial-weapon-proficiency"] },
 ]
 +++
 

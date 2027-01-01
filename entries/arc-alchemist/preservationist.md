@@ -32,6 +32,7 @@ trades = [
   { replaces = "Poison immunity", feature = "poison-resistance", levels = [10], by = ["bottled-ally-iv"] },
   { replaces = "Persistent mutagen", feature = "persistent-mutagen", by = ["bottled-ally-v"] },
   { replaces = "18th-level discovery", feature = "discovery", levels = [18], by = ["bottled-ally-vi"] },
+  { alters = "Alchemy", feature = "alchemy", power = "formulae", by = ["bottled-ally-i", "bottled-ally-ii", "bottled-ally-iii", "bottled-ally-iv", "bottled-ally-v", "bottled-ally-vi"] },
 ]
 +++
 

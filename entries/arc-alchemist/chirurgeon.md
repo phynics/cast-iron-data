@@ -25,6 +25,7 @@ trades = [
   { replaces = "Poison use", feature = "poison-use", by = ["infused-curative"] },
   { replaces = "Poison resistance +4", feature = "poison-resistance", levels = [5], by = ["anaesthetic"] },
   { replaces = "Poison immunity", feature = "poison-resistance", levels = [10], by = ["power-over-death"] },
+  { alters = "Alchemy", feature = "alchemy", power = "formulae", by = ["power-over-death"] },
 ]
 +++
 

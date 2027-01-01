@@ -59,6 +59,8 @@ The Brewkeeper's class skills are [Acrobatics](ref/skill/acrobatics) (Dex), [Blu
 
 These are the class features of the brewkeeper prestige class.
 
+**Weapon and Armor Proficiency:** A brewkeeper gains no additional weapon or armor proficiencies.
+
 **Spells per Day:** A brewkeeper who has [alchemist](ref/class/alchemist) levels can choose
 alchemist as the class to enhance with this ability, increasing her alchemist extracts per day.
 

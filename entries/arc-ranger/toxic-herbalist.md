@@ -31,6 +31,7 @@ trades = [
   { replaces = "Swift tracker", feature = "swift-tracker", by = ["grim-harvest"] },
   { replaces = "Quarry", feature = "quarry", by = ["potent-venom"] },
   { replaces = "Improved quarry", feature = "improved-quarry", by = ["poisonous-reaper"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["sudden-onset"] },
 ]
 +++
 

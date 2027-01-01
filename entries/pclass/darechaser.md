@@ -64,6 +64,8 @@ The Darechaser's class skills are [Acrobatics](ref/skill/acrobatics) (Dex), [Cli
 
 Below are the class features of the darechaser prestige class.
 
+**Weapon and Armor Proficiency:** A darechaser gains no additional weapon or armor proficiencies.
+
 **Adrenaline Rush (Ex):** A darechaser can call upon her inner reserves of strength and speed as a
 free action to overcome otherwise insurmountable obstacles. A darechaser can harness this energy for
 a number of rounds per day equal to 4 + her Constitution modifier. At each level after 1st, she can

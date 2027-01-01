@@ -56,8 +56,8 @@ This ability replaces stern gaze.
 
 At 2nd level, an abolisher can use _[detect aberration](ref/spell/detect-aberration)_ at will. When
 she hits a creature with a weapon attack, she automatically knows if the creature is an aberration
-or not. At 5th level, she can activate her [bane](ref/spell/bane) ability as an immediate action
-after she hits an aberration but before damage is rolled.
+or not. At 5th level, she can activate her [bane](ref/class/inquisitor#bane) ability as an immediate
+action after she hits an aberration but before damage is rolled.
 
 This ability replaces detect alignment and alters bane.
 

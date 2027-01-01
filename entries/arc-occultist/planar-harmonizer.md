@@ -31,6 +31,7 @@ trades = [
   { alters = "Implements", feature = "implements", by = ["conductor"] },
   { alters = "implement mastery", feature = "implement-mastery", by = ["conductor"] },
   { alters = "Magic circles", feature = "magic-circles", by = ["outside-messenger"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["conductor"] },
 ]
 +++
 

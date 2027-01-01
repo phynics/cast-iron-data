@@ -24,6 +24,7 @@ features = [
 ]
 trades = [
   { replaces = "Spell recall", feature = "spell-recall", by = ["hex-magus"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["spells"] },
 ]
 +++
 

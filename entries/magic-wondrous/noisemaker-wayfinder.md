@@ -50,6 +50,9 @@ gives her a +2 circumstance bonus on such saves. Other sleeping creatures within
 the wayfinder wake up from normal sleep, but not magical sleep. The bearer of a noisemaker wayfinder
 may disable its audible alarm function at will by pressing down on the compass needle.
 
+Unless otherwise noted, a noisemaker wayfinder has the abilities of a basic
+[wayfinder](ref/magic-wondrous/wayfinder) in addition to the other powers and benefits it grants.
+
 ### Construction
 
 ::: statblock

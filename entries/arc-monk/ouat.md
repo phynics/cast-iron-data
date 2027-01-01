@@ -31,6 +31,7 @@ trades = [
   { replaces = "stonecunning", by = ["spurn-tradition"] },
   { replaces = "Weapon familiarity racial traits", by = ["spurn-tradition"] },
   { replaces = "Wholeness of body", feature = "wholeness-of-body", by = ["know-the-unseen-disciples"] },
+  { alters = "Weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons", by = ["spurn-tradition"] },
 ]
 +++
 

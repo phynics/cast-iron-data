@@ -83,8 +83,8 @@ and shields. This ability alters magic item skill.
 
 ## Battle Reading {#battle-reading}
 
-At 2nd level, a battle host can use [object reading](ref/spell/object-reading) on only weapons,
-armor, and shields. This ability alters object reading.
+At 2nd level, a battle host can use [object reading](ref/class/occultist#object-reading) on only
+weapons, armor, and shields. This ability alters object reading.
 
 ## Bonus Feats {#bonus-feats}
 

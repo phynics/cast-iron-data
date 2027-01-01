@@ -40,6 +40,17 @@ their newly embraced sins.
 
 This is an ex-class archetype and can be taken by a character immediately upon becoming an ex-monk.
 
+An ex-monk can take this archetype regardless of character level; it replaces some or all of the
+lost class abilities. If another archetype the character had before he became an ex-monk replaces
+the same ability as this one, he loses the old archetype in favor of this one; otherwise, he can
+retain both archetypes as normal. A sin monk can gain further levels in the monk class, even though
+becoming an ex-monk normally prohibits further advancement in the class.
+
+To recant his failings, a sin monk must atone both for his initial fall and for further straying
+from the path. He must be the target of two _[atonement](ref/spell/atonement)_ spells or a similar
+effect to regain his lost class features. Upon doing so, he immediately loses this archetype and
+regains his original class (and archetype, if he had one).
+
 ## Well of Sin (Su) {#well-of-sin}
 
 At 4th level, a sin monk gains a pool of sin points, representing energy he has gained from

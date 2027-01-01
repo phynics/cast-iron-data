@@ -34,6 +34,7 @@ trades = [
   { replaces = "a thousand faces", feature = "a-thousand-faces", by = ["augmented-form"] },
   { replaces = "timeless body", feature = "timeless-body", by = ["augmented-form"] },
   { replaces = "Wildshape (at will)", feature = "wild-shape", levels = [20], by = ["true-naga"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["aspirant-s-bond"] },
 ]
 +++
 

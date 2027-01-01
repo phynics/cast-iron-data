@@ -33,6 +33,7 @@ trades = [
   { replaces = "Solo tactics", feature = "solo-tactics", by = ["feywatcher"] },
   { replaces = "All teamwork feats", feature = "teamwork-feat", by = ["magic-of-the-eldest"] },
   { alters = "Domain", feature = "domain", by = ["deity"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["magic-of-the-eldest"] },
 ]
 +++
 

@@ -34,6 +34,8 @@ trades = [
   { replaces = "Greater spell access", feature = "greater-spell-access", by = ["magaambya-spell-access"] },
   { alters = "Improved spell combat", feature = "improved-spell-combat", by = ["nameless-anonymity"] },
   { alters = "Class skills", feature = "class-skills" },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["magaambya-spell-access"] },
+  { alters = "Spellbook", feature = "spellbooks", by = ["magaambya-spell-access"] },
 ]
 +++
 

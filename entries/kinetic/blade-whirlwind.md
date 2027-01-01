@@ -32,4 +32,4 @@ group = "kineticist-wild-talent"
 You create a _kinetic blade_ and swing it in an arc around you, making a single attack against all
 foes within reach as if with _kinetic blade._ If the result is a critical threat, roll to confirm
 the critical hit against only the first target you hit. The _blade_ vanishes instantly after the
-_[whirlwind](ref/spell/whirlwind)._
+whirlwind.

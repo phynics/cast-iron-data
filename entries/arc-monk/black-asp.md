@@ -51,9 +51,9 @@ of the following forbidden ki powers.
 
 ### Black Asp Venom (Su) {#black-asp-venom}
 
-As a swift action, a black asp with this ki power can [poison](ref/spell/poison) his unarmed strike
-or a weapon in his hand. The poison lasts for 1 minute or until expended. A creature damaged by the
-poisoned weapon is affected as per the _poison_ spell. The save DC is equal to 10 + 1/2 the black
+As a swift action, a black asp with this ki power can poison his unarmed strike or a weapon in his
+hand. The poison lasts for 1 minute or until expended. A creature damaged by the poisoned weapon is
+affected as per the _[poison](ref/spell/poison)_ spell. The save DC is equal to 10 + 1/2 the black
 asp's monk level + his Wisdom modifier. Each use of this ability costs 2 ki points. A black asp must
 be at least 12th level before selecting this ki power.
 

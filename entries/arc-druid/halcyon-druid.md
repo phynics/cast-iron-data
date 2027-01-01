@@ -37,6 +37,7 @@ trades = [
   { replaces = "Resist nature's lure", feature = "resist-nature-s-lure", by = ["resist-fiendish-influence"] },
   { replaces = "A thousand faces", feature = "a-thousand-faces", by = ["embody-mask"] },
   { alters = "Class skills", feature = "class-skills", by = ["magaambya-trained"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["spontaneous-casting", "natural-arcana"] },
 ]
 +++
 

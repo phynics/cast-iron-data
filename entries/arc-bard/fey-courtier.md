@@ -31,6 +31,7 @@ trades = [
   { replaces = "Inspire heroics", feature = "bardic-performance", power = "inspire heroics", by = ["stone-dance"] },
   { replaces = "Versatile performance", feature = "versatile-performance", by = ["fey-contacts"] },
   { replaces = "Inspire competence", feature = "bardic-performance", power = "inspire competence", by = ["summon-fey-allies"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["summon-fey-allies"] },
 ]
 +++
 

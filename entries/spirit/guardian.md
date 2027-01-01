@@ -40,8 +40,7 @@ defense, you take a penalty on damage rolls equal to your spirit bonus.
 enemies, but not enemies that are an active threat to you and others); you must keep your body in
 fit physical condition, and you break this taboo every time you drop below half your maximum hit
 points; you must speak no words and use no abilities with the sonic descriptor, and you break this
-taboo if you become [enraged](ref/spell/rage), [frightened](ref/misc/frightened), or
-[panicked](ref/misc/panicked).
+taboo if you become enraged, [frightened](ref/misc/frightened), or [panicked](ref/misc/panicked).
 
 ### Lesser Spirit Power
 

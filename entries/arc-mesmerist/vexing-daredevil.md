@@ -27,6 +27,7 @@ trades = [
   { replaces = "Bold stare", feature = "bold-stare", by = ["dazzling-feint"] },
   { replaces = "Glib lie", feature = "glib-lie", by = ["shimmering-body"] },
   { alters = "Class skills", feature = "class-skills" },
+  { alters = "Weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons", by = ["martial-weapon-proficiency"] },
 ]
 +++
 

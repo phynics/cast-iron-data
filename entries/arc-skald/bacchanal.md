@@ -27,6 +27,7 @@ trades = [
   { replaces = "Versatile performance", feature = "versatile-performance", by = ["drunken-dancer"] },
   { replaces = "Song of marching", feature = "song-of-marching", by = ["song-of-urging"] },
   { replaces = "Dirge of doom", feature = "dirge-of-doom", by = ["maddening-dance"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["fermented-fruit"] },
 ]
 +++
 

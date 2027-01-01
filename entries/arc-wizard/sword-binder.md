@@ -29,6 +29,7 @@ trades = [
   { replaces = "bonus school spell slots", feature = "arcane-school", power = "school spell slots", by = ["sword-of-the-mage"] },
   { replaces = "10th-level bonus feat", feature = "bonus-feats", levels = [10], by = ["telekinetic-sword"] },
   { alters = "Arcane bond", feature = "arcane-bond", by = ["arcane-bond"] },
+  { alters = "Proficiency", feature = "weapon-and-armor-proficiencies", power = "weapons", by = ["arcane-bond"] },
 ]
 +++
 

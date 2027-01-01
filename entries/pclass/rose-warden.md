@@ -63,6 +63,8 @@ and [Stealth](ref/skill/stealth) (Dex).
 
 The following are the class features of the rose warden prestige class.
 
+**Weapon and Armor Proficiency:** A rose warden gains no additional weapon or armor proficiencies.
+
 **Anonymity (Ex):** A rose warden gains a bonus equal to her class level on any Bluff and Disguise
 checks to conceal her true identity.
 

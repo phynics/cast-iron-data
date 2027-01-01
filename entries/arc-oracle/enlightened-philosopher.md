@@ -26,6 +26,7 @@ trades = [
   { replaces = "Mystery bonus spells at these levels", feature = "mystery", levels = [4, 6, 8, 10, 12, 14, 16, 18], power = "bonus spells" },
   { replaces = "Final revelation of the oracle's mystery", feature = "final-revelation", by = ["final-revelation"] },
   { alters = "Revelations", feature = "revelation", levels = [7], by = ["mental-acuity"] },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

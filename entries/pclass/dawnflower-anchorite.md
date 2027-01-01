@@ -62,6 +62,9 @@ The Dawnflower Anchorite's class skills are [Climb](ref/skill/climb) (Str), [Fly
 
 The following are the class features of the Dawnflower anchorite prestige class.
 
+**Weapon and Armor Proficiency:** A Dawnflower anchorite gains no additional weapon or armor
+proficiencies.
+
 **Solar Invocation (Su):** A Dawnflower anchorite can harness the sun's life-giving warmth to
 protect the innocent and smite the wicked. At 1st level, he can invoke the sun as a standard action,
 granting him a +1 competence bonus on attack rolls and damage rolls against evil creatures and

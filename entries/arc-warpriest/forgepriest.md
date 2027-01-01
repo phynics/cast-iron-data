@@ -31,6 +31,7 @@ trades = [
   { replaces = "Bonus feat gained at 6th level", feature = "bonus-feats", levels = [6], by = ["heat-of-the-forge"] },
   { alters = "Blessings", feature = "blessings", by = ["blessings"] },
   { alters = "Bonus feats", feature = "bonus-feats" },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["smith-s-spells"] },
 ]
 +++
 

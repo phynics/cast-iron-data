@@ -26,6 +26,7 @@ trades = [
   { replaces = "Additional skills gained from the oracle's mystery", feature = "mystery", power = "class skills" },
   { replaces = "Bonus spells at those levels gained from the oracle's mystery", feature = "mystery", levels = [6, 10, 12, 16, 18], power = "bonus spells" },
   { alters = "Revelations", feature = "revelation", levels = [1], by = ["divining-dance"] },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

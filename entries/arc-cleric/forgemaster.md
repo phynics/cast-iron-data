@@ -30,6 +30,7 @@ features = [
 trades = [
   { replaces = "Channel energy", feature = "channel-energy", by = ["runeforger"] },
   { alters = "Domains", feature = "domains", by = ["artificer"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["steel-spells"] },
 ]
 +++
 

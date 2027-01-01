@@ -29,6 +29,7 @@ trades = [
   { replaces = "transposition", feature = "transposition", by = ["storm-s-wings"] },
   { alters = "Eidolon", feature = "eidolon", by = ["stormy-eidolon"] },
   { alters = "the summoner's summon monster I–IX abilities", feature = "summon-monster-i", by = ["summon-storm-s-fury"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["summon-storm-s-fury"] },
 ]
 +++
 

@@ -29,6 +29,7 @@ trades = [
   { replaces = "Inspire competence", feature = "bardic-performance", power = "inspire competence", by = ["soothing-performance"] },
   { replaces = "Suggestion", feature = "bardic-performance", power = "suggestion", by = ["attract-rats"] },
   { replaces = "Mass suggestion", feature = "bardic-performance", power = "mass suggestion", by = ["summon-nature-s-ally"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["summon-nature-s-ally"] },
 ]
 +++
 

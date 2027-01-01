@@ -98,8 +98,8 @@ them as a living lesson of the crusade's past failures.
 
 **Replacement Power:** You gain Intimidate as a class skill; this replaces the Glory domain's
 increased save DC to resist channel positive energy. The following granted power replaces the divine
-presence power of the Glory domain or the [leadership](ref/feat/leadership) power of the Nobility
-domain.
+presence power of the Glory domain or the [leadership](ref/domain/nobility#leadership) power of the
+Nobility domain.
 
 **Divine Demand (Su):** At 6th level, you can petition your divine patron for far greater power than
 you deserve. Activating this ability is a swift action that you must use as you cast a spell that
@@ -141,8 +141,8 @@ defense, and skill checks for 1 round. This is a language-dependent mind-affecti
 
 **Associated Domain:** Nobility.
 
-**Replacement Power:** The following granted power replaces the [leadership](ref/feat/leadership)
-power of the Nobility domain.
+**Replacement Power:** The following granted power replaces the
+[leadership](ref/domain/nobility#leadership) power of the Nobility domain.
 
 **Sacrificial Bond (Su):** At 8th level, when an ally within 30 feet takes damage from an attack,
 you can, as an immediate action, transfer this damage to yourself. This power also transfers any
@@ -177,4 +177,4 @@ Increase the DC of the saving throw against these feats' effects by 2 as long as
 involved were slain by drowning or killed themselves. If the circumstances of the affected undead's
 creation was linked to romance, increase the save DC by 4 instead.
 
-This replaces the [leadership](ref/feat/leadership) domain power of the Nobility domain.
+This replaces the [leadership](ref/domain/nobility#leadership) domain power of the Nobility domain.

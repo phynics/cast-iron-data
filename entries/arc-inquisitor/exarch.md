@@ -65,7 +65,7 @@ _[menacing](ref/magic-enh/menacing)_ weapon special ability as a swift action, a
 between these properties as a swift action. When using either special ability, her weapon's critical
 threat range doubles against chaotic creatures. This does not stack with
 _[keen edge](ref/spell/keen-edge),_ [Improved Critical](ref/feat/improved-critical), or similar
-effects. This ability otherwise functions as and replaces [bane](ref/spell/bane).
+effects. This ability otherwise functions as and replaces [bane](ref/class/inquisitor#bane).
 
 ## Aura of Repetition (Su) {#aura-of-repetition}
 

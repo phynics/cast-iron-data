@@ -24,6 +24,7 @@ features = [
 trades = [
   { replaces = "Spell recall", feature = "spell-recall", by = ["repel-curse"] },
   { replaces = "Improved spell recall", feature = "improved-spell-recall", by = ["counter-curse"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["repel-curse"] },
 ]
 +++
 

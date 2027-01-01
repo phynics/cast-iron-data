@@ -38,6 +38,7 @@ trades = [
   { alters = "Spellcasting", feature = "spells", by = ["diminished-spellcasting"] },
   { alters = "Spellstrike", feature = "spellstrike", by = ["spellstrike"] },
   { alters = "Spell combat", feature = "spell-combat", by = ["sorcerous-shield", "shielded-spell-combat"] },
+  { alters = "Shield proficiencies", feature = "weapon-and-armor-proficiencies", power = "shields", by = ["sorcerous-shield"] },
 ]
 +++
 

@@ -25,6 +25,7 @@ features = [
 ]
 trades = [
   { alters = "Spirit", feature = "spirit", by = ["luck-magic"] },
+  { alters = "Spirit magic", feature = "spirit-magic", by = ["luck-magic"] },
 ]
 +++
 

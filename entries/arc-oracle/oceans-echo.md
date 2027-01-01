@@ -26,6 +26,7 @@ trades = [
   { replaces = "Additional class skills from her mystery", feature = "mystery", power = "class skills" },
   { replaces = "Mystery bonus spells at these levels", feature = "mystery", levels = [4, 8, 10, 12, 14], power = "bonus spells" },
   { replaces = "Revelations gained at 1st, 3rd, and 15th level", feature = "revelation", levels = [1, 3, 15], by = ["inspiring-song"] },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

@@ -22,6 +22,8 @@ features = [
 trades = [
   { replaces = "Bonus class skills gained from the oracle's mystery", feature = "mystery", power = "class skills" },
   { replaces = "Revelations gained at 3rd, 7th, and 15th levels", feature = "revelation", levels = [3, 7, 15], by = ["bonded-spirit"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["bonded-spirit"] },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

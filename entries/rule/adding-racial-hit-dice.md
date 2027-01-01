@@ -49,7 +49,7 @@ factors into account and adjust your monster accordingly.
 |Higher CR|Lower CR|Hit Point Change|AC Change|Attack Bonus Change|Damage Change|
 | --- | --- | --- | --- | --- | --- |
 |1|Less than 1|5|1|1|2-3|
-|2|1|5|2|1|2-3|
+|2|1|5|2|2|2-3|
 |3|2|10|1|1-2|2-3|
 |4|3|10|2|2|2-3|
 |5|4|15|1|1-2|3-4|

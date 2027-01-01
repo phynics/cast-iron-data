@@ -76,15 +76,15 @@ The Death Slayer's class skills are [Disguise](ref/skill/disguise) (Cha),
 |Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|Special|Spells Per Day|
 | --- | --- | --- | --- | --- | --- | --- |
 |1st|+0|+1|+0|+1|Channel energy 1d6, channel smite, gravegaze|—|
-|2nd|+1|+1|+1|+1|Bonus feat, favored enemy +2|+1 level of existing class|
-|3rd|+2|+2|+1|+2|Channel energy 2d6, swift smite|+1 level of existing class|
-|4th|+3|+2|+1|+2|Infuse sabre 1/day|+1 level of existing class|
-|5th|+3|+3|+2|+3|Bonus feat, channel energy 3d6|+1 level of existing class|
+|2nd|+1|+1|+1|+1|Bonus feat, favored enemy +2|+1 level of existing spellcasting class|
+|3rd|+2|+2|+1|+2|Channel energy 2d6, swift smite|+1 level of existing spellcasting class|
+|4th|+3|+2|+1|+2|Infuse sabre 1/day|+1 level of existing spellcasting class|
+|5th|+3|+3|+2|+3|Bonus feat, channel energy 3d6|+1 level of existing spellcasting class|
 |6th|+4|+3|+2|+3|Deadly conviction, favored enemy +4|—|
-|7th|+5|+4|+2|+4|Channel energy 4d6, infuse sabre 2/day|+1 level of existing class|
-|8th|+6|+4|+3|+4|Bonus feat, undead bane|+1 level of existing class|
-|9th|+6|+5|+3|+5|Channel energy 5d6|+1 level of existing class|
-|10th|+7|+5|+3|+5|Aura of life, infuse sabre 3/day|+1 level of existing class|
+|7th|+5|+4|+2|+4|Channel energy 4d6, infuse sabre 2/day|+1 level of existing spellcasting class|
+|8th|+6|+4|+3|+4|Bonus feat, undead bane|+1 level of existing spellcasting class|
+|9th|+6|+5|+3|+5|Channel energy 5d6|+1 level of existing spellcasting class|
+|10th|+7|+5|+3|+5|Aura of life, infuse sabre 3/day|+1 level of existing spellcasting class|
 
 The following are class features of the death slayer prestige class.
 

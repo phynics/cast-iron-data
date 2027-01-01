@@ -32,6 +32,7 @@ trades = [
   { alters = "etheric tether", feature = "etheric-tether", by = ["drowned-phantom"] },
   { alters = "bonded manifestation", feature = "bonded-manifestation", by = ["drowned-phantom"] },
   { alters = "Class skills", feature = "class-skills" },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["drowned-spells"] },
 ]
 +++
 

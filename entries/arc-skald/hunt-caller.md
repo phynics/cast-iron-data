@@ -29,6 +29,7 @@ trades = [
   { replaces = "rage power gained at 18th level", feature = "rage-powers", levels = [18], by = ["call-of-the-wild"] },
   { replaces = "Spell kenning", feature = "spell-kenning", by = ["wilderness-magic"] },
   { replaces = "Rage power gained at 6th level", feature = "rage-powers", levels = [6], by = ["inspire-scent"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["wilderness-magic"] },
 ]
 +++
 

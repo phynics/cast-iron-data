@@ -108,8 +108,8 @@ to GM discretion. You could, for example, hide a door or passageway, make a tabl
 covered in food, or even create the illusion of a pit. You can't make creatures or objects invisible
 with this power, but you can change the appearance of an object or create an illusion for creatures
 to hide behind. This functions as _[major image](ref/spell/major-image)_, and creatures that
-physically interact with the illusion in any way can attempt a Will save to see through the
-[mirage](ref/spell/mirage). You must be at least 5th level to select this focus power.
+physically interact with the illusion in any way can attempt a Will save to see through the mirage.
+You must be at least 5th level to select this focus power.
 
 ## Shadow Beast (Sp) {#shadow-beast}
 

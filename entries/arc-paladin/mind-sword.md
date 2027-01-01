@@ -28,6 +28,7 @@ trades = [
   { replaces = "Lay on hands", feature = "lay-on-hands", by = ["mind-arsenal"] },
   { replaces = "Mercy", feature = "mercy", by = ["touch-treatment"] },
   { replaces = "Channel positive energy", feature = "channel-positive-energy", by = ["spells"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["spells"] },
 ]
 +++
 

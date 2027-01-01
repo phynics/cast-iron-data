@@ -34,6 +34,7 @@ trades = [
   { alters = "Wild shape", feature = "wild-shape", by = ["wild-shape"] },
   { replaces = "Venom immunity", feature = "venom-immunity", by = ["primal-summons"] },
   { replaces = "A thousand faces", feature = "a-thousand-faces", by = ["primal-summons"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["primal-size"] },
 ]
 +++
 

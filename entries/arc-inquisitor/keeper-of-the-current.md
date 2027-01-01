@@ -60,8 +60,8 @@ This ability alters the inquisitor's spellcasting.
 ## Rudderless Attack (Ex) {#rudderless-attack}
 
 At 5th level, an opponent that takes extra damage from the keeper of the current's
-[bane](ref/spell/bane) or greater bane ability has its swim speed halved for 1d4 rounds. A
-successful Fortitude saving throw (DC = 10 + half the inquisitor's level + her Wisdom modifier)
+[bane](ref/class/inquisitor#bane) or greater bane ability has its swim speed halved for 1d4 rounds.
+A successful Fortitude saving throw (DC = 10 + half the inquisitor's level + her Wisdom modifier)
 negates this effect. If the keeper of the current targets a creature already affected by this
 ability, its swim speed is not further reduced but the duration of the effect is extended by 1d4
 rounds.

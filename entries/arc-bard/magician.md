@@ -37,6 +37,7 @@ trades = [
   { replaces = "Versatile performance", feature = "versatile-performance", by = ["expanded-repertoire"] },
   { replaces = "Lore master", feature = "lore-master", by = ["arcane-bond"] },
   { replaces = "Jack of all trades", feature = "jack-of-all-trades", by = ["wand-mastery"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["expanded-repertoire"] },
 ]
 +++
 

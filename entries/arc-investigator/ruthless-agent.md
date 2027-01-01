@@ -32,6 +32,7 @@ trades = [
   { replaces = "Investigator talents gained at 11th and 17th levels", feature = "investigator-talent", levels = [11, 17], by = ["compel-obedience"] },
   { alters = "Inspiration", feature = "inspiration", by = ["inspiration"] },
   { alters = "Alignment", feature = "alignment" },
+  { alters = "Alchemy", feature = "alchemy", power = "formulae", by = ["concoction-of-truth"] },
 ]
 +++
 

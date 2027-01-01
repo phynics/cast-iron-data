@@ -36,6 +36,7 @@ trades = [
   { alters = "Bonus spells granted by the oracle's mystery", feature = "mystery", power = "bonus spells" },
   { alters = "Oracle's curse", feature = "oracle-s-curse", by = ["oracle-s-curse"] },
   { alters = "Revelations", feature = "revelation", by = ["prescience"] },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 

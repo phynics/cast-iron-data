@@ -25,6 +25,7 @@ trades = [
   { alters = "Class skills", feature = "class-skills" },
   { replaces = "Teamwork feats", feature = "teamwork-feat", by = ["domain"] },
   { replaces = "Hunter tactics", feature = "hunter-tactics", by = ["otherworldly-companion"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["domain"] },
 ]
 +++
 

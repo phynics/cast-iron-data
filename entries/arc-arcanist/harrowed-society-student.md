@@ -30,6 +30,7 @@ trades = [
   { replaces = "The 1st-level arcanist exploit", feature = "arcanist-exploits", levels = [1], by = ["psychic-reader"] },
   { replaces = "Consume spells", feature = "consume-spells", by = ["harrow-reservoir"] },
   { replaces = "The 9th-level arcanist exploit", feature = "arcanist-exploits", levels = [9], by = ["trump-card"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["divine-the-mysteries"] },
 ]
 +++
 

@@ -35,6 +35,8 @@ trades = [
   { alters = "infusions", feature = "infusion", by = ["elemental-blade"] },
   { alters = "Elemental defense", feature = "elemental-defense", by = ["elemental-bastion"] },
   { alters = "Class skills", feature = "class-skills", by = ["courtly"] },
+  { alters = "Medium and heavy armor", feature = "weapon-and-armor-proficiencies", power = "armor", by = ["elemental-bastion"] },
+  { alters = "Shields", feature = "weapon-and-armor-proficiencies", power = "shields", by = ["elemental-bastion"] },
 ]
 +++
 

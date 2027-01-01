@@ -57,7 +57,7 @@ spell from each jin's non-elemental school.
 
 A jin in its natural form has the base statistics of a Small elemental of the chosen type with the
 [young](ref/template/young) simple template and without the air mastery, burn, drench, earth glide,
-earth mastery, vortex, water mastery, or [whirlwind](ref/spell/whirlwind) abilities.
+earth mastery, vortex, water mastery, or [whirlwind](ref/umr/whirlwind) abilities.
 
 At 20th level, a sha'ir selects one of her jin and chooses one of its two schools instead of
 selecting an implement for implement mastery.
@@ -76,7 +76,7 @@ higher. At 4th level, a sha'ir can concentrate for 1 full round and expend 1 poi
 stored in a jin to grant that jin all the statistics of a Small elemental of its type for 1 round
 per occultist level (this includes gaining any of the following abilities, if applicable: air
 mastery, burn, drench, earth glide, earth mastery, vortex, water mastery, and
-[whirlwind](ref/spell/whirlwind)). At 8th level, she can instead expend 2 points of mental focus to
+[whirlwind](ref/umr/whirlwind)). At 8th level, she can instead expend 2 points of mental focus to
 give one of her jin all the statistics of a Medium elemental. At 10th level, the cost of giving a
 jin the statistics of a Medium elemental decreases to 1 point of mental focus, and the sha'ir can
 give a jin all the statistics of a Large elemental for 2 points of mental focus. At 12th level, the

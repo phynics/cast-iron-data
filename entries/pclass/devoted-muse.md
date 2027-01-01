@@ -64,6 +64,8 @@ The Devoted Muse's class skills are [Acrobatics](ref/skill/acrobatics) (Dex),
 
 The following are the class features of the devoted muse prestige class.
 
+**Weapon and Armor Proficiency:** A devoted muse gains no additional weapon or armor proficiencies.
+
 **Artful Defense (Ex):** When wearing light or no armor and not using a shield, a devoted muse adds
 1 point of her Charisma bonus (if any) per class level as a dodge bonus to her Armor Class. If she
 is caught flat-footed or otherwise denied her Dexterity bonus, she also loses this bonus.

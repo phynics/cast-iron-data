@@ -25,6 +25,7 @@ trades = [
   { replaces = "Aspect, which is instead gained at 18th level in place of greater aspect", feature = "aspect", by = ["fey-friend"] },
   { alters = "Summon monster", feature = "summon-monster-i", by = ["summon-nature-s-ally"] },
   { alters = "the summoner's eidolon", feature = "eidolon", by = ["plant-eidolon"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["summon-nature-s-ally"] },
 ]
 +++
 

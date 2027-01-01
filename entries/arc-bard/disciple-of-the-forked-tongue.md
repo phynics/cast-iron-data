@@ -28,6 +28,7 @@ trades = [
   { replaces = "Inspire courage", feature = "bardic-performance", power = "inspire courage", by = ["discordant-spiral"] },
   { replaces = "Inspire greatness", feature = "bardic-performance", power = "inspire greatness", by = ["venomous-whispers"] },
   { replaces = "Versatile performance", feature = "versatile-performance", by = ["serpent-of-the-mind"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["serpent-of-the-mind"] },
 ]
 +++
 

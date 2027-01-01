@@ -46,6 +46,9 @@ _[locate creature](ref/spell/locate-creature)_ spell, running water and spells s
 [polymorph](ref/spell/polymorph) fool or otherwise block the effect. A headhunter wayfinder can't
 hold an [ioun stone](ref/magic-wondrous/ioun-stone) and doesn't provide resonant powers.
 
+Unless otherwise noted, a headhunter wayfinder has the abilities of a basic
+[wayfinder](ref/magic-wondrous/wayfinder) in addition to the other powers and benefits it grants.
+
 ### Construction
 
 ::: statblock
