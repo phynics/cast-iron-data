@@ -62,6 +62,9 @@ The Ashavic Dancer's class skills are [Acrobatics](ref/skill/acrobatics) (Dex),
 
 The following are the class features of the Ashavic dancer prestige class.
 
+**Weapon and Armor Proficiency:** An Ashavic dancer gains no additional weapon or armor
+proficiencies.
+
 **Ashavic Performance (Su):** An Ashavic dancer can use Perform (dance) to create magical effects,
 as per the bardic performance bard class feature, for a number of rounds per day equal to twice his
 Ashavic dancer level. He can also use rounds of bardic performance gained from bard levels to

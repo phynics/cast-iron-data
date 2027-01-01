@@ -84,9 +84,9 @@ This ability replaces well-versed.
 ## Invoke Vyriavaxus (Ex) {#invoke-vyriavaxus}
 
 Westcrown suffered under the shadow curse for many years, and a brazen deceiver has a tiny piece of
-that [darkness](ref/spell/darkness) lodged in his soul; as his skills increase, he learns to command
-this shadowy power. A brazen deceiver adds the following spells to his bard spells known at the
-listed class levels. At 2nd level, the brazen deceiver adds _[bleed](ref/spell/bleed)_ and
+that darkness lodged in his soul; as his skills increase, he learns to command this shadowy power. A
+brazen deceiver adds the following spells to his bard spells known at the listed class levels. At
+2nd level, the brazen deceiver adds _[bleed](ref/spell/bleed)_ and
 _[touch of fatigue](ref/spell/touch-of-fatigue)_ to his 0-level bard spells known. At 6th level, the
 brazen deceiver adds _darkness_ and _[darkvision](ref/spell/darkvision)_ to his 2nd-level bard
 spells known. At 10th level, he adds _[shadow conjuration](ref/spell/shadow-conjuration)_ and

@@ -32,7 +32,7 @@ trades = [
   { replaces = "Glib lie", feature = "glib-lie", by = ["insidious-emotions"] },
   { alters = "Mesmerist tricks", feature = "mesmerist-tricks", by = ["mental-manipulator"] },
   { alters = "Touch treatment", feature = "touch-treatment", by = ["insidious-hatred"] },
-  { alters = "Spell list", feature = "spells", power = "spell list", by = ["mental-manipulator"] },
+  { alters = "Spells known", feature = "spells", power = "spell list", by = ["mental-manipulator"] },
 ]
 +++
 

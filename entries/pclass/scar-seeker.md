@@ -61,6 +61,8 @@ The Scar Seeker's class skills are [Heal](ref/skill/heal) (Wis), [Intimidate](re
 
 The following are the class features of the scar seeker prestige class.
 
+**Weapon and Armor Proficiency:** A scar seeker gains no additional weapon or armor proficiencies.
+
 **Enduring Scar (Su):** As a scar seeker gains levels, he accumulates scars of supernatural
 significance. He can activate his enduring scars abilities in any combination a number of times per
 day equal to half his class level plus his Charisma modifier. At 1st level and every 2 class levels

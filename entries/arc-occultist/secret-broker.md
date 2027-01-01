@@ -85,8 +85,8 @@ This ability replaces shift focus.
 ## Steal Secret (Sp) {#steal-secret}
 
 At 8th level, a secret broker learns how to steal a secret from an unwilling target. This works as
-her [share memory](ref/spell/share-memory) ability, except it allows her to access memories from
-unwilling targets.
+her [share memory](ref/arc-occultist/secret-broker#share-memory) ability, except it allows her to
+access memories from unwilling targets.
 
 A target that succeeds at its saving throw against a secret broker's steal secret ability is forever
 after immune to that secret broker's steal secret ability.

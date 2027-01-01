@@ -61,6 +61,9 @@ The Heritor Knight's class skills are [Diplomacy](ref/skill/diplomacy) (Cha),
 
 The following are the class features of the heritor knight prestige class.
 
+**Weapon and Armor Proficiency:** A heritor knight gains no additional weapon or armor
+proficiencies.
+
 **Skill and Heart as One (Ex):** If the heritor knight has the weapon training class feature, her
 heritor knight levels stack with her fighter levels for the purpose of that ability. In addition,
 heritor knight levels stack with fighter levels for the purpose of feat prerequisites.

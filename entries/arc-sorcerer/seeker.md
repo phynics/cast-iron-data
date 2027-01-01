@@ -29,7 +29,6 @@ trades = [
   { replaces = "Eschew Materials", feature = "eschew-materials", by = ["tinkering"] },
   { replaces = "3rd-level bloodline power", feature = "bloodline", levels = [3], power = "bloodline power", by = ["seeker-lore"] },
   { replaces = "15th-level bloodline power", feature = "bloodline", levels = [15], power = "bloodline power", by = ["seeker-magic"] },
-  { alters = "Class skills", feature = "class-skills", by = ["tinkering"] },
 ]
 +++
 

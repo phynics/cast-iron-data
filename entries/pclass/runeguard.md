@@ -68,6 +68,8 @@ The Runeguard's class skills are [Appraise](ref/skill/appraise) (Int), [Heal](re
 
 Below are the class features of the runeguard prestige class.
 
+**Weapon and Armor Proficiency:** A runeguard gains no additional weapon or armor proficiencies.
+
 **Rune Magic:** A runeguard adds all spells with "glyph" or "symbol" in its name to his class spell
 list.
 

@@ -62,8 +62,8 @@ edge instead of two. This ability alters spirit.
 ## Object Reading (Su) {#object-reading}
 
 At 3rd level, a relic channeler gains the [occultist's](ref/class/occultist)
-[object reading](ref/spell/object-reading) ability, substituting her medium level for her occultist
-level for this ability. This ability replaces haunt channeler.
+[object reading](ref/class/occultist#object-reading) ability, substituting her medium level for her
+occultist level for this ability. This ability replaces haunt channeler.
 
 ## Apport Relic (Su) {#apport-relic}
 

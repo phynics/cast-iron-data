@@ -59,7 +59,7 @@ The Sphere Singer's class skills are [Acrobatics](ref/skill/acrobatics) (Dex),
 
 |Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|Special|Spells Per Day|
 | --- | --- | --- | --- | --- | --- | --- |
-|1st|+0|+0|+1|+1|Graceful hand, starsong, wanderer's hymm|—|
+|1st|+0|+0|+1|+1|Graceful hand, starsong, wanderer's hymn|—|
 |2nd|+1|+1|+1|+1|Versatile performance|+1 level of existing spellcasting class|
 |3rd|+2|+1|+2|+2|Sweet dreams|+1 level of existing spellcasting class|
 |4th|+3|+1|+2|+2|Wandering dream (dream)|+1 level of existing spellcasting class|

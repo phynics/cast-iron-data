@@ -66,6 +66,8 @@ The Stargazer's class skills are [Acrobatics](ref/skill/acrobatics) (Dex), [Clim
 
 Below are the class features of the stargazer prestige class.
 
+**Weapon and Armor Proficiency:** A stargazer gains no additional weapon or armor proficiencies.
+
 **Guiding Light (Su):** The stargazer gains a [familiar](ref/ability/familiars), treating his
 stargazer level as his wizard level.
 

@@ -36,6 +36,11 @@ granted by your fiend. If you have at least 16 Hit Dice, you also gain the deity
 you have 20 Hit Dice or more, you also gain the deity's third boon. Unless a specific duration or
 number of uses per day is listed, a boon's effects are constant.
 
+Unless otherwise stated, [spell-like](ref/umr/spell-like-abilities) second boons that do not
+duplicate existing spells are treated as 7th-level spell effects, and spell-like third boons are
+treated as 9th-level spell effects. All spell-like abilities gained in this way have a caster level
+equal to your Hit Dice (maximum caster level of 20th).
+
 When you gain boons from Fiendish Obedience, you typically gain that fiend's exalted boons. If you
 take the [Damned Disciple](ref/feat/damned-disciple) or [Damned Soldier](ref/feat/damned-soldier)
 feat, you can choose instead to take a sentinel or evangelist boon as appropriate. Certain prestige

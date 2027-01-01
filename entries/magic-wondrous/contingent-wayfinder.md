@@ -49,6 +49,9 @@ at any time during this period. If the conditions of the contingency effect are 
 week of when they were assigned, the user can change the conditions, though the spell stored in the
 gem can't be changed until it has been cast.
 
+Unless otherwise noted, a contingent wayfinder has the abilities of a basic
+[wayfinder](ref/magic-wondrous/wayfinder) in addition to the other powers and benefits it grants.
+
 ### Construction
 
 ::: statblock

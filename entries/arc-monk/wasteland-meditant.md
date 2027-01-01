@@ -76,9 +76,9 @@ This replaces slow fall.
 
 ## Improved Vigor (Ex) {#improved-vigor}
 
-At 9th level, a wasteland meditant's [vigor](ref/spell/vigor) ability improves. He still takes no
-damage on a successful Fortitude saving throw against attacks, but henceforth he takes only half
-damage on a failed save.
+At 9th level, a wasteland meditant's [vigor](ref/arc-monk/wasteland-meditant#vigor) ability
+improves. He still takes no damage on a successful Fortitude saving throw against attacks, but
+henceforth he takes only half damage on a failed save.
 
 This replaces improved evasion.
 

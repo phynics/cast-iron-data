@@ -42,6 +42,9 @@ _[discern lies](ref/spell/discern-lies)_ for up to 7 rounds (Will DC 16 negates)
 truthseeker wayfinder senses the target creature issue an intentional falsehood, it vibrates just
 enough to be perceptible to the wielder but no one else.
 
+Unless otherwise noted, a truthseeker wayfinder has the abilities of a basic
+[wayfinder](ref/magic-wondrous/wayfinder) in addition to the other powers and benefits it grants.
+
 ### Construction
 
 ::: statblock

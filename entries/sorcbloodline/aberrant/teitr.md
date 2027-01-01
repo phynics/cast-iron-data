@@ -14,5 +14,5 @@ kind = "none"
 +++
 
 Replace Improved Disarm, Improved Grapple, and Improved Unarmed Strike with
-[Greater Disarm](ref/feat/greater-disarm), [Greater Grapple](ref/feat/greater-grapple), and,
+[Greater Disarm](ref/feat/greater-disarm), [Greater Grapple](ref/feat/greater-grapple), and
 [Unarmed Combatant](ref/rule/unarmed-combatant).

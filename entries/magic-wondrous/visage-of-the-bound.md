@@ -39,10 +39,11 @@ the mask immediately releases a bound outsider.
 The wearer cannot use the bound outsider's [spell-like abilities](ref/umr/spell-like-abilities) to
 summon other creatures, and a [summoner](ref/class/summoner) cannot activate a visage of the bound
 while his eidolon is summoned. Effects that extend the duration of a
-_[summon monster](ref/spell/summon-monster)_ spell (such a the [Extend Spell](ref/feat/extend-spell)
-metamagic feat or the [conjurer's](ref/arcaneschool/conjuration) summoner's charm class ability)
-have no effect on the duration of a spell contained by a visage of the bound. Outsiders who are
-opposed to one or more axes of the wearer's alignment cannot be housed within a visage of the bound.
+_[summon monster](ref/spell/summon-monster)_ spell (such as the
+[Extend Spell](ref/feat/extend-spell) metamagic feat or the
+[conjurer's](ref/arcaneschool/conjuration) summoner's charm class ability) have no effect on the
+duration of a spell contained by a visage of the bound. Outsiders who are opposed to one or more
+axes of the wearer's alignment cannot be housed within a visage of the bound.
 
 ### Construction
 

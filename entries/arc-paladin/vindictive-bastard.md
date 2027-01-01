@@ -56,6 +56,18 @@ those who have harmed her or her companions than furthering a distant deity's ca
 This is an ex-class archetype and can be taken by a character immediately upon becoming an
 ex-paladin.
 
+An ex-paladin can take this archetype regardless of character level; it replaces some or all of the
+lost class abilities. If another archetype the character had before she became an ex-paladin
+replaces the same ability as this one, she loses the old archetype in favor of this one; otherwise,
+she can retain both archetypes as normal. A vindictive bastard can gain further levels in the
+paladin class, even though becoming an ex-paladin normally prohibits further advancement in the
+class.
+
+To recant her failings, a vindictive bastard must atone both for her initial fall and for further
+straying from the path. She must be the target of two _[atonement](ref/spell/atonement)_ spells or a
+similar effect to regain her lost class features. Upon doing so, she immediately loses this
+archetype and regains her original class (and archetype, if she had one).
+
 ## No Aura {#no-aura}
 
 A vindictive bastard does not radiate an alignment aura.

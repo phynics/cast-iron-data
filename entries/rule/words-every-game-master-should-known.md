@@ -84,5 +84,5 @@ trauma, tremulous, trigon, trotter, truncate, truss, tumulus, turgid, tyrant, ug
 umbral, undulate, unhallowed, unman, unravel, unspeakable, uproar, usury, utter, vainglory, valgus,
 vapid, vault, vegetal, venerable, vengeance, verdigris, vigilance, violate, viridescent, virus,
 viviparous, voiceless, volition, voluble, vulgar, vulnerable, waif, wan, wangle, warn, watchfulness,
-waxen, wean, wheedle, whorl, widow,, wince, wreath, writhe, xanthous, xenophobia, xiphoid,
-xylograph, xylophagous, yearn, yule, zeal, zealot, zenith, ziggurat, zounds.
+waxen, wean, wheedle, whorl, widow, wince, wreath, writhe, xanthous, xenophobia, xiphoid, xylograph,
+xylophagous, yearn, yule, zeal, zealot, zenith, ziggurat, zounds.

@@ -68,7 +68,7 @@ The Sacred Sentinel's class skills are [Acrobatics](ref/skill/acrobatics) (Dex),
 |4th|+4|+2|+1|+2|Strategic protection (+4/40 feet),|
 |5th|+5|+3|+2|+3|Uncanny dodge|
 |6th|+6|+3|+2|+3|Healing touch (4d8), tempering touch +2|
-|7th|+7|+4|+2|+4|Stragetic protection (+5/50 feet)|
+|7th|+7|+4|+2|+4|Strategic protection (+5/50 feet)|
 |8th|+8|+4|+3|+4|Swift _[shield other](ref/spell/shield-other)_|
 |9th|+9|+5|+3|+5|Healing touch (5d8), tempering touch +3|
 |10th|+10|+5|+3|+5|Strategic protection (+6/60 feet), unyielding|

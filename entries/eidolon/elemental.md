@@ -63,8 +63,7 @@ At 20th level, an air elemental eidolon gains the [whirlwind](ref/umr/whirlwind)
 damage (1d8 for a Large air elemental). Earth elemental eidolons gain the _earth mastery_ ability
 ([_Bestiary_ 122](ref/monster/earth-elemental)) and DR 5/-. Fire elemental eidolons gain the
 [energy attacks](ref/unchevolution/energy-attacks) (fire) evolution and the [burn](ref/umr/burn)
-ability (_Bestiary_ 298). Water elemental eidolons gain the _drench_ and
-_[vortex](ref/spell/vortex)_ abilities ([_Bestiary_ 126](ref/monster/water-elemental)). The
-_[vortex](ref/spell/vortex)_ ability works as the air elemental eidolon's
-_[whirlwind](ref/spell/whirlwind)_ ability (except as noted in the _[vortex](ref/spell/vortex)_
-ability's description).
+ability (_Bestiary_ 298). Water elemental eidolons gain the _drench_ and _vortex_ abilities
+([_Bestiary_ 126](ref/monster/water-elemental)). The _vortex_ ability works as the air elemental
+eidolon's _[whirlwind](ref/umr/whirlwind)_ ability (except as noted in the _vortex_ ability's
+description).

@@ -40,9 +40,8 @@ mothers are especially given to the arts of the arakineticist.
 ## Living Curse {#living-curse}
 
 An arakineticist's curse lives within her, granting her dark powers. She must choose void as her
-primary [element](ref/ability/elements) (see _Pathfinder Player Companion:_
-
-_Occult Origins_) and [negative blast](ref/kinetic/negative-blast) as her first simple blast.
+primary [element](ref/ability/elements) (see _Pathfinder Player Companion: Occult Origins_) and
+[negative blast](ref/kinetic/negative-blast) as her first simple blast.
 
 ## Accursed Shadow (Sp) {#accursed-shadow}
 

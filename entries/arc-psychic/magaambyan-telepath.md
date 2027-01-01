@@ -77,7 +77,8 @@ This replaces _telepathic bond_.
 
 ## Wild Mind (Su) {#wild-mind}
 
-At 17th level, when the Magaambyan telepath gains the [telepathy](ref/spell/telepathy) ability, she
-can also mentally communicate with any animal or plant creature as if it had a language.
+At 17th level, when the Magaambyan telepath gains the [telepathy](ref/class/psychic#telepathy)
+ability, she can also mentally communicate with any animal or plant creature as if it had a
+language.
 
 This alters telepathy.

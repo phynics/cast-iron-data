@@ -25,7 +25,7 @@ features = [
 trades = [
   { replaces = "Bonus skills the ancient lorekeeper gains from her mystery", feature = "mystery", power = "class skills" },
   { replaces = "Bonus spells she would normally gain at these levels from her chosen mystery", feature = "mystery", levels = [4, 6, 8, 10, 12, 14, 16, 18], power = "bonus spells", by = ["elven-arcana"] },
-  { alters = "Class skills", feature = "class-skills", by = ["class-skills"] },
+  { alters = "Class skills", feature = "class-skills" },
 ]
 +++
 
