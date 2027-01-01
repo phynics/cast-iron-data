@@ -28,6 +28,7 @@ trades = [
   { replaces = "Woodland stride", feature = "woodland-stride", by = ["graveyard-stride"] },
   { replaces = "Swift tracker", feature = "swift-tracker", by = ["incorporeal-armament"] },
   { alters = "Favored enemy", feature = "favored-enemy", by = ["undead-exterminator"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["spells"] },
 ]
 +++
 

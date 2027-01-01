@@ -27,6 +27,7 @@ trades = [
   { alters = "Weapon and armor proficiencies", feature = "weapon-and-armor-proficiencies" },
   { alters = "Bloodrage", feature = "bloodrage", by = ["controlled-bloodrage"] },
   { alters = "Class skills", feature = "class-skills" },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["adopted-magic"] },
 ]
 +++
 

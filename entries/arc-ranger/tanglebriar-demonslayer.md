@@ -32,6 +32,7 @@ trades = [
   { replaces = "Endurance", feature = "endurance", by = ["demonologist"] },
   { replaces = "Quarry", feature = "quarry", by = ["fiendish-quarry"] },
   { replaces = "Improved quarry", feature = "improved-quarry", by = ["improved-fiendish-quarry"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["expanded-spell-list"] },
 ]
 +++
 

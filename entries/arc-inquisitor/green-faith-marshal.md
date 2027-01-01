@@ -34,6 +34,7 @@ trades = [
   { replaces = "Discern lies", feature = "discern-lies", by = ["nature-s-ally"] },
   { replaces = "Stalwart", feature = "stalwart", by = ["wild-step"] },
   { alters = "Domain", feature = "domain", by = ["power-of-nature"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["power-of-nature"] },
 ]
 +++
 

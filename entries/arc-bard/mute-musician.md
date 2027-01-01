@@ -37,6 +37,7 @@ trades = [
   { replaces = "Versatile performance", feature = "versatile-performance", by = ["insights-from-beyond"] },
   { replaces = "Well-versed", feature = "well-versed", by = ["dulled-horror"] },
   { replaces = "Jack-of-all-trades", feature = "jack-of-all-trades", by = ["eldritch-caesura"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["insights-from-beyond"] },
 ]
 +++
 

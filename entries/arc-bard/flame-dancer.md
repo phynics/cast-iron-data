@@ -27,6 +27,7 @@ trades = [
   { replaces = "Inspire competence", feature = "bardic-performance", power = "inspire competence", by = ["song-of-the-fiery-gaze"] },
   { replaces = "Suggestion", feature = "bardic-performance", power = "suggestion", by = ["fire-break"] },
   { replaces = "Dirge of doom", feature = "bardic-performance", power = "dirge of doom", by = ["fan-the-flames"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["fan-the-flames"] },
 ]
 +++
 

@@ -23,6 +23,7 @@ features = [
 trades = [
   { alters = "Summon monster", feature = "summon-monster-i", by = ["summon-nature-s-ally"] },
   { alters = "Eidolon", feature = "eidolon", by = ["leshy-eidolon"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["summon-nature-s-ally"] },
 ]
 +++
 

@@ -34,6 +34,7 @@ trades = [
   { replaces = "Persistent mutagen", feature = "persistent-mutagen", by = ["greater-fire-body"] },
   { alters = "Bomb", feature = "bomb", by = ["fire-bombardier"] },
   { alters = "throw anything", feature = "throw-anything", by = ["fire-bombardier"] },
+  { alters = "Alchemy", feature = "alchemy", power = "formulae", by = ["fire-body", "improved-fire-body", "greater-fire-body"] },
 ]
 +++
 

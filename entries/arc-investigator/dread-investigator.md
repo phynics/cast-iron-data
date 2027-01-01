@@ -31,6 +31,7 @@ trades = [
   { alters = "Inspiration", feature = "inspiration", by = ["delayed-inspiration"] },
   { alters = "studied combat", feature = "studied-combat", by = ["delayed-inspiration"] },
   { alters = "studied strike", feature = "studied-strike", by = ["delayed-inspiration"] },
+  { alters = "Alchemy", feature = "alchemy", power = "formulae", by = ["embalming-fluids", "reanimation-fluid"] },
 ]
 +++
 

@@ -30,6 +30,7 @@ trades = [
   { replaces = "Bardic knowledge", feature = "bardic-knowledge", by = ["sea-legs"] },
   { replaces = "Well-versed", feature = "well-versed", by = ["fearless-raider"] },
   { replaces = "Song of marching", feature = "song-of-marching", by = ["glorious-epic"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["wind-whistler"] },
 ]
 +++
 

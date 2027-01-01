@@ -32,6 +32,7 @@ trades = [
   { replaces = "See invisibility", feature = "see-invisibility", by = ["iron-bond"] },
   { replaces = "Call spirit", feature = "call-spirit", by = ["undeniable-bond"] },
   { alters = "Bonded manifestation", feature = "bonded-manifestation", by = ["thanatopic-bonded-manifestation"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["shepherd-to-the-dead"] },
 ]
 +++
 

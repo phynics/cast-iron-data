@@ -28,6 +28,7 @@ trades = [
   { replaces = "Bonus skills from the oracle's mystery", feature = "mystery", power = "class skills", by = ["tinkering"] },
   { replaces = "Revelation gained at 3rd level", feature = "revelation", levels = [3], by = ["seeker-lore"] },
   { replaces = "Revelation gained at 15th level", feature = "revelation", levels = [15], by = ["seeker-magic"] },
+  { alters = "Class skills", feature = "class-skills", by = ["tinkering"] },
 ]
 +++
 

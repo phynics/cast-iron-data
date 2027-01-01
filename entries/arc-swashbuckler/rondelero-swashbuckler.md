@@ -34,6 +34,7 @@ trades = [
   { replaces = "Bleeding wound", feature = "deeds", power = "bleeding wound", by = ["rondelero-chop"] },
   { replaces = "Perfect thrust", feature = "deeds", power = "perfect thrust", by = ["shattering-chop"] },
   { alters = "Charmed life", feature = "charmed-life", by = ["charmed-life"] },
+  { alters = "Weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons", by = ["falcata-emphasis"] },
 ]
 +++
 

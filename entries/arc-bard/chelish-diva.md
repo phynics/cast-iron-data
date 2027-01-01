@@ -33,6 +33,7 @@ trades = [
   { replaces = "Lore master", feature = "lore-master", by = ["costume-proficiency"] },
   { replaces = "Inspire competence", feature = "bardic-performance", power = "inspire competence", by = ["devastating-aria"] },
   { replaces = "Dirge of doom", feature = "bardic-performance", power = "dirge of doom", by = ["scathing-tirade"] },
+  { alters = "Armor proficiencies", feature = "weapon-and-armor-proficiencies", power = "armor", by = ["costume-proficiency"] },
 ]
 +++
 

@@ -35,6 +35,7 @@ trades = [
   { alters = "Phantom", feature = "phantom", by = ["mythmaker"] },
   { alters = "Fused consciousness", feature = "fused-consciousness", by = ["fused-consciousness"] },
   { alters = "Empowered consciousness", feature = "empowered-consciousness", by = ["true-legend"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["masterful-faith"] },
 ]
 +++
 

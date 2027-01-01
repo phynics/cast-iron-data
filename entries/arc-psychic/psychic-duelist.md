@@ -32,6 +32,7 @@ trades = [
   { replaces = "Telepathic bond", feature = "telepathic-bond", by = ["thought-made-real"] },
   { replaces = "Telepathy", feature = "telepathy", by = ["expert-manifester"] },
   { alters = "Phrenic amplifications", feature = "phrenic-amplifications", by = ["reciprocal-defense"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["psychic-duel-acumen"] },
 ]
 +++
 

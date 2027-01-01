@@ -26,6 +26,7 @@ trades = [
   { replaces = "lore master", feature = "lore-master", by = ["fire-music"] },
   { replaces = "Inspire courage", feature = "bardic-performance", power = "inspire courage", by = ["blazing-blades"] },
   { replaces = "Versatile performance", feature = "versatile-performance", by = ["wildfire"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["fire-music"] },
 ]
 +++
 

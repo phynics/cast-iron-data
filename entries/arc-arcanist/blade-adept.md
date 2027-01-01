@@ -24,6 +24,7 @@ features = [
 trades = [
   { replaces = "The arcanist exploits gained at 1st and 9th levels", feature = "arcanist-exploits", levels = [1, 9], by = ["sword-bond"] },
   { replaces = "The arcanist exploit gained at 3rd level", feature = "arcanist-exploits", levels = [3], by = ["sentient-sword"] },
+  { alters = "Weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons", by = ["sword-bond"] },
 ]
 +++
 

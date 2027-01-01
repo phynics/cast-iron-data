@@ -35,6 +35,7 @@ trades = [
   { replaces = "4th-level hex", feature = "hex", levels = [4], by = ["cold-flesh"] },
   { alters = "Familiar", feature = "witch-s-familiar", by = ["familiar"] },
   { alters = "Patron", feature = "patron-spells", power = "patron", by = ["patron"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["cantrips"] },
 ]
 +++
 

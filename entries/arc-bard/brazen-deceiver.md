@@ -33,6 +33,7 @@ trades = [
   { replaces = "Well-versed", feature = "well-versed", by = ["blatant-subtlety"] },
   { replaces = "Versatile performance", feature = "versatile-performance", by = ["invoke-vyriavaxus"] },
   { replaces = "Lore master", feature = "lore-master", by = ["devil-s-tongue"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["invoke-vyriavaxus"] },
 ]
 +++
 

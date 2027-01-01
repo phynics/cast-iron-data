@@ -35,6 +35,7 @@ trades = [
   { replaces = "The discovery gained at 4th level", feature = "discovery", levels = [4], by = ["plant-familiar"] },
   { replaces = "Persistent mutagen", feature = "persistent-mutagen", by = ["fury-of-nature"] },
   { alters = "Bombs", feature = "bomb", by = ["herbal-bombs"] },
+  { alters = "Alchemy", feature = "alchemy", power = "formulae", by = ["seed-extract"] },
 ]
 +++
 

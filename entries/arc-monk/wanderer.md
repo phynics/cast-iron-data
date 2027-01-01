@@ -37,6 +37,7 @@ trades = [
   { replaces = "Wholeness of body", feature = "wholeness-of-body", by = ["wanderer-s-wisdom"] },
   { replaces = "Abundant step", feature = "abundant-step", by = ["disappear-unnoticed"] },
   { replaces = "Diamond soul", feature = "diamond-soul", by = ["free-step"] },
+  { alters = "Weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons", by = ["far-traveler"] },
 ]
 +++
 

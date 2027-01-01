@@ -32,6 +32,7 @@ trades = [
   { replaces = "Aura of justice", feature = "aura-of-justice", by = ["sacred-grove"] },
   { replaces = "Aura of faith", feature = "aura-of-faith", by = ["aura-of-preservation"] },
   { alters = "Class skills", feature = "class-skills" },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["sacred-botany"] },
 ]
 +++
 

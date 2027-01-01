@@ -33,6 +33,7 @@ trades = [
   { replaces = "well-versed", feature = "well-versed" },
   { replaces = "Lore master", feature = "lore-master", by = ["arcane-bond"] },
   { replaces = "Jack of all trades", feature = "jack-of-all-trades", by = ["arcane-armor"] },
+  { alters = "Armor proficiencies", feature = "weapon-and-armor-proficiencies", power = "armor", by = ["arcane-armor"] },
 ]
 +++
 

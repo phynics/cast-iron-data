@@ -31,6 +31,7 @@ trades = [
   { replaces = "Versatile performance selections normally gained at 7th, 12th, and 17th levels", feature = "versatile-performance", levels = [7, 12, 17], by = ["rogue-talents"] },
   { alters = "Raging song", feature = "raging-song", by = ["great-orator"] },
   { alters = "versatile performance", feature = "versatile-performance", by = ["great-orator"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["seed-of-discord"] },
 ]
 +++
 

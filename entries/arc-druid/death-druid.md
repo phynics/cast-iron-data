@@ -29,6 +29,7 @@ trades = [
   { replaces = "wild empathy", feature = "wild-empathy", by = ["soul-magic"] },
   { replaces = "Resist nature's lure", feature = "resist-nature-s-lure", by = ["resist-death-s-call"] },
   { replaces = "Venom immunity", feature = "venom-immunity", by = ["negative-immunity"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["soul-magic"] },
 ]
 +++
 

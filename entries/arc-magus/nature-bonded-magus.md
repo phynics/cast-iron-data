@@ -28,6 +28,7 @@ trades = [
   { replaces = "Spell recall", feature = "spell-recall", by = ["familiar-symbiosis"] },
   { replaces = "Knowledge pool", feature = "knowledge-pool", by = ["woodland-stride"] },
   { replaces = "Improved spell recall", feature = "improved-spell-recall", by = ["improved-familiar-symbiosis"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["natural-magic"] },
 ]
 +++
 

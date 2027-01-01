@@ -27,6 +27,7 @@ trades = [
   { replaces = "Well-versed", feature = "well-versed", by = ["haunted-eyes"] },
   { replaces = "Versatile performance", feature = "versatile-performance", by = ["secrets-of-the-grave"] },
   { replaces = "Lore master", feature = "lore-master", by = ["haunting-refrain"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["secrets-of-the-grave"] },
 ]
 +++
 

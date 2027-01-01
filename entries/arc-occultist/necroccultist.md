@@ -28,6 +28,7 @@ trades = [
   { replaces = "Outside contact", feature = "outside-contact", by = ["life-drain"] },
   { alters = "Implements", feature = "implements", by = ["necromantic-bond"] },
   { alters = "implement mastery", feature = "implement-mastery", by = ["necromantic-bond"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["necromantic-bond"] },
 ]
 +++
 

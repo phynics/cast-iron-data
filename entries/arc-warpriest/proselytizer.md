@@ -29,6 +29,7 @@ trades = [
   { alters = "Sacred weapon", feature = "sacred-weapon", by = ["sacred-subdual"] },
   { alters = "Blessings", feature = "blessings", by = ["blessing-of-conversion"] },
   { alters = "Blessings (major)", feature = "blessings", power = "major", by = ["voice-of-the-faithful"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["emotional-appeal"] },
 ]
 +++
 

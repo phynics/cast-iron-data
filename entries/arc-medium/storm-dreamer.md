@@ -30,6 +30,7 @@ trades = [
   { replaces = "Haunt channeler", feature = "haunt-channeler", by = ["storm-trance"] },
   { replaces = "Location channel", feature = "location-channel", by = ["dream-storm"] },
   { replaces = "Connection channel", feature = "connection-channel", by = ["storm-seer"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["gozreh-s-domain"] },
 ]
 +++
 

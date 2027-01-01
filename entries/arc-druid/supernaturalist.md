@@ -30,6 +30,7 @@ trades = [
   { replaces = "Nature bond", feature = "nature-bond", by = ["eldritch-botanist"] },
   { replaces = "Wild empathy", feature = "wild-empathy", by = ["eldritch-botanist"] },
   { alters = "Weapon and armor proficiencies", feature = "weapon-and-armor-proficiencies" },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["paranormal-scholar"] },
 ]
 +++
 

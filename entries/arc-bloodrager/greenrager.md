@@ -25,6 +25,7 @@ trades = [
   { replaces = "Blood sanctuary", feature = "blood-sanctuary", by = ["unfettered-fury"] },
   { replaces = "The bloodline feat gained at 6th level", feature = "bloodline", levels = [6], power = "bloodline feat", by = ["summoning-rager"] },
   { replaces = "The bloodline feat at 9th level", feature = "bloodline", levels = [9], power = "bloodline feat", by = ["furious-summoning"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["summoning-rager"] },
 ]
 +++
 

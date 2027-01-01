@@ -27,6 +27,7 @@ trades = [
   { replaces = "Bombs", feature = "bomb", by = ["bomb"] },
   { replaces = "Poison resistance +6", feature = "poison-resistance", levels = [8], by = ["rebirth"] },
   { replaces = "poison immunity", feature = "poison-resistance", levels = [10], by = ["rebirth"] },
+  { alters = "Alchemy", feature = "alchemy", power = "formulae", by = ["lesser-simulacrum", "simulacrum", "clone"] },
 ]
 +++
 

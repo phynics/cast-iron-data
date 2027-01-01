@@ -24,6 +24,7 @@ features = [
 trades = [
   { replaces = "Summon monster ability of a normal summoner", feature = "summon-monster-i", by = ["summon-nature-s-ally"] },
   { replaces = "Eidolon ability of a normal summoner", feature = "eidolon", by = ["eidolon"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["summon-nature-s-ally"] },
 ]
 +++
 

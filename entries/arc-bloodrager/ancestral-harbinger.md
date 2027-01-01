@@ -29,6 +29,7 @@ trades = [
   { replaces = "bloodline feats gained at 6th and 18th levels", feature = "bloodline", levels = [6, 18], power = "bloodline feat", by = ["spirit-guardian"] },
   { replaces = "Improved uncanny dodge", feature = "improved-uncanny-dodge", by = ["spirit-servants"] },
   { replaces = "the bloodline feat gained at 12th level", feature = "bloodline", levels = [12], power = "bloodline feat", by = ["spirit-servants"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["spirit-servants"] },
 ]
 +++
 

@@ -24,6 +24,7 @@ trades = [
   { alters = "Alignment", feature = "alignment" },
   { replaces = "Wild empathy", feature = "wild-empathy", by = ["favored-weapon"] },
   { replaces = "Hunter's bond", feature = "hunter-s-bond", by = ["blessings"] },
+  { alters = "Weapon proficiencies", feature = "weapon-and-armor-proficiencies", power = "weapons", by = ["favored-weapon"] },
 ]
 +++
 

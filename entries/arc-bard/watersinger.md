@@ -32,6 +32,7 @@ trades = [
   { replaces = "mass suggestion", feature = "bardic-performance", power = "mass suggestion", by = ["watersong"] },
   { replaces = "Inspire competence", feature = "bardic-performance", power = "inspire competence", by = ["waterstrike"] },
   { replaces = "The use of lore master gained at 5th level", feature = "lore-master", levels = [5], by = ["lifewater"] },
+  { alters = "Spell list", feature = "spells", power = "spell list", by = ["watersinger-spells"] },
 ]
 +++
 
